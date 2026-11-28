@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T08:29:34.734Z",
+  "updatedAt": "2026-11-28T17:08:51.965Z",
   "routes": [
     {
       "id": "route-1795053626737",
@@ -18,7 +18,7 @@
       "checkIntervalMinutes": 15,
       "isActive": true,
       "baselinePrice": 228200,
-      "currentPrice": 217000,
+      "currentPrice": 216900,
       "bestDepDate": "2027-01-19",
       "bestRetDate": "2027-01-22",
       "airline": "이스타항공 · 에어부산",
@@ -30,13 +30,13 @@
           "destCode": "KMJ",
           "destCity": "구마모토",
           "destCountry": "일본",
-          "price": 217000,
+          "price": 216900,
           "depDate": "2027-01-19",
           "retDate": "2027-01-22",
           "airline": "이스타항공 · 에어부산",
           "isDirect": true,
           "duration": "1시간 30분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HJhwC7JR9V4HUxOZSJq35GRfg9cFAAiHMiOQvgctfsLYks5IEnF7lKagL2MgzDTU_JAQf4z7CJR8WzkZE5fKwRMqDoivE_0Th54cUkbNOi5ktpdsJ-iy7KWBf2h685oRT7Mz7m71TPFOyprWo_AvMQMbEd2ZOt5s4WQL56h2pXMl8FCOG2Gvzc1erU6DjmwqLB1AeGGeMBaEdMbOTNxh_wcsOY1fQO7pHFB8EColS6KIujoXh3Vzp2SqH1VrOnlVJnTR-vcxOWRanuq4I8ldY9tpI5Huddkm_hmwiYeuSCEp6pZ0HqRv5E0LWCXr8ayyhH3VETwxws2Ku76Lg-2ZM2TXrZBNRG93Na44X7UH_2q1kmH3dLFLLBs3kEqtTV6M98sz0FYozOv6Zt2j53cKJNm_7xO2fdOSoJSjrOR_nr1SPxCHua1yyQWfc0kljJWcPTGwffZiZIuGNzhZ2P4j7Gl-mtUrx669P3ODtem7m3U8uqiPBDaI3uPkD5wZMKAg1UA7xtBJZQrvmckylZOao7KCkYxEz-bVHsXBtJlDu71l1Uod7EnqawRDVx5yViVF7G0WKPU3k58919fFpU8urYrT3QvanPkugK97Ckoy5BEl-rUtGP0m5WTgPaNcLDEnxfzqdYVz8UjKTZu7jwwb7YOV5fDWxTRjIqIAPgQRhPYH8IGjgIxMX4zpKdqSKZwKxve64i0WxIKdc55rQa9it3z07RIPg5DMgHGIUJgOPu7kC710BqhtxzRbs6EaUbV9hKaoIjDLKqnu7jUy5OqWrfvJmkjzC7M3y9YSX-70ZGkoVY8oP6gmxaNX1gqDdEGdHv8zR5tIUVqO-MQlCW4rUmm9mm4XkA49Gd_bE2Wz1cj9vGwpbRQrF9rdPQhD019vmRCN9X8mmi_A7qnU4DXt9LxYnX5eNisMT7nrrK83Nlzj6gockkVvk4u-brYqMXe_GgUXpk4w3Jen5m23DVKosG_1eBJIiO7i-fd9Ug9gA7OOtbLxG7z4KkbJRjMtWskZEbvF858aI0gXR1ik6vxLrICpbL4c0v1DscyyyqhnEN7VJJB_j6vWp6WUVPvejEsAL3GE68P86b-nZ9B1NTrSe6KrecfDzXw27bLZuLFOQrdXqy8BEavGsznco1FS43aRxGT1TYmGIx9NtMQ2Mf5Jajy6JiRXGWVnt0O9yT_MPCxoHvgkhRRQibyoUimPGp2t_&searchType=return&searchBags=0.0"
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=H3TG2va0FXNw7OkJVH1_J9mM9ueNn4cuewElQTPPCsEf12sX04giY_no_me0FEY-95UTi0UUY6Ro8k7_GCs7-ofZ4iEvqeVAj_28wiMGd_ch3FsQs2F5g2Q1HM55d_BarP3rmoygiFKd0U5-1X8dSIqKAYvkpHTSJtPTN_vgX-gom6dAcJ-SrVdLsJE1ktaAkZZsYcHqeKwzSlQH2g8yVRuwKPpWsautW7E2bgStZZIinW8XHafcFBqMdxT-E1jFFxVEm79QSQl_S5EIhUM2Ow0s0KKcJygfzW7X6tF7xp8CKW3U4U4LA0SIOzE8pa4B1Ai0SUgUsJc6GcvY4q6YsB7ND37j1XKVt0ZsVm8UamKJwV3aVS8YkkanGqmPoNQNdN-fTsIlUAMtBsYG9iHHstwwQd33M_s8Vjb2AzYZF8Xxm99WOkuXASQrGFLDQedhSxHKW4MFKx70CwDZTa-Dz4RMxUs8ZLP2PQ-sZIz-LPszlew_ZOU_JoK3RnHyiXlzgBJBFn6T3zJNICGa6-oqlf_A6781aZMymMErLnjTvhHXuiOLF7C-gTj94JynF8KP9jobR0rAGk0qUtsewq_SjO5PolLnHUQfkxZcT5gi-4sErjgkVayUjCVX_Qs_BTKAfom4zAlApKdQr4CXa8JZMlNq4HX7NjayDtlNMkinM6zyDYguDv65BwfbiLuXvZlYh8ryQI3EsJsQmh32aL3FAF3BTudKyFm9_C25iyAI7jrFhCKbLNWYbHX1rxhVpIIOc0D3EVLoAJqfnH2dBBcvxsk9ASMt57j8OHj93kkKTCwacRiveEybShUNqofRldj9e0GVxnYndXFpKu8zFlzdfz96e5k9SAT5o54uIX4r87ew2wC1HiMIUBOay_9E0-GYMdMh-kqy6v87z6y-AK9YJd51VUOFeoIGrwx5UwCqb9K5EwJow86WWzU8HeCBPUEgAvi_LGnEDsg2dkyAW3stYMzR9T4H9OOYZaqDAaFxvdvx-EqBz8VFpc8sMPA3Qmhunm8GmkBKGWBwfNLW8y-1CkOCKIKwJuU19Wk3zySiBCpkcIUFPqd-J77x2JN7ncmi5J35pq9Lev13179ctg9hqw_l2yApPfBCk32m9xKucWhJWkbCraxx9jchIppXvvMJWYrIDHJpfGHX1zCk1fg-dpCTjinzjgJ-QYBAq-sRt3MPBPlhlpbaR2QbFmzRSokpc&searchType=return&searchBags=0.0"
         },
         {
           "destCode": "FUK",
@@ -48,19 +48,7 @@
           "airline": "에어부산",
           "isDirect": true,
           "duration": "1시간",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=H_rB2d9rLjoYOd7j6d__Q5f0U_9y-tpo_IPdCs09_pZN38o7UlZ0xf7z3X8JIyUjfh7iO9NZHmyu-zd3iq6fPXOGdXi7-nptulW6oEwAzEsMyryT1J0jlHiIk7nxCNAFEcyfUIY4pgtH9y-Om-l5jvKV9-j41Qz_yRP66ItK3_wA7GDS2eiPOO7mJ7k9Uw8Oo--j5idPLtLsBKnSHVncUEbXnH_ihVPkF9ZzonZFi7IkGUAbmgwA7YSecHZ6yjebPopzyCFqINP2LWBfpv-qxmOwgcjlvMSD90kfnxc4aygYHcXAoSx0snV7fEfdgGIFGMVHYQZNUHhh0XcwBVOpV1G44B4UAJ02pabRIFWThnl6r8-9eSreLWg3-HFZHGTAWh3ozDALdni94JScswYs-VvaUTsrdsLatgaUR47fbW6kUM4E1_xuUQTudmDhKKyIqX8Jrff65XN7wNRAc4S_ILgWSwSXNrbzAI073Y6vbbpwRK9QJmN8hKN9GDSahNDfCULK80RjzaavnhBanzppwBUzWp0sSt2raufKE3OEzCsW7ypoLXEtR3o8xLhUhbuwf0wRgmFxIs3QBwFZlVEa-feGbt-Y3rI6fKe5wZVrzoeShozfXxv362fOSvhHYlQpjZzPSzREMZ1bAm8q5yvD502_A8Y5H4bpCiYRrQi48-MrXbPhbRBaoQQvCcon6Ob97mlGJz9YgXczjNrwMducSpPrl2o6QwPUzbDvJ3w9arNuCzhOFn4BpR0rkdxDc2vvVFvcsxPBQSKCQn6ClH1ITJjlgTkuguAbWngEEs-AMy982PclSHlrEEWlic8M3LejLu6qfY4v39ZwRGH39z7M0rk7eKUm2uWaoyfSoR6-aeGFobOV3KwOywuecEk6SDVFS14OiG89XJG-4_j14yDVm7I2QXBp0JFNumf4hGrkAv4ou1APaeNjPWPAPZ6GkTYS-_m4kU36avi7p5T-PE7tV9t4MPQSMjARJ1H0ouvpHwyJMvPsCtYJdVQApfWHZb7agex9Hg9RqK3vYt0c8YyzURAn1wiuGBNRcZ5FQ1Mv6zJyCOur9Qoq6r0iXfV6G0FEmP3ws-bLXsdLFtL1MIlM7xV7rn4NdNIVwjdadmIz7jSzGvjAOkTBR1P2SlsEUyDvWzt_12NVZXMlwp2L0KgSQVaGSOqoEy35E3V7FMxSWGM1aiNuYTYDBXDZijstAob-B5d-0eIp42D8wTloUBRYI0A%3D%3D&searchType=return&searchBags=0.0"
-        },
-        {
-          "destCode": "CEB",
-          "destCity": "세부",
-          "destCountry": "필리핀",
-          "price": 304800,
-          "depDate": "2027-01-25",
-          "retDate": "2027-01-29",
-          "airline": "진에어 · 비엣젯항공",
-          "isDirect": true,
-          "duration": "4시간 25분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=Hdm3pDZEN8v17suDPxAQWlJX28H_e16XqHwq9yU_ulqffYUjAeMgC7RY9ftkpM67hA_b21pzHTio8MIZr_nQeWV7Tys_HTZX-YbVbqBCwuaA05Md26nKZLKk4fq6D3RKRf9I-HIaYW5anTML0RmQT8wexjPJtDZNXvCKJLTXM4S4rYvxol1QG01r01NocfZyg0z54uF3LVkrhkxOmo36K0g8F5KMAPQh-EcdfIv-GFkJeWnNBBV4QMUYj9PngiZblGOj99OJMygH5IAFIXyCKqt2lQlSLauswdCdWWrPLTQzbhjhM7PG9QhXN0yOlW2UwDPzpKxjXX6vndspCZ7J4d1w68V348npbAoEDMKnrAhS-XpzqWtzLQMb3MiRj86O95PgGIYcpJoyp8ASDJ6YGRJhQLl4T0ib0c9aeZHhHMoMQLLAAlWG6vexB2IVZntmNP0JBgAfaLNtXfqfcFqT7yNWiAJH65tpey4Forq42jRjtauORgfH1pQquRsJAuD_-5DNO7bDUPUKn6rCqcT_4i95RGyPT6WBz4-Jl_Men345N8ItBF_XN0RN0q-SrKAyHzGGsDD1etOxryc-aLh2L2719ftSioF2si6SiL9Srt4OmG1WqJMjGNaBdOczPL2TaJ_XUEA6PG9YaREjXJVeslQlGU56CVv2MRe3nmALgLsIMxfnzV-Z-eqvHOpPpKelBCrY6wvDLcna3nFLdbSUZ_NoSL_7SQm--V6UJJZo4iPVdyRJNYViq_E2hrMHTvN3MBzpjY-EJNLknPaWf_sdaAjXp4CyeqtFBhV_DPDTqCXb8IIrpSa0eZUXsZIxKoksW-Lz2wUSZ1JjCGXtnS_AqRTf5r9dhLhOAyco_3IxyoaDuwtouxLbOKBbrSpkcHG_fHzrVf89cJuupzclRf5XBQgcfv_TcC55bdCTMkej-Xko6FgLXbmaqqGwI1f34fbkkvf0poUKVGWJHQnLvZkMySGXv3SIZsVcrYlK6fycp7W9llllrzhsj1UzWikOu5IshrDT49uff1Is-iHMEeZnHIA_NA0fjwqtsae_upJAkKpG6EC2w6PyhJC8JFsGYEGaPq6fELj5X7xdHwKLlDbJeoWg1RrP_SlIcphgdKna8jnFRkmBQp3_TXRarjcS8QgtUy6HVhRV8YVd4OiqyylU_RAseZ7npyI24lvnA9BeBKVHo4gr0e6ev-Nqgd9T7tO0F&searchType=return&searchBags=0.0"
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=Hp4xqLWkvC2uTp6vc-K_U-07ON9HfUgEn8opu6E-Kc-__UMf8tjMHK7rx2mWsGFm1iVojh1l1E7SRyzcttS0iB1pfGPMTu8DdY_w9O3ucDa9Uj6TtYqp245iLQ6I7MevwM5seqtn-2XP5KAd_eD41_CmFlqi9l5j4fdLTgnNFcibS0shi4aWJ7TOFOb7EbbjMuObiZ41JvpPsqPYUnoOyT67IgFjOY0RkGgLrXbUY7qid4qLr5XELr-80fs0d4LgLaiidZuO30EPsXxrWpNu_aFN4Sb5CQSwXhixiQZFJJwbt9CW28BtPvvZ5gE8LQFcR8gWye0sspMZDcYrGEf7c2Nmaz1SHWW107544daOS0RW3tj3hQfnbO57jj7DlTWUjGMk-QB8yz9qkx2tm0j84b_Re3nPYTMXHdc0v2RaRHVH8ZWogJDdGvBev3afJ2jeOUDfdJIQIgRe3AYksXP7Ono1brz06wzrPdd-h9zbvbUiKJp2bZmrWJeicY51krHsDM_sFG2Q-HRN-9075BQ7gMtKMrL1PKSk9tk9Tx26jO-kR9NHRTxL9cjIoci_6c-cBtdwQJPtm30k06iCHLkeErtYNx7pLlLf3JJabDCc_cZbsP_U7QJpbU6cxKwE2Q48FEXNZ5LTnNNEMqM7eE9UDDyLHgtbTPjizcRoCMz3H9deeWEhmOWUIsQdZiKrzXSL5cR24M4bwAVWkDv-p4Xc62KHwjY3HK2cP1VmMjerjDey3_ml4BVaIlSvbu9XXGM5xVlBnMK8snTHDBmTX_xUA3kWH8GBuXtT1d0pULY6Ft09pZ4zyoo1KyN6vWejr_6Bv6CkSJSsxr52-ISpez5rgowAuU88QH252iRA7ukP2swOIHlMIuajGz_2JegcttzvF_GsFJN_aNrNbbZbnaDnOF4GB-pwl-jDuZP61CegH2OyKAEtD5F9jkBeVyc6FEqIrgDaowRA1z7qii2KGkCEoCWG7u5zFJMULmnt6rwoyWJBOHmQcSCYsP6cYRco0FYaeyubdBylOvPnsYJHW0tYQc0h52MTqUkAN8TtkNpI47BBK4kBx8DZYof54dsBPSr1xh-fIAI0g225dLvJbMCPr5fROlL-RSL4QOnCv8vUy-pgyc5xAVZ2ipkLWewjKTO6QzMb0N1ocsgBGHaTqBrXdUKsR6qOfQJd41QF_P55HZeDIzdE6_pO3gZ_qOL7Ck3gm&searchType=return&searchBags=0.0"
         },
         {
           "destCode": "TAG",
@@ -72,19 +60,19 @@
           "airline": "제주항공 · 진에어",
           "isDirect": true,
           "duration": "4시간 40분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=H7yzOlg536mOIkYxSNXXfFiVQMIornNVVOVRLBvKJDGHYEj0jNRbwsEQD_SPMSdsIKgG1oe_n0tn9WUSJ4Jmp8-ASf25uoulkywzd3Y9Xvqg5qobJF-9VZHjacjM0xZ2B1-d2szg0c_SscD5XtyhcJDG53XhaXH8WzVODzGFjf0Dr_QxPvfo0zGWeW8KO2ik1yN75wZtxmVpWig0LCECOtJuruHLABY10yrh-hXgwspm-jieOH6cME-ZJCNWygDVGcsibxRd8lB6hcaIefnOx6fQti-JXSBYkFJswdjXVvkRcczQpRIA2PmaaI9RmYHytWzyIbj9i_jIxxIhDPRFCovX7WbkDEH3mb2LshaYY1ob3IiOpe7HoHGK-ok6CmQ-cmsv24e-4UQKfiX_ItFNpSZffcKETB3eYH78OLxacbRubKEnhNaOUM3zyAJRCPEAQ5s6M_8_WaMHuzpmwkaA8ikLbgMxtDvaWu8R4whK1r7zS2XnPtlu7Ewd8QDojQDA0_wi2_3WYRKV9dIFX99q2Fw9Aebrn03PPd8YNiQvAuC1mi90T4PQmQaBvabh4QDV4nntliLb9GXVNmNlsndGdVY8FOZlcHAuVwbwpEAq4ASRpfD80D0qVc4B4RIYjDbDtjRLnkyEO2sADKsclDBG67cGIyK_iHed4ZfJlK3Q9JTtpvwS18cv006RHTpZJ2UB2uqyD4yDJgWJtQhrWelxL40Lf8MGu65oR4Xgv0IoSXFhxApQXL8Ih5SdmWmEu_MJeRyW82-i8wAOCGd9D3TlES1Ex5-kyXRt8QdRzuVw9BxLxeBy-4_e3EO6ik9KbAW6d1Q8XGDQpDh6koeW0NRjxzb35NCWicDnMsmeDNGQJyjNlW-npeH-f8SFCqs8HJd0D2sPu3ZNulF6naKsEsZc6_hlXTqtOZTzYWby9xv7EgfioVFasiZhNOe0bxymbwZ01NZlTVNolLgH2FWUsl8MDGVBT8jLFNAA69ejYgiWKcMAeir1gF4vx1h4hIbxjwfpUVlEXMihIlfIbQfU3-KQIliKW1RVAuDFKFvPPTi8pDZtcM5Iym7l8_PFJbbwfx7UwSxa0YfmD8LE-WSiacV72tKEPyNhfcu0p4RpUUOEii5VTPu6rib8_L9fZprle9Ay2237jsGfOipXb2ecpCkf_VSSMb02wJu1UIiMUMLPgU8dVX54dGOGnPHo-aFUZbOsB&searchType=return&searchBags=0.0"
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=Hoe7z0ZGnBcE5Ka7HSDQ_uNXWfrvdhXegaBAfG3Q0tIXoAvHiVk438hpFMKAaNhLrsEcgKQqn_0dSsl5MYeBqhMoirIcEmGZ_0UmJ2VXwRwpXx5LpW5C5sm_tsvSeEwBBofJeouYxQ9DoGZyDq6oMu1Ehr9VOOwEU_ph8XSVx9Gc8lDXQiEzEg4Rm1XfR7ivuDdgjFuDiwVA6AKyqq2SsF9uCbLt6VeYxQEEjly-ZQVPvN5BZs1kxdr8atZcpTXpsiSWWVUpZgqUJOqJbe1lJEWzMLC-Gt4D_vUA9Yiggfj86heqSF1OvPrCIG8OmGBp0hrQdHxJ6m7-CLPr8-tQGl464KASa9EQFAuwfg_Z3ytmtk5UPIDC-hnDVjMcfVJCM0jK0qvErKMKjiN9YmYTLTAbdZryJJSMRuDDyjlRPLhmh7nLWgEL8QUCf3Kd3Ppg52K3OTih6DNG17Id8UwVIqeQsngg1ahRgiDphiPhLirjzxm_IxDAM3V1Z-_Gil4_IpBdSzOU9ygRQLsXPweeE7EpxaOXotUF72FnqYXVjv4DjpBQOmHdcIP5A2zZCA8bwtqfudXlbSv5ax_-g09fjybBDZ8HRRUaSWOgvrRrsUHGX2-pHBDegI8q5QxRndxIJd29n5Q_6MMeMjS2TSDVJnAJ4N8z7AMy8m3mKkCkPvWDmtCw2WI0E4j847HsGm0nFnRuD8fcVHJ-TxVKwqHt7JlZwa7Kb9IQEXQOtjj74VlkekfJLDs5hFJOtBT1jumTyuBZ1Nc-nknUtqxJozMCSN3RwLRXGOqQNRUqsUGbzkgY65QudABFxLE1yHu6G6tINNO3vC_lF7KPWMKWU3QzxZNthDANHM1O39sSrzENEraPA6VeWTzy3fx1FaOM3QQ8ksS_-C-E1B7V30Bhp1VH1k1TuF48U8W4q-vS3TiCOjus_63V4TDNmcVwSGzhXWcPzLZgWJ342g5rZNlmicIEku9I5NrFsdGoFSTs-fXHE0fAG90NfIt6n7-kQXLaPKAMLXo8amifKOGTBKB8wvsmY7nGNAZ8fquXYjBvlrPse_JykJmoOGauPdtw834RPcXOGlVjPJdVHSth8fbzibu2y_lP2fHl3HnJ4xHymmIr5RtCQ7rF57eiR59gKQ9MzyQr8pUn7tF0wiUrlI1k7fPxsgdbXB7xPxWCFI0ATRAlP4ABJ8HN0DNDg3FvdHu9_VMdk&searchType=return&searchBags=0.0"
         },
         {
-          "destCode": "MNL",
-          "destCity": "마닐라",
+          "destCode": "CEB",
+          "destCity": "세부",
           "destCountry": "필리핀",
-          "price": 308100,
-          "depDate": "2027-01-30",
+          "price": 308200,
+          "depDate": "2027-01-31",
           "retDate": "2027-02-04",
-          "airline": "제주항공 · 진에어",
+          "airline": "에어부산 · 진에어",
           "isDirect": true,
-          "duration": "4시간 40분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HRZcS4GbEwUmUPTxj15B5951PYfYEyXz0OsYeVJ7zUQwiREgN-b0_gdTeJhwi65uo5MOym972mgexfZcDYS51B0vwza8mo1tsUAJQbD0DqUG-x8SsMOlrbPh_uO1gEC2c8zuVCywmrjW1wBNMOrsEcInU5uO2V-uzszcAO2lyhLVWn8rY2T3I-aLCoDLWr_zjl0VXdY0w5Ub4M05K0CQYjTzqNPAPtHGdAONIIRCZR29vVpPJ1nmg_R1E_7CMcwUTrkSW8cU-Jd3PsSOb0PHPxpqjrNGvW1j8IeK86B0HNv7WwiNKeDgZu0aU03IpglxAA-E34e8mvLLaPMdJ1V-Hki3OBPDgVfcQvs_y-YagkORDNUkLLu3xz04bVm_mBZ5GBkKP4h70qEzSHyVXFHwoUaDrZvfGTOWLAlZZW-6Got1Z-2-Uzx2EphcoKerTO84pK5Us6966G0EGtFLP3FWhl-WY3wBl93VGLXtCAUxvdK5nECN31opkVcFQ5gmz38FWD_JzYuw_vBWm1_wIDLKt5c6ZmkR29rIIk1lmkf1X3sXUGEA3LxJ9tyjXtbCEypNS1BfjtFllJSNhrgTHr9A12Rtc7oEuuqTq8WtnSsBhyR2UK_NvxanbadSeN9qqYgLCoJ0N3bBqgFMeD7z71CwZQjDs1cwf7El8KmXT02QBbTWnJEBbacT9-0rG_h4xYXTUh9ip5NQ_gtP0xp-IXJShca3zeOd5aDjxiH91pOfO4b-isoXTopM4ljYYOP1Mj_4vEme3V3mK94VuZEqIVoxFm3UE_orwc-swiPNjP-itM32jIZHEHvfvs_QT9p4q0vjHTpOMPQ5QpLvqNdPHmqItPLzgjarCwxcYxekjvtvjcNm4n_R_hxng5PeiVnSVrF6nokkvrHDZ3wX6BQ2nRlPAusIM8qLHHWEVPG3TtmIJmyCJV13L8WvyiB2wdcCRrda_s2fPAh8PtSFlVVbS7gJEKSJXwx9yQ941z4HSeghwVBObPVbIgvw931hDWodvsZxJJjh4cjf_WGcRb5ClbNXtcrsQo3Zj7g0IKN-sudPnyo_Je6kRpsgg3Z0LfGKOTrUTk-K60br3POKX1nDKkNDCmptT-jDfHSFIihoGRlAMx4dzfy4M9owNXyDXEqOf_mSK5fYjZUjQvq387Dqc2SpRpn6EUIhEX39VkTGrcRbLrSUlL31m6c3apIa8Cog1NNUpeqhl46ya6btSC9G-HpGlmw%3D%3D&searchType=return&searchBags=0.0"
+          "duration": "4시간 35분",
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=Hi3Nv_LHx8zjfTHfmbavYjPbE6FrQVW0cwRkvEjfo89mvH7YsShhumg2pDCj6tvmgyudwUrho2hxirKdbSwst5qsKhXwmdNHUABFGNrNTbxiAyupVjeqQos0oztBX-8RCHxlE7Ns89NCKGDrogNqvVwRaEPsfnIm8SlDKBX-u0bSIelClrcchgfxIjenbzXZsx0UN461ax8N69PuhR46LQ8MP9JfGriiNP8T4TSn3wMRkOrahetR17rM1bM4H0qNCFXg3bzpQO8gEo5c_sF7d3OaGdMcIMY5_6LhI02nx3vBa9CJXK_fz5K9I_3BSFasjaz83yN4n3JnYLjqhmQ8YmhLG6jeRbmcT8CeNvXXnj7NaImd-ETbV04bl3TwJDpyBXR72XM21o1mxjtBN40_xU15i_TEvzOPMqsCccwcFewSn3rLQ-QZAqozAuWZMlvY-PL8GYoRFR8bKGU_HAiyhhtSwCYhDtKyRLFrpmYDNj88FoFbcBs-P7Hnt_CBtHZY-M_hY1J8A3T-mj2q8JTdn6e95DSWjipeIG25pH4TMjmDFfFc9NTe1XSDJ_7S3FwSiP9fsIETA8vfBZu2HhWuAb99rEVZ6PAQ5khaETb_L1VkG6tHrZyj1c_PwAtNNjLuTzL5wiTmOxDes3mZtW31K3FjAfkEuYT20NbwUjy-Cve3GpAI-b5GEWGAXNecT2I62ftsWUnQS4BqpaIhMY8RUa6LisOtXFMlMVRx8LCK2AjCEwBEKMTgfNtZJ710WtIBK-os_iMPmDGVj34FqQMh7sl2F7mZq1fHmpluylWnTX2p5Ss-FIhdfZj8a-UFF0AbNvGL_0KIiCcIDD56ZJHkkmCX_SCI4HcK-kpR0YYMxfV2yur_eR_VZvUY252mnKtfbOg1YgI7-tkajaRcjVQw88p7qm40na-fjSv7PGXuTzoVuK5E1QSVodhESppy1Jkxd8t-bFs7-oCYAdQD8ocFo7Ju3HU5TYH9M-DiXdF17m2OgxrcmFlqrfGU_iCMmt4yXksXnJTUEGq-mCvUcwYhnOq4Fj2aJ9BLu5LLhKqWqbXVhUhGPSojTKqTz3qVuX2NUCkVYee9H2cAPdgzknotXSlvLoxWwWvRJTCJkau2GeAL0-_gZmA2XyYvpibU1qSZZ6_5dmzEFFFkEvA4NKdJ04EhuyV7xqNSyVfRnSNI16yI%3D&searchType=return&searchBags=0.0"
         },
         {
           "destCode": "CXR",
@@ -96,22 +84,34 @@
           "airline": "티웨이항공 · 진에어",
           "isDirect": true,
           "duration": "5시간 15분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=Hfov7UFb-_M5AOV38mgQwKlnYULGCDsb2B1OwxVIWc2pfx9cTc9YX_gtEpiPk6vuZE5CwV5gBM9h_l2-5sNM39fRQy_4h32T0cv2OrF-GssWiwFiLVSW4Q6QzandsCnVLVMvMULqksJvpk660l-C6Kxahi1wSkhIjC1Ui5mc5vSgZ8xAisCH9ZmpVFFPSUrcv9Fxtn9uyXmx7e-NC3dHB3SJwfOJOhXHeNMP-SRNV3fsHL7H1Ku7mUG_QoqtqON19EhTGAWUxqZ-D5iGgHtsRDIJgtySkbOolJczEoCl0ESKCxXMxH8PyKkMGTQ6mEH7A1niZA64o2CWSKfD9TMFuGt3jbMAbzI-R4i1RZobqe_6umD-caB9AbwlhkvG--8l0muXg5QzaDagr23N0QakmCcA0WJJsN6ZrZkZ-Qx11eCHiv5Y0rj1dCz4GK34Zeag3d6QGf6iXdUl7hK5ThNyjq_nZvYnHPiKOHg_TYQZ2mlu27MwzP2MmfeMaYrNgA_ltSwKoJ7te1tXFMtk5pnrkhAV4b3RByZF0etX3yHZclzhIgDsOA3AjMGDy1BYhy7kvJqCTV3kb5rbAeWLRj4gHVCcIXINmCKm6ZXIdAVyV2LAvNXtn2-d3SH-nInIcPtqu-Cw1prWaTuKc-EJ70xlh3ExYH_-FK5GsMXPqWlWuiW-LVcArqihrHmZipOewMYImzneEzBDpKM4uqs8jZSEFs-PIEr9yTzAr2fF6y7WE9bR5XPDt7FLdYL342ICAuk3n8VL9fvu7Rb0OrAxJYkz8jdbQGOtTPwtt3zS12EInbFwTUnr-XByRiZrQZE9LIFLkQ8x9sV0_ljJCKvvAvgNw1pshKLOulobmkLZKf0Z5q-t63fHMI_j5oscffflgKCFiOGr5FUXKeQEOB3XNructnMpZyoCTAr7rMmwGCpNjFCPqtE98246Dnfv8ZdKjLPbwmngX5qoDf4e7_5T2uxqkvrUtbWda_XZEn0cldH7uOkzx-uAiwVxesonlSB1nHEvaGUNgfFZO0e8nBpzXePpuHIYlpn_z0k7pftZ1zVQ1Lw6C_pPShkuQSBj5SG2W209qYa8MIzbD4Osw5sVQaf83lMh7u-d9GBMr-R6SazGzm66Y41DEdrf3-L9radM10O-YL2kFNW0j1k6ZMDJpGb9NLBXOs8s8CkV1prFgPGcQCw0MHF3eQqQMk405NVKNbMVclnFoulDQ3Ga6yQ4m7Hf11g%3D%3D&searchType=return&searchBags=0.0"
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=H2PFXgDPqPXY7hY-rHf-HE-uw0_I414OY4jHCht-2MZpkOrRXMWQjcaBbJwwi7aBKCf2YMy2i23HJaVXH9FNGFwCNf00VlMPeiGFolEursXJjh4FEmbZeBQaieWbH2kDTaiIDndL_a6t-7jPSqm8S97HEby-IfpOrDvluRVgvSgCOdE3tc9jvm6t8biDxoPPfm98wjkofA36QcSwc0P4tk53zY3G-XCFfdmUZxIWo4mEPvUqMRMVEb9kmxlIa8aT84_3M5SXNAzEApRXIuCeG5bsqrqNAxV5lm2KG7Qd7VRsWK_Ax6mZ96Iylcd_qjUuI2gHcYvuLmkRyewFD35UjPlqHv4Ut2UA_Ekln4CIv-o0MuQMglfKKRt1byDgwo3c7tDbuxX2i8xrc5ehQgFuapXjZyyIrK-ZuLZq2f5VW79g9ZCn9ylopRXSR6x9M5-_ugC54LgVvw1tqA_vJpipVn4etk3bl-ixE_iSPTuPbJRGGhO9QAtP-BGMLVaX3a0JSBbTp6ODAzl0lZ0DNmhqmubeus7CQofvtNt9FrwfB4yv6HeJweUP-KvldFyw_BE2peem6j-CK3PVQ5O8py8CnkTh1W7dSra6KbljqU257FQds1X8bFKx9sULI4JP0jQAldckyMF5twuyMbrxTuWt4dGUwduWlSJ25fiqBpo31z8FsLl0_wgUUWCzE6y6Qc7hWOlRcWdP8Mz0-1-vlNEk3oX89IuB7w38i1RQGOE5pqphmbE1AEg6zLqr0nxiPEorrrqucKIFtY6LgOF_vcKxLPHYRsQHN12fnclI58RiZ2WMr0rQAXVmDppTNWqrhQwnlYq4b61TQ2rFmNx9E3XhZYlD7C3MJRyPe9BChKxJ7lJ5oRFLwqmjgPWXK-aTrmQvl-WFwqYnMe5nR5Q7JMyvnOyZda5heX-QOX3doFyZ6GSqtFLUOmO4rUQHYT4NFp0-5Wd11A5act0AK5_OOPzLVovhGqh4dMqRgKDocdFNORrN3CeccDLCdXN-XorFiX63J7NAwSSwkm8bH5kERkRsMoN-1b7USnX-bx_DBoWTcDDWcisbm-CEuNC_W-nk0g1e9NQanpDAy6wdpdd3adIAwCGoIpDb4JwuKpxQJ3_RnWVOXxlQtPqxogzT4jRcxo9TT0I8mvYncSFGHCecUOdx8VxNrszpis5ii-7KY2fibVvLwbpP9OiweuCChHmzpoUp9&searchType=return&searchBags=0.0"
+        },
+        {
+          "destCode": "MNL",
+          "destCity": "마닐라",
+          "destCountry": "필리핀",
+          "price": 309200,
+          "depDate": "2027-01-30",
+          "retDate": "2027-02-04",
+          "airline": "제주항공 · 진에어",
+          "isDirect": true,
+          "duration": "4시간 40분",
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=Hw6Co47QNWGZ5gO_wxl98tNFnqyiDZ1PWwRgwMmGOUrx83SHoftFlQ0txVOOnEpn5hEZXlJkLCW74_dOkAk6sorS1O3aHV4qc6-iLS0vjL3kb_O7gFGR6sp8Ln1opoesT7tlI_v1kh1PoTqphjdSsDYW1PBCAirozrx9--FLv0h4o4nHVX84SSrD6wUJBQVRiSztfmRiIxZM4yzDSb0BJYaltlQ77Mj6ahi0FBm8PNnRQjCOvsopyPgcvJIX4wDcbe_exogyc54scL3dSo6uCHfcdH1N909xncC2YRrH71GSbwvmr0XYXDgpvFoeyceGlBMRUYA99fqp47uYQoo9FPmBlocb5SXL-kTn50vLfael5OVsGoTRSemGA1sV3845NdbFEqOZptukvEQ0IxauJZLCp5-7wKgzdjutb090aMMBPaY6jm4DG0dHQ0ZiiIVPmI6MMg8sQLn9VZmz_l3K-zuhMhvaybgLCIK8_ig165nafcHYe64mSuUCGY06Pno0-iY1kPOyAtm68u97HA2yp00rh3X65OPZjVwSDcSE-g3IYw2x5NM-BN6qINPOon2pT0v2ZWPH42zw5FZLOhSQs1LDZk-Irvfs_EzJsrD7fwy5lubURoWlYdDd62fBt9FjwD7v1PfXnlChbZ2ra9Q0Df9jlMQx8HAP2PG5NoPGRMAPGWDlm7unNT5HOJat3OQf3pW8FtvgPZL-Mj_iWQxkshUEHvXbaGuUoyJ9k7kR2_JBqg2aIeCwzys1on_QwAf64TTXSpa0illZmCfO0iWqaNiccMPYCIfmUjNPubgItOMK3_i18vH4Cp63UQtVdFePO-6aFDerrPjt34naaeujbdXY_xxksJbU-efME7IBL6J3GSIxX5NIeZxLic533A6yii_Kj02Il4slKZo4jAOVANlESJXNBdq8J0uUo6T09hYrbfVIu2rAdmgWgcpq4vtXAYhrkA5W4vK7FhK6q3eAfzDWdJlQP1nzJaa5c0jjg93uBKL9Eftgg237T-hXTorRMh8B5FZ_9qHWql3jqGRP2duUixeoGxt5wXifHuVNVjAjwhOB8nODdcoCxTSVbgsW00TCK6_sONh4NHsQD5ctqFe7ZtZHmOvY-4wppY5aN4Lw9wT-rn8-p1kUCSq-R-6PnbvfABW7UbUrJb8xkBhaYZ7yqQgCa1DtkUtrgOqCjnKDMLliTWFz-kj07QHTdGabAFWq9mNgTT4Iydf1iaRs37g%3D%3D&searchType=return&searchBags=0.0"
         },
         {
           "destCode": "CNX",
           "destCity": "치앙마이",
           "destCountry": "태국",
-          "price": 311100,
+          "price": 310300,
           "depDate": "2027-01-31",
           "retDate": "2027-02-04",
           "airline": "이스타항공 · 진에어",
           "isDirect": true,
           "duration": "6시간 5분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=H6qy42_5AKiGkXKAPWT6i_n6MsdO7r0Src9_8eRV_c4Vy-eTkRf6oLZKpe7tk74TMY8s_pVWgozSrJNxI7VfJoAwelKhwL5REYfBYQ7ijHUxR687mnXTk89Fov0dwY9t47H23NqfoyeaSmgcAc5urjzNZmwZlJcLdnvuHX9YeNqBdrXWKw8XHYhrFPm8QLAvIr0F2zT4Cf8iq83G00pkFOrzAWk0x2hnVlDE3y-cMmAPPM5oCG0LKtdvkoepHxu0O1Ci56gSodH9M5Xrbg2KMsExREklxp5YsKEyggtNQF2rZhbfls19QgpmDyT9BRUtMVIk7gqOyr8Snco1Rwch9kxIgMAf3KzJaMZAPe8S2ilIJ43TlG6jDcimiLTWXjFOjJCxHcualokArMULTRIrMUq59oi5Pcj_at7XqrtyebYzGaLdReszMtkYLTiZB0I0ipAwdkqgVXmD2xCyPTsBT95ttN9VssVcd2nbCmtLxLMolwL3X2Vs9ObvIE_6rWn4rRzq0kXyohTruBDVxsmbqBNtS3-wBIQshWVYciGUxRsWUDxzUQaFlJwcVwUUhhdupLPkbREmhCWn_VNiNn0ZFDORVzRrd7Ot8ZB-t9f3CYZhdPc3krhXW60ocnW7hPXvvTzOaPC3spdTNnneU07KLEHPRrACQimQuDGeKJYNVFmFQZOVBxG4c6M5Owlj6DfNuecqcGvp5oOqhaX4xtDnYA30ZAD89sBCtGUONsjJCVeYuQDL_X7Hx6pX-NonTmtrtmPJ_VZE-12eb17BZwUht_xKLqpnycmnisINJqmMkM9FOJfi61wimhNc_jyDH6V5IwSZriwzFVRkwQbQ7XzXzHe4AIdoBnD_TBqS1s8DiAq6TmPCbI4beP1n0ME-d0HFT_QDZDdipJruLk2hM91fh5uU0t9CwtsEniwtpJC42qnkfw9z2SbG9jWH4x03Vlwu49KjS0qvhSPViO1eCZPSKCYE-kapc2tWyFsMnytXloGhol6_3w4ssVZN-5cN2f04xeJbXlJENrZNHqClWYl1dM9STuea8289G5vtI5jRtDHxmIgs3OhS0ZKtgw32YUiKCOoBIO76B__0dwyoJmdKp8yU7Q45Wu6DiNbG_4oAZdqWauw0zI6KkFxMun1PkZosKZ8rertXrtD3xZ0fu_LUsC1MD51KrKYdHpGfVCF92hFX4kj-hQivYdozRtzHp9Eop-woggvtMCbxc4PvtAmAQbA%3D%3D&searchType=return&searchBags=0.0"
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HP8ag8oZ807Gu9inGhhhPXrB_nsDgyKB_FoHPPiEifcTbW9RYhT8RDNu5VW_d6xtbEEooayN6ukWp8Ne8HZ8xuL7pz4MC5JvhzRaXxJZkuxlgHOJdzzTQJBvqvkvmtHkpNfIF0OsxgC98XZ-4AwDjb6IAA26qRn5RtcM9y7TKZ71SAOoheZmE0KR8N_HLI57W7EH3Hw_XHun3_EjLEpNpx4uTBuAuWrecgWRGxSPg-UtzuXQvAKs0bKce24_EZz5_569kUUYL9v80abNDiJ9uM-5abHUfJCq2Nx1IY3wpiqPCe6sVhqxNnInBddaJ3KdTAIDOzAuHwEjCkGl5DOy4fC0izF3pEYem1BQAS5YVQ7jjtPWbtMeOnmJIZ8WzouYwXqQkJzH-xVB_HHAPXTT00a1XVoO5k-821a3G8R68hCHFGZFNinDLoqK-FFYSMFl1I4D3cAqgsElSW2qKMc1FsZpT5A4fv_ISY1F-8MDHhdZj0PSx79rY662DjZv7mzI9XgWZnivCrevJ8SzRg7fTR0CIWzYr8wRybIqc6zFGc1ruvJXfXJ0y7jcKZvgU4QIXn5u1LmUWkc6NVGzf1hjo4xLXy0kkkgyYzJpxcgq1vSmBz41v07kOxVXJwTDzTn7jp2CitJvF_cqJw1LW5R0BbSOkui-joksytTXx0eYCqUqrxh1IiTIbSysThXFh22F_bv_E2T69cLE-s0GNmtssjyaRxrWjgmvlEuC3N_H6WFIVRqwf2tw6BBMAuVIElwQN0fY50Yovd1aoCYJikqqImr1RAcoUFZsYSzIZvSjPHlFcmEtE5A9BvirTEfIdp-1NQGBoc1lTVMCH9IUHsH6PHsSO6tMlSNu4k_drjaiPigdUTYeTZ27PkKl556F7BiVsFpfonVTimo9bC1cLzReged3hvb6jMzwc-13_UYOblCr0fwoQ-LXRuItiNCS9p02oycoVh3iJcGpCQQveGX824rnlA98RokFoD0PrcettgMl8N4aU4ghtfwAessASCby5Z7r7pOmeKv1aWROcjPzMhU8e34E2lGpnjS-to5jduQW2CPswnmOh2QektzjwecCVJviTqReh3R8y5DMOo4ISvAUSkp3EVsHYkGl0-TOmGOx1AodHh6PodtZf8mobyqYacyMAfbOken4J9Y9GkbI-tXJlhK8t-s-NBc8oyiFEzHGw7tKmerR2LnCLzvG-CcR6&searchType=return&searchBags=0.0"
         }
       ],
-      "lastCheckedAt": "2026-11-28T08:29:05.088Z",
+      "lastCheckedAt": "2026-11-28T17:08:21.568Z",
       "lastAlertedPrice": null,
       "lastAlertedByDest": {
         "FUK": 181500,
@@ -125,25 +125,25 @@
         "totalDates": 17,
         "periodStart": "2027-01-15",
         "periodEnd": "2027-01-31",
-        "min": 217000,
+        "min": 216900,
         "minDate": "2027-01-19",
         "minRetDate": "2027-01-22",
-        "builtAt": "2026-11-28T08:29:14.921Z",
-        "weekChangePercent": -12
+        "builtAt": "2026-11-28T17:08:33.981Z",
+        "weekChangePercent": -8
       },
       "calendars": {
         "TPE": {
-          "builtAt": "2026-11-28T08:29:14.921Z",
+          "builtAt": "2026-11-28T17:08:33.981Z",
           "destCode": "TPE",
           "days": [
             {
               "date": "2027-01-15",
-              "price": 271600,
+              "price": 274000,
               "retDate": "2027-01-19"
             },
             {
               "date": "2027-01-16",
-              "price": 263100,
+              "price": 263200,
               "retDate": "2027-01-19"
             },
             {
@@ -158,34 +158,29 @@
             },
             {
               "date": "2027-01-20",
-              "price": 257500,
-              "retDate": "2027-01-25"
+              "price": 258500,
+              "retDate": "2027-01-22"
             },
             {
               "date": "2027-01-21",
-              "price": 239400,
+              "price": 238900,
               "retDate": "2027-01-26"
             },
             {
               "date": "2027-01-22",
-              "price": 240500,
-              "retDate": "2027-01-26"
-            },
-            {
-              "date": "2027-01-23",
-              "price": 269700,
+              "price": 240300,
               "retDate": "2027-01-26"
             }
           ],
           "totalDates": 17,
-          "median": 255800,
-          "min": 239400,
+          "median": 254000,
+          "min": 238900,
           "minDate": "2027-01-21",
           "minRetDate": "2027-01-26",
           "key": "PUS|ANYWHERE|2027-01-15|2027-01-31|2|4|direct"
         },
         "FUK": {
-          "builtAt": "2026-11-28T08:29:14.921Z",
+          "builtAt": "2026-11-28T17:08:33.981Z",
           "destCode": "FUK",
           "days": [
             {
@@ -195,17 +190,17 @@
             },
             {
               "date": "2027-01-16",
-              "price": 276900,
+              "price": 274100,
               "retDate": "2027-01-19"
             },
             {
               "date": "2027-01-17",
-              "price": 290900,
+              "price": 292900,
               "retDate": "2027-01-19"
             },
             {
               "date": "2027-01-18",
-              "price": 279700,
+              "price": 283000,
               "retDate": "2027-01-22"
             },
             {
@@ -215,17 +210,17 @@
             },
             {
               "date": "2027-01-20",
-              "price": 229600,
+              "price": 229400,
               "retDate": "2027-01-22"
             },
             {
               "date": "2027-01-21",
-              "price": 276000,
+              "price": 276800,
               "retDate": "2027-01-23"
             },
             {
               "date": "2027-01-22",
-              "price": 270800,
+              "price": 272100,
               "retDate": "2027-01-26"
             },
             {
@@ -235,7 +230,7 @@
             },
             {
               "date": "2027-01-24",
-              "price": 275000,
+              "price": 274600,
               "retDate": "2027-01-26"
             },
             {
@@ -245,12 +240,12 @@
             },
             {
               "date": "2027-01-26",
-              "price": 258100,
+              "price": 258000,
               "retDate": "2027-01-29"
             },
             {
               "date": "2027-01-27",
-              "price": 258400,
+              "price": 260300,
               "retDate": "2027-01-29"
             },
             {
@@ -270,25 +265,25 @@
             }
           ],
           "totalDates": 17,
-          "median": 270800,
+          "median": 271500,
           "min": 218100,
           "minDate": "2027-01-19",
           "minRetDate": "2027-01-22",
           "key": "PUS|ANYWHERE|2027-01-15|2027-01-31|2|4|direct"
         },
         "TAO": {
-          "builtAt": "2026-11-28T08:29:14.921Z",
+          "builtAt": "2026-11-28T17:08:33.981Z",
           "destCode": "TAO",
           "days": [
             {
               "date": "2027-01-15",
-              "price": 284200,
+              "price": 284100,
               "retDate": "2027-01-19"
             },
             {
               "date": "2027-01-16",
-              "price": 282500,
-              "retDate": "2027-01-20"
+              "price": 286100,
+              "retDate": "2027-01-19"
             },
             {
               "date": "2027-01-17",
@@ -297,7 +292,7 @@
             },
             {
               "date": "2027-01-18",
-              "price": 267500,
+              "price": 267400,
               "retDate": "2027-01-22"
             },
             {
@@ -307,44 +302,49 @@
             },
             {
               "date": "2027-01-20",
-              "price": 271600,
+              "price": 270400,
               "retDate": "2027-01-22"
             },
             {
+              "date": "2027-01-21",
+              "price": 286300,
+              "retDate": "2027-01-25"
+            },
+            {
               "date": "2027-01-22",
-              "price": 273000,
+              "price": 274100,
               "retDate": "2027-01-26"
             },
             {
               "date": "2027-01-24",
-              "price": 270400,
+              "price": 274800,
               "retDate": "2027-01-26"
             },
             {
               "date": "2027-01-27",
-              "price": 254900,
+              "price": 257600,
               "retDate": "2027-01-29"
             }
           ],
           "totalDates": 17,
-          "median": 270400,
+          "median": 272300,
           "min": 242000,
           "minDate": "2027-01-19",
           "minRetDate": "2027-01-22",
           "key": "PUS|ANYWHERE|2027-01-15|2027-01-31|2|4|direct"
         },
         "KMJ": {
-          "builtAt": "2026-11-28T08:29:14.921Z",
+          "builtAt": "2026-11-28T17:08:33.981Z",
           "destCode": "KMJ",
           "days": [
             {
               "date": "2027-01-15",
-              "price": 303000,
+              "price": 303100,
               "retDate": "2027-01-19"
             },
             {
               "date": "2027-01-19",
-              "price": 217000,
+              "price": 216900,
               "retDate": "2027-01-22"
             },
             {
@@ -359,7 +359,7 @@
             },
             {
               "date": "2027-01-22",
-              "price": 256300,
+              "price": 256200,
               "retDate": "2027-01-26"
             },
             {
@@ -369,12 +369,12 @@
             },
             {
               "date": "2027-01-26",
-              "price": 228500,
+              "price": 228600,
               "retDate": "2027-01-29"
             },
             {
               "date": "2027-01-27",
-              "price": 227700,
+              "price": 227800,
               "retDate": "2027-01-29"
             },
             {
@@ -390,7 +390,7 @@
             {
               "date": "2027-01-30",
               "price": 218400,
-              "retDate": "2027-02-02"
+              "retDate": "2027-02-03"
             },
             {
               "date": "2027-01-31",
@@ -400,33 +400,33 @@
           ],
           "totalDates": 17,
           "median": 228200,
-          "min": 217000,
+          "min": 216900,
           "minDate": "2027-01-19",
           "minRetDate": "2027-01-22",
           "key": "PUS|ANYWHERE|2027-01-15|2027-01-31|2|4|direct"
         },
         "MNL": {
-          "builtAt": "2026-11-28T08:29:14.921Z",
+          "builtAt": "2026-11-28T17:08:33.981Z",
           "destCode": "MNL",
           "days": [
             {
               "date": "2027-01-15",
-              "price": 347800,
+              "price": 351300,
               "retDate": "2027-01-18"
             },
             {
               "date": "2027-01-16",
-              "price": 344500,
+              "price": 344800,
               "retDate": "2027-01-21"
             },
             {
               "date": "2027-01-18",
-              "price": 322000,
+              "price": 325600,
               "retDate": "2027-01-22"
             },
             {
               "date": "2027-01-19",
-              "price": 309400,
+              "price": 319000,
               "retDate": "2027-01-22"
             },
             {
@@ -435,40 +435,40 @@
               "retDate": "2027-01-26"
             },
             {
+              "date": "2027-01-23",
+              "price": 416100,
+              "retDate": "2027-01-28"
+            },
+            {
               "date": "2027-01-25",
-              "price": 343900,
-              "retDate": "2027-01-29"
+              "price": 346200,
+              "retDate": "2027-01-30"
             },
             {
               "date": "2027-01-26",
-              "price": 329800,
+              "price": 336800,
               "retDate": "2027-01-29"
             },
             {
-              "date": "2027-01-28",
-              "price": 342200,
-              "retDate": "2027-02-02"
-            },
-            {
               "date": "2027-01-29",
-              "price": 317000,
-              "retDate": "2027-02-02"
+              "price": 321100,
+              "retDate": "2027-02-03"
             },
             {
               "date": "2027-01-30",
-              "price": 308100,
+              "price": 309200,
               "retDate": "2027-02-04"
             }
           ],
           "totalDates": 17,
-          "median": 336000,
-          "min": 308100,
+          "median": 340800,
+          "min": 309200,
           "minDate": "2027-01-30",
           "minRetDate": "2027-02-04",
           "key": "PUS|ANYWHERE|2027-01-15|2027-01-31|2|4|direct"
         },
         "CNX": {
-          "builtAt": "2026-11-28T08:29:14.921Z",
+          "builtAt": "2026-11-28T17:08:33.981Z",
           "destCode": "CNX",
           "days": [
             {
@@ -478,12 +478,12 @@
             },
             {
               "date": "2027-01-16",
-              "price": 382000,
+              "price": 382100,
               "retDate": "2027-01-18"
             },
             {
               "date": "2027-01-19",
-              "price": 349500,
+              "price": 353100,
               "retDate": "2027-01-22"
             },
             {
@@ -493,44 +493,39 @@
             },
             {
               "date": "2027-01-23",
-              "price": 387300,
+              "price": 407400,
               "retDate": "2027-01-26"
             },
             {
               "date": "2027-01-27",
-              "price": 367500,
+              "price": 402500,
               "retDate": "2027-01-29"
             },
             {
               "date": "2027-01-28",
-              "price": 370100,
+              "price": 370200,
               "retDate": "2027-02-01"
             },
             {
               "date": "2027-01-29",
-              "price": 348500,
-              "retDate": "2027-02-02"
-            },
-            {
-              "date": "2027-01-30",
-              "price": 348800,
+              "price": 353400,
               "retDate": "2027-02-02"
             },
             {
               "date": "2027-01-31",
-              "price": 311100,
+              "price": 310300,
               "retDate": "2027-02-04"
             }
           ],
           "totalDates": 17,
-          "median": 368800,
-          "min": 311100,
+          "median": 382100,
+          "min": 310300,
           "minDate": "2027-01-31",
           "minRetDate": "2027-02-04",
           "key": "PUS|ANYWHERE|2027-01-15|2027-01-31|2|4|direct"
         },
         "CXR": {
-          "builtAt": "2026-11-28T08:29:14.921Z",
+          "builtAt": "2026-11-28T17:08:33.981Z",
           "destCode": "CXR",
           "days": [
             {
@@ -540,33 +535,33 @@
             },
             {
               "date": "2027-01-16",
-              "price": 379300,
+              "price": 379700,
               "retDate": "2027-01-18"
             },
             {
               "date": "2027-01-17",
-              "price": 321200,
+              "price": 329200,
               "retDate": "2027-01-22"
             },
             {
               "date": "2027-01-18",
-              "price": 325500,
+              "price": 329200,
               "retDate": "2027-01-22"
             },
             {
               "date": "2027-01-19",
-              "price": 322200,
+              "price": 326900,
               "retDate": "2027-01-22"
             },
             {
               "date": "2027-01-20",
-              "price": 373600,
+              "price": 377500,
               "retDate": "2027-01-22"
             },
             {
               "date": "2027-01-21",
-              "price": 444900,
-              "retDate": "2027-01-25"
+              "price": 445400,
+              "retDate": "2027-01-26"
             },
             {
               "date": "2027-01-22",
@@ -580,32 +575,32 @@
             },
             {
               "date": "2027-01-24",
-              "price": 358200,
+              "price": 363100,
               "retDate": "2027-01-29"
             },
             {
               "date": "2027-01-25",
-              "price": 342000,
-              "retDate": "2027-01-29"
+              "price": 346700,
+              "retDate": "2027-01-30"
             },
             {
               "date": "2027-01-26",
-              "price": 358200,
-              "retDate": "2027-01-29"
+              "price": 363300,
+              "retDate": "2027-01-28"
             },
             {
               "date": "2027-01-27",
-              "price": 358200,
+              "price": 363300,
               "retDate": "2027-01-29"
             },
             {
               "date": "2027-01-28",
-              "price": 390600,
-              "retDate": "2027-01-30"
+              "price": 391000,
+              "retDate": "2027-02-01"
             },
             {
               "date": "2027-01-29",
-              "price": 342400,
+              "price": 345000,
               "retDate": "2027-02-02"
             },
             {
@@ -620,14 +615,14 @@
             }
           ],
           "totalDates": 17,
-          "median": 358200,
+          "median": 363300,
           "min": 308800,
           "minDate": "2027-01-30",
           "minRetDate": "2027-02-04",
           "key": "PUS|ANYWHERE|2027-01-15|2027-01-31|2|4|direct"
         },
         "DAD": {
-          "builtAt": "2026-11-28T08:29:14.921Z",
+          "builtAt": "2026-11-28T17:08:33.981Z",
           "destCode": "DAD",
           "days": [
             {
@@ -637,44 +632,44 @@
             },
             {
               "date": "2027-01-17",
-              "price": 394200,
+              "price": 394100,
               "retDate": "2027-01-21"
             },
             {
               "date": "2027-01-18",
-              "price": 362000,
+              "price": 365600,
               "retDate": "2027-01-22"
             },
             {
               "date": "2027-01-19",
-              "price": 361900,
+              "price": 365600,
               "retDate": "2027-01-22"
             },
             {
               "date": "2027-01-20",
-              "price": 434300,
+              "price": 438000,
               "retDate": "2027-01-22"
             },
             {
               "date": "2027-01-21",
-              "price": 468600,
+              "price": 468400,
               "retDate": "2027-01-23"
             },
             {
               "date": "2027-01-23",
-              "price": 432700,
+              "price": 433100,
               "retDate": "2027-01-28"
             }
           ],
           "totalDates": 17,
           "median": 427800,
-          "min": 361900,
-          "minDate": "2027-01-19",
+          "min": 365600,
+          "minDate": "2027-01-18",
           "minRetDate": "2027-01-22",
           "key": "PUS|ANYWHERE|2027-01-15|2027-01-31|2|4|direct"
         },
         "TAK": {
-          "builtAt": "2026-11-28T08:29:14.921Z",
+          "builtAt": "2026-11-28T17:08:33.981Z",
           "destCode": "TAK",
           "days": [
             {
@@ -694,12 +689,12 @@
             },
             {
               "date": "2027-01-23",
-              "price": 242800,
+              "price": 242900,
               "retDate": "2027-01-26"
             },
             {
               "date": "2027-01-25",
-              "price": 248500,
+              "price": 252700,
               "retDate": "2027-01-29"
             },
             {
@@ -721,17 +716,22 @@
           "key": "PUS|ANYWHERE|2027-01-15|2027-01-31|2|4|direct"
         },
         "KIX": {
-          "builtAt": "2026-11-28T08:29:14.921Z",
+          "builtAt": "2026-11-28T17:08:33.981Z",
           "destCode": "KIX",
           "days": [
             {
               "date": "2027-01-16",
-              "price": 281800,
-              "retDate": "2027-01-20"
+              "price": 282200,
+              "retDate": "2027-01-19"
+            },
+            {
+              "date": "2027-01-19",
+              "price": 237500,
+              "retDate": "2027-01-22"
             },
             {
               "date": "2027-01-20",
-              "price": 237000,
+              "price": 285200,
               "retDate": "2027-01-22"
             },
             {
@@ -741,27 +741,27 @@
             },
             {
               "date": "2027-01-22",
-              "price": 284700,
+              "price": 286200,
               "retDate": "2027-01-26"
             },
             {
               "date": "2027-01-23",
-              "price": 264400,
+              "price": 264300,
               "retDate": "2027-01-26"
             },
             {
               "date": "2027-01-24",
-              "price": 289100,
+              "price": 291300,
               "retDate": "2027-01-26"
             },
             {
               "date": "2027-01-26",
-              "price": 251100,
+              "price": 253600,
               "retDate": "2027-01-29"
             },
             {
               "date": "2027-01-27",
-              "price": 250000,
+              "price": 254900,
               "retDate": "2027-01-29"
             },
             {
@@ -777,7 +777,7 @@
             {
               "date": "2027-01-30",
               "price": 234200,
-              "retDate": "2027-02-03"
+              "retDate": "2027-02-02"
             },
             {
               "date": "2027-01-31",
@@ -786,14 +786,14 @@
             }
           ],
           "totalDates": 17,
-          "median": 257800,
+          "median": 264300,
           "min": 234200,
           "minDate": "2027-01-30",
-          "minRetDate": "2027-02-03",
+          "minRetDate": "2027-02-02",
           "key": "PUS|ANYWHERE|2027-01-15|2027-01-31|2|4|direct"
         },
         "BKI": {
-          "builtAt": "2026-11-28T08:29:14.921Z",
+          "builtAt": "2026-11-28T17:08:33.981Z",
           "destCode": "BKI",
           "days": [
             {
@@ -828,89 +828,89 @@
             },
             {
               "date": "2027-01-30",
-              "price": 351500,
-              "retDate": "2027-02-02"
+              "price": 355500,
+              "retDate": "2027-02-03"
             },
             {
               "date": "2027-01-31",
-              "price": 348300,
+              "price": 347100,
               "retDate": "2027-02-04"
             }
           ],
           "totalDates": 17,
           "median": 377500,
-          "min": 348300,
+          "min": 347100,
           "minDate": "2027-01-31",
           "minRetDate": "2027-02-04",
           "key": "PUS|ANYWHERE|2027-01-15|2027-01-31|2|4|direct"
         },
         "CEB": {
-          "builtAt": "2026-11-28T08:29:14.921Z",
+          "builtAt": "2026-11-28T17:08:33.981Z",
           "destCode": "CEB",
           "days": [
             {
               "date": "2027-01-17",
-              "price": 393500,
+              "price": 397200,
               "retDate": "2027-01-22"
             },
             {
               "date": "2027-01-18",
-              "price": 377500,
+              "price": 380500,
               "retDate": "2027-01-22"
             },
             {
               "date": "2027-01-19",
-              "price": 372000,
+              "price": 375700,
               "retDate": "2027-01-22"
             },
             {
               "date": "2027-01-20",
-              "price": 441100,
+              "price": 441200,
               "retDate": "2027-01-25"
             },
             {
               "date": "2027-01-21",
-              "price": 441100,
+              "price": 433700,
               "retDate": "2027-01-26"
             },
             {
               "date": "2027-01-23",
-              "price": 407100,
+              "price": 411000,
               "retDate": "2027-01-28"
             },
             {
               "date": "2027-01-24",
-              "price": 344400,
+              "price": 349400,
               "retDate": "2027-01-29"
             },
             {
               "date": "2027-01-25",
-              "price": 304800,
-              "retDate": "2027-01-29"
+              "price": 309800,
+              "retDate": "2027-01-28"
             },
             {
               "date": "2027-01-26",
-              "price": 318200,
+              "price": 323300,
               "retDate": "2027-01-29"
             },
             {
               "date": "2027-01-27",
-              "price": 340200,
+              "price": 341000,
               "retDate": "2027-02-01"
             },
             {
               "date": "2027-01-28",
-              "price": 364700,
+              "price": 369200,
               "retDate": "2027-02-02"
             },
             {
               "date": "2027-01-29",
-              "price": 320100,
-              "retDate": "2027-02-02"
+              "price": 323100,
+              "retDate": "2027-02-03"
             },
             {
               "date": "2027-01-30",
-              "price": 359400,
+              "price": 367300,
               "retDate": "2027-02-04"
             },
             {
@@ -920,24 +920,24 @@
             }
           ],
           "totalDates": 17,
-          "median": 362100,
-          "min": 304800,
-          "minDate": "2027-01-25",
-          "minRetDate": "2027-01-29",
+          "median": 368300,
+          "min": 308200,
+          "minDate": "2027-01-31",
+          "minRetDate": "2027-02-04",
           "key": "PUS|ANYWHERE|2027-01-15|2027-01-31|2|4|direct"
         },
         "MYJ": {
-          "builtAt": "2026-11-28T08:29:14.921Z",
+          "builtAt": "2026-11-28T17:08:33.981Z",
           "destCode": "MYJ",
           "days": [
             {
               "date": "2027-01-18",
-              "price": 245900,
+              "price": 245400,
               "retDate": "2027-01-22"
             },
             {
               "date": "2027-01-19",
-              "price": 245400,
+              "price": 245900,
               "retDate": "2027-01-22"
             },
             {
@@ -969,22 +969,22 @@
           "totalDates": 17,
           "median": 257400,
           "min": 245400,
-          "minDate": "2027-01-19",
+          "minDate": "2027-01-18",
           "minRetDate": "2027-01-22",
           "key": "PUS|ANYWHERE|2027-01-15|2027-01-31|2|4|direct"
         },
         "PQC": {
-          "builtAt": "2026-11-28T08:29:14.921Z",
+          "builtAt": "2026-11-28T17:08:33.981Z",
           "destCode": "PQC",
           "days": [
             {
               "date": "2027-01-19",
-              "price": 378300,
+              "price": 381700,
               "retDate": "2027-01-22"
             },
             {
               "date": "2027-01-20",
-              "price": 378300,
+              "price": 381900,
               "retDate": "2027-01-22"
             },
             {
@@ -999,7 +999,7 @@
             },
             {
               "date": "2027-01-25",
-              "price": 363000,
+              "price": 368100,
               "retDate": "2027-01-29"
             },
             {
@@ -1009,8 +1009,8 @@
             },
             {
               "date": "2027-01-30",
-              "price": 350800,
-              "retDate": "2027-02-02"
+              "price": 352100,
+              "retDate": "2027-02-03"
             },
             {
               "date": "2027-01-31",
@@ -1019,7 +1019,7 @@
             }
           ],
           "totalDates": 17,
-          "median": 373800,
+          "median": 375500,
           "min": 339900,
           "minDate": "2027-01-31",
           "minRetDate": "2027-02-04",
@@ -1123,6 +1123,10 @@
           {
             "at": "2026-11-28T08:29:14.921Z",
             "median": 270800
+          },
+          {
+            "at": "2026-11-28T17:08:33.981Z",
+            "median": 271500
           }
         ],
         "KMJ": [
@@ -1220,6 +1224,10 @@
           },
           {
             "at": "2026-11-28T08:29:14.921Z",
+            "median": 228200
+          },
+          {
+            "at": "2026-11-28T17:08:33.981Z",
             "median": 228200
           }
         ],
@@ -1319,6 +1327,10 @@
           {
             "at": "2026-11-28T08:29:14.921Z",
             "median": 255800
+          },
+          {
+            "at": "2026-11-28T17:08:33.981Z",
+            "median": 254000
           }
         ],
         "KIX": [
@@ -1409,6 +1421,10 @@
           {
             "at": "2026-11-28T08:29:14.921Z",
             "median": 257800
+          },
+          {
+            "at": "2026-11-28T17:08:33.981Z",
+            "median": 264300
           }
         ],
         "MNL": [
@@ -1507,6 +1523,10 @@
           {
             "at": "2026-11-28T08:29:14.921Z",
             "median": 336000
+          },
+          {
+            "at": "2026-11-28T17:08:33.981Z",
+            "median": 340800
           }
         ],
         "CNX": [
@@ -1605,6 +1625,10 @@
           {
             "at": "2026-11-28T08:29:14.921Z",
             "median": 368800
+          },
+          {
+            "at": "2026-11-28T17:08:33.981Z",
+            "median": 382100
           }
         ],
         "CEB": [
@@ -1703,6 +1727,10 @@
           {
             "at": "2026-11-28T08:29:14.921Z",
             "median": 362100
+          },
+          {
+            "at": "2026-11-28T17:08:33.981Z",
+            "median": 368300
           }
         ],
         "CXR": [
@@ -1801,6 +1829,10 @@
           {
             "at": "2026-11-28T08:29:14.921Z",
             "median": 358200
+          },
+          {
+            "at": "2026-11-28T17:08:33.981Z",
+            "median": 363300
           }
         ],
         "TAK": [
@@ -1895,6 +1927,10 @@
           {
             "at": "2026-11-28T08:29:14.921Z",
             "median": 246500
+          },
+          {
+            "at": "2026-11-28T17:08:33.981Z",
+            "median": 246500
           }
         ],
         "BKI": [
@@ -1984,6 +2020,10 @@
           },
           {
             "at": "2026-11-28T08:29:14.921Z",
+            "median": 377500
+          },
+          {
+            "at": "2026-11-28T17:08:33.981Z",
             "median": 377500
           }
         ],
@@ -2079,6 +2119,10 @@
           {
             "at": "2026-11-28T08:29:14.921Z",
             "median": 257400
+          },
+          {
+            "at": "2026-11-28T17:08:33.981Z",
+            "median": 257400
           }
         ],
         "DAD": [
@@ -2156,6 +2200,10 @@
           },
           {
             "at": "2026-11-28T08:29:14.921Z",
+            "median": 427800
+          },
+          {
+            "at": "2026-11-28T17:08:33.981Z",
             "median": 427800
           }
         ],
@@ -2235,6 +2283,10 @@
           {
             "at": "2026-11-28T08:29:14.921Z",
             "median": 373800
+          },
+          {
+            "at": "2026-11-28T17:08:33.981Z",
+            "median": 375500
           }
         ],
         "FSZ": [
@@ -2303,6 +2355,10 @@
           {
             "at": "2026-11-28T08:29:14.921Z",
             "median": 270400
+          },
+          {
+            "at": "2026-11-28T17:08:33.981Z",
+            "median": 272300
           }
         ],
         "SIN": [
@@ -2341,7 +2397,7 @@
       "sources": [
         {
           "title": "구마모토 최저가 예약 (실시간)",
-          "uri": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HJhwC7JR9V4HUxOZSJq35GRfg9cFAAiHMiOQvgctfsLYks5IEnF7lKagL2MgzDTU_JAQf4z7CJR8WzkZE5fKwRMqDoivE_0Th54cUkbNOi5ktpdsJ-iy7KWBf2h685oRT7Mz7m71TPFOyprWo_AvMQMbEd2ZOt5s4WQL56h2pXMl8FCOG2Gvzc1erU6DjmwqLB1AeGGeMBaEdMbOTNxh_wcsOY1fQO7pHFB8EColS6KIujoXh3Vzp2SqH1VrOnlVJnTR-vcxOWRanuq4I8ldY9tpI5Huddkm_hmwiYeuSCEp6pZ0HqRv5E0LWCXr8ayyhH3VETwxws2Ku76Lg-2ZM2TXrZBNRG93Na44X7UH_2q1kmH3dLFLLBs3kEqtTV6M98sz0FYozOv6Zt2j53cKJNm_7xO2fdOSoJSjrOR_nr1SPxCHua1yyQWfc0kljJWcPTGwffZiZIuGNzhZ2P4j7Gl-mtUrx669P3ODtem7m3U8uqiPBDaI3uPkD5wZMKAg1UA7xtBJZQrvmckylZOao7KCkYxEz-bVHsXBtJlDu71l1Uod7EnqawRDVx5yViVF7G0WKPU3k58919fFpU8urYrT3QvanPkugK97Ckoy5BEl-rUtGP0m5WTgPaNcLDEnxfzqdYVz8UjKTZu7jwwb7YOV5fDWxTRjIqIAPgQRhPYH8IGjgIxMX4zpKdqSKZwKxve64i0WxIKdc55rQa9it3z07RIPg5DMgHGIUJgOPu7kC710BqhtxzRbs6EaUbV9hKaoIjDLKqnu7jUy5OqWrfvJmkjzC7M3y9YSX-70ZGkoVY8oP6gmxaNX1gqDdEGdHv8zR5tIUVqO-MQlCW4rUmm9mm4XkA49Gd_bE2Wz1cj9vGwpbRQrF9rdPQhD019vmRCN9X8mmi_A7qnU4DXt9LxYnX5eNisMT7nrrK83Nlzj6gockkVvk4u-brYqMXe_GgUXpk4w3Jen5m23DVKosG_1eBJIiO7i-fd9Ug9gA7OOtbLxG7z4KkbJRjMtWskZEbvF858aI0gXR1ik6vxLrICpbL4c0v1DscyyyqhnEN7VJJB_j6vWp6WUVPvejEsAL3GE68P86b-nZ9B1NTrSe6KrecfDzXw27bLZuLFOQrdXqy8BEavGsznco1FS43aRxGT1TYmGIx9NtMQ2Mf5Jajy6JiRXGWVnt0O9yT_MPCxoHvgkhRRQibyoUimPGp2t_&searchType=return&searchBags=0.0"
+          "uri": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=H3TG2va0FXNw7OkJVH1_J9mM9ueNn4cuewElQTPPCsEf12sX04giY_no_me0FEY-95UTi0UUY6Ro8k7_GCs7-ofZ4iEvqeVAj_28wiMGd_ch3FsQs2F5g2Q1HM55d_BarP3rmoygiFKd0U5-1X8dSIqKAYvkpHTSJtPTN_vgX-gom6dAcJ-SrVdLsJE1ktaAkZZsYcHqeKwzSlQH2g8yVRuwKPpWsautW7E2bgStZZIinW8XHafcFBqMdxT-E1jFFxVEm79QSQl_S5EIhUM2Ow0s0KKcJygfzW7X6tF7xp8CKW3U4U4LA0SIOzE8pa4B1Ai0SUgUsJc6GcvY4q6YsB7ND37j1XKVt0ZsVm8UamKJwV3aVS8YkkanGqmPoNQNdN-fTsIlUAMtBsYG9iHHstwwQd33M_s8Vjb2AzYZF8Xxm99WOkuXASQrGFLDQedhSxHKW4MFKx70CwDZTa-Dz4RMxUs8ZLP2PQ-sZIz-LPszlew_ZOU_JoK3RnHyiXlzgBJBFn6T3zJNICGa6-oqlf_A6781aZMymMErLnjTvhHXuiOLF7C-gTj94JynF8KP9jobR0rAGk0qUtsewq_SjO5PolLnHUQfkxZcT5gi-4sErjgkVayUjCVX_Qs_BTKAfom4zAlApKdQr4CXa8JZMlNq4HX7NjayDtlNMkinM6zyDYguDv65BwfbiLuXvZlYh8ryQI3EsJsQmh32aL3FAF3BTudKyFm9_C25iyAI7jrFhCKbLNWYbHX1rxhVpIIOc0D3EVLoAJqfnH2dBBcvxsk9ASMt57j8OHj93kkKTCwacRiveEybShUNqofRldj9e0GVxnYndXFpKu8zFlzdfz96e5k9SAT5o54uIX4r87ew2wC1HiMIUBOay_9E0-GYMdMh-kqy6v87z6y-AK9YJd51VUOFeoIGrwx5UwCqb9K5EwJow86WWzU8HeCBPUEgAvi_LGnEDsg2dkyAW3stYMzR9T4H9OOYZaqDAaFxvdvx-EqBz8VFpc8sMPA3Qmhunm8GmkBKGWBwfNLW8y-1CkOCKIKwJuU19Wk3zySiBCpkcIUFPqd-J77x2JN7ncmi5J35pq9Lev13179ctg9hqw_l2yApPfBCk32m9xKucWhJWkbCraxx9jchIppXvvMJWYrIDHJpfGHX1zCk1fg-dpCTjinzjgJ-QYBAq-sRt3MPBPlhlpbaR2QbFmzRSokpc&searchType=return&searchBags=0.0"
         },
         {
           "title": "Skyscanner 어디든지 검색",
@@ -2353,15 +2409,6 @@
         }
       ],
       "history": [
-        {
-          "timestamp": "2026-11-20T20:46:15.334Z",
-          "price": 165900,
-          "depDate": "2027-01-19",
-          "retDate": "2027-01-21",
-          "airline": "이스타항공 · 에어부산",
-          "destCode": "KMJ",
-          "destCity": "구마모토"
-        },
         {
           "timestamp": "2026-11-21T01:58:44.808Z",
           "price": 224800,
@@ -2568,6 +2615,15 @@
           "airline": "이스타항공 · 에어부산",
           "destCode": "KMJ",
           "destCity": "구마모토"
+        },
+        {
+          "timestamp": "2026-11-28T17:08:21.568Z",
+          "price": 216900,
+          "depDate": "2027-01-19",
+          "retDate": "2027-01-22",
+          "airline": "이스타항공 · 에어부산",
+          "destCode": "KMJ",
+          "destCity": "구마모토"
         }
       ],
       "errorMessage": null
@@ -2588,8 +2644,8 @@
       "targetPrice": null,
       "checkIntervalMinutes": 15,
       "isActive": true,
-      "baselinePrice": 302200,
-      "currentPrice": 275000,
+      "baselinePrice": 291400,
+      "currentPrice": 275100,
       "bestDepDate": "2027-01-31",
       "bestRetDate": "2027-02-03",
       "airline": "Hong Kong Express Airways",
@@ -2601,25 +2657,25 @@
           "destCode": "HKG",
           "destCity": "홍콩",
           "destCountry": "홍콩",
-          "price": 275000,
+          "price": 275100,
           "depDate": "2027-01-31",
           "retDate": "2027-02-03",
           "airline": "Hong Kong Express Airways",
           "isDirect": true,
           "duration": "4시간",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HiWGY-Ub3kAXGqy5IeTQ44-Fli5oWyGOl4XfQ0afza-uVZdR8GcvAz9fnwyzPcQTbT5ST7leIDnZUYTM-l1BCfX2LA5TpEpaOZkXobC1vjJXOXn53Auno4HIzBIxEeAvZ8ez0GGPrwdcN0hx9s8Ejmn0VyfYI0nYHCC_ZC1exvlL7WdaIl0WvDuhfz_ZMmRR3Q9Uhdb_0IERaTm096KoWW9z7e5_ReIidNXd4JdB2BP4ndtJEWR5hK8H5LfwE8DKguig-h3gqfoMJsm3RKcmGCAMmA1kvQDCPVma2i_96Yhc2nvRbqPleg6xL30E8g5IIIeCDDHUnz-2JH6aeqq15QNYTWmUNj-JcsY6GT7GD1umcpM9oMaDszlKJ-zzF-9U7sxGDRu8kru2iwIqmIBCs2cSyJLrxHti6bUThP76QolSr6204K2IFFMrsP_fZ1BThsxLzjkVclousfppCquOoVJ5t5NOchl2xbqAYK2BYYPrzsdZfkD7ASjKlLOgThKiASET0qwyYjFb99GdBYMnfeZOYynTCG_uRGvHEdAoFJmRKyS4RsJdWaabdLh2ZqQrTFtk9RmA8sH-rcun0xvCMn5nQToDh9ePKCGM4wUEiIM5OBrF0k6HVrhl4xTr3VkuQHfMFZ48mRhe8Dqp62E4Cvsld9Jq3n0wYln4HAAL5Ulis4rA7HRYLx8A8DbyvJl89intUpeVm-fAVPAHon0v_n_XKGuou7Fff9CMBHKJ-Yr0loGBzQIyFetif3pqXwx1ru4F3vHTDEy8B0mI46lJee6bX4UiH77rYEn8IP8J0rjIQrrlaIlaike9jD1FRtiHVdpi-HFQCb_FX634BlU0oAtH5Y9_p6v3vr2zl_sW4_acsq8Rap9bBJwiLplT1rpBxHQKzTVY93PneXB4PPbNifKJ6n0zOKfaAC0rmWfO9iF2FWBuwngrbb7R0DcJD4KVEmerJ9qM-ltpAWbUt3F1RyvzJg69PNnf3n_JbaWGexTH_LuPmFTCDa9g64y27ZCZVD-SnsxIvGUZV2kQLxnEzswqNLC_3JK4rXWWV5NMRTU8loLN3fCj_ZlfvqYd6NYVO0Gf1h3WvXpw58wZrfPvhmy_4-fvSBiI1j2Jp5STbQFmjSaRf97zcJLqeH9GcaKzs0h9nXl_LvVOevQhkHUlcAzJhzHdD-WT9E92Kre3WznjQbO6EnVW1OSz16InDrjtJubiSQkX-djoSjjuZJSQHr4-nTRfWTCPTLm8upr2vWaA%3D&searchType=return&searchBags=0.0"
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=H_2-BMnGguLBq_6TZQQrFclTuPLqUc6SIf-meTcPecwRx4-nkekHpfgNdFD3nALhNl5r2nf6fuktl1cc-yITQmwxEYMYnPKfmrojy040exFBvi54cCJSVV_urhE9Eu6odpxPEGUrNPaXMiEiEHWd4buAnlNDXXFWFozD9U3Wa0ej5Mmv5kfv9Qtv54Ke5VJkdkV5veQBW2J4H96q98FtNOVU2gMgDpl-yS0IVWZ-WawSX1DF8RWW7bNAf8vvt6drEpunchCREWoglEGzpARN9f16YO6ig1Hco6GAwLHnqQZG8DeCzBMg3Y7mSUxMdSMATtg-jPcNXnDNSPIeaSiFHwCFbpj92m3mWa2ePbkYiWkHh9lJ3QaeLZvlENnYJ3CwLGz1Vywe7pQJVH98OX3QbsZYEDmsQB6UxPI1guWzW7SNjbeeJBEubAhRFHsfnwYKl1rDZmZcHXEWYMgPULwOCL29ckZSOExr4m0-9nNgtT7PoU-iqmCKuPmp5KvjyTnz8nZ0ziumA-uh_9dliyNY69nQmUpuB31Jt3OvKdMee6zpD_umORixfOPWGkaj897g76ARVtE51C1dQe_2X0_Bi-RpS2QJ7EOxZP66eSDo44WXPMY6FEYJsER3tnhaisp6YCflXD3eAcKmtNfkN2gDs_VKVTaIihYZP0x9EPHIHSBQTIBlXrsJWdDU1DxOraZOzFjbo_WtyWaR492OcFdrh7XnWXXtDT4_UfSgWlqVHcT7YBAasTL1NFqhEymMgawf9yIt2IqpplB_ycbs1GSn3gPf9ABf2UD_sHjQpXeZLWMPvoQ2z-m_Do4sU7uk-jnKDR5aUxWamCkF-auth4AslI8h0AOl_CiSUv1ExqOva0rY9bzd6OTgKUQpX3xuaTgV4emi7xL1sZa3yXTUSewkEDBxv1LjCRiL6ydH5hX5Myviffg6eso_xkJpX7NhxIE3mtQP4aKoXP-sV5DNArGcC0x9F-tLdE16lD0x2cvwc6ARgNyRzyFAfnvHoqswceJt3jhog1ual4_G-58WDUTEpeWyUJ6fgEuIWJ7qH2A30PdsVhIknbJbtSiE6dTwUIY1qJ9LBcr-xfEbLtaO1APIT0arXA9s6IrJCr3cpAqFdW6r9G6J-MjfCcQ8R2V90K8lK0AqAQq6xzyuQH1QXjgJ_gsH_piUodBY23R-S3ON_3Z0FHgQmTLieSzc9uzCZCYMb1E-FCIbhpBR6loa0thVJIw%3D%3D&searchType=return&searchBags=0.0"
         },
         {
           "destCode": "TPE",
           "destCity": "타이베이",
           "destCountry": "대만",
-          "price": 320700,
+          "price": 318900,
           "depDate": "2027-01-20",
-          "retDate": "2027-01-24",
+          "retDate": "2027-01-25",
           "airline": "티웨이항공 · Hong Kong Express Airways",
           "isDirect": true,
           "duration": "2시간 50분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=H6j2PeeWs6Yd_ndhbzsvIQ1OwE1QPjUFN75G8-UEpaTkV93JeIaKF-9sP2V27Cbls73YLQ1KWsczdb0AEFGDCKVMR9zAkT1YNAu-iVxgo9JlmZZx0pjtf7DDyScGVHHp_fU4hqVos-C87QYD_OtmfLQleHzVtYrA6z_Byxx4MQmSSJahrZ2MkXAdIFc98SgqKvYU0KY9QX4D0bSXgNVdfWP1S58lLQoWcOwmuZal6RY4swjf_FnO9tXwribyUKgCx0ldwaRs8u89X-kyZwKsOipTz1lqM8FefcPD3LaWfOVp1-OGd6AB5AApHSpsr4y-YgcUUqLs7_UAzeiKFSEZ45JYYRN3P19GJP8itaFPURf8pWzSLIfmRvnzkQc3n99Rd412xw8VBwtuwrIJt36mYRRZmv--UhSp2MMY9__DW0LN6CTco5mRXR2g7Mp8VP0otkXgfCNuzdpsvGKy6ZyqoBUIeiXZJFpuJ4qr82AgH3V_T6c9ErwISoiycCb0q8qbDIj-OxULx4yQWF3IOQpU6AjFqj9q7kCvHvgPyLtHB_ab9hMd6Ty0QxNRGQL8DXg-es1S3jfIFx54zLtdQj9LB4GVduX-nxVW-KuG5X2imh37YnfFSGBUSI25cwKq5lPCrluvMn5bYl8BjT5FjtEQYG7OxqZHRlLwQlQ3R_lSZRm793OoIk-Xa-hOuL4w5DS8x2NJgBhsPDjs3btIdeQxqiRjDbjBkISwgxhkASY5T6t1VhH5uaPDbqZMtmnzPxfGs9hjg18y_vKC018NYuVvSHGyrRIMpOCzE-ADgOid4qD1VNRdk8hjUHubh1M0QaDtWAgjfKsastbfSWbukiLjOaQSfwngCTeHD4A65iKhMtKjcguNZ1QtPzlhgcdXW8cSXOrGUvrCBgF9pyUd_yuIVILvS_GoLybtcDbD8C4GmpH5kDtQ6XZrlDNL-ceKxjCvd_nPW_Czipc8Y9MsQasbKtdePuEx1C3nbUmjicepGhCBhSuvFFaogs-9-PHWwTbOSL32nq3iRKuSptO6nYYnLU1W7c8iONAcHPNT2K-TJ1YTjJ7UEiOYqCp6rQq1uTqxs4LqgmYh94djpzrvfWHxJTAWLnRZVGlKbPRJErlfcTbR6CrwyMlTuTmZ-dq4WT5p_JsBtFjjswrT4oWPY6AvB5vLF6Xa-Hj2BqEIjfsnoVezdypoJSdYN_kipfMN9ovw9X9XAxGpfZNQJrdmFjIbHaGU9iTCGuhKDTPUgb3L7FMQ%3D&searchType=return&searchBags=0.0"
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HUnKH55QdOZYzheQ8H-V9b_nAJ0quuA6dv5YzpE0pApmquuYf5QVRWuApF7PLaFxZFf7gS29WAR8XZYAYHu8_syTmCrxQT2veEpVQgwySHHt5ofWY-zUvptBnkXuPVOta_0NXGiE9Jcnz7O1FGWEA1xDGsEJ2kOcubKDqk42vILtu0NyllZ6Kvm-G9x4AYRPuOKQnzxGrVoI2-RQoWg_pWv8-UwmFQbddA5SIyi8gIk9CZEGFKp3fWzAsocjDIaQBEe1aB2Te7BDog_M7bB2uGV9syli1cDWW552QbK3Ry28NllwVqdDDn2AxI2tcYdP7SOZRxN0dUydDFuxNx9qVho4rmZzQXXcwuTpqPEaNQ2ZJH1tWDkSA8VQUA3guodCiKIS0qas-9k2E4YixkuugSorRubvugmhVvygZTpaaq0uqnaDLzYvzIKk8xh4-9oBdOV5o-u-ChZxR89G3Bz3W4ALSf0F2kqrdYnFZMy0TH_lowyq1q-alkyaAxvyi9h53rJuPU45KuSIB0Z7I2imBPz5RchX9Lg-XPl68ND3upXTyTe9AeUbGYVP6pSgi9ycE3oe3RC3e3SHTZQXE4qlMf3OBdxUIaxJPH4xMtvJpakSMMzsXdt3lXJdNN2ru54ypuZgW-vyf_ZHV3GZ8h6hm2ian1vXNWifLUSx3yZWX-x9SXUBGN8PFwsPXbw4MQLTUdY63IV_kll5FfP37ST7j18dj84qpyvQiaXkTV9qZoYyltv6xQARm841O4wDYl_PbpjUKHN_Mmpk7CZdXKCv23gXe3buzV0EXiPd5L20_wuX3OxQP96LrmGRUUgdPnwU4QKvJ6vKG1j5z0UDSDXPDtm5POHoD2YDrlgxD4w87rOLFtcYewUNys4ndklAGgh3IFxgeHntg1KSk520v7zn7MyhALLPoQ2nYJ93i41kiY0QOMJeSV0nKX_GYCsYiDr91z8pqVNg9etO7-5ljTycJZsVEUcy4p1FtMKAqVw8To5iVWciRMKSsF3i7A5fgzS7NnIA1sfMkhKG2GjNhHL-fYgY2AMZzAO0xGkzkV69ezgDUqF0UL66gSPg43e8dBf4VvMcOd1XR-d79L9vM3mCT8o8TJ1VRqo--6NPDcAP1IU2IiXlOZwroKpvJqDra669BZ3GaowoCGO5GU5cHoI4W0Ikl1Dj3SGCW5sLG9I4FZ7OyeEDbVqel_VcGJXnbeXq6fc4X3svHnD1f-1sgAkSrs9Rwj3ITCrNMyS0Lgfy7wcNly6aHM1SIpCw0NcAScfmX&searchType=return&searchBags=0.0"
         },
         {
           "destCode": "TAO",
@@ -2631,55 +2687,43 @@
           "airline": "칭다오항공 · Hong Kong Express Airways",
           "isDirect": true,
           "duration": "2시간",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=H7fb1CgOe_GYv_ShJdeJ6Vda5LcLZqMbIxZOto3OYPK3CnONqtqlVZY4rS3J49WQ2fJfmp94L4JUHMqygSrk1bg21tuYu_YWeVi-wL7NZhTBRJn9q1KbH_8SmmQlJIiZrunXILI7X8JEyU9W7lIHbfQxU5ndY6Mj99lOZspX1rQH_au-yfg_jH8edAZ-ewRimEiySGpBF3Tckl1if1pHz9ZgmDsKyCmgjihNEcGebqm6Bhq1MwIiMgi1xaaP8uswek-uhac0M4ggPi7hyM5feeKSm3zxmnaTfUys5wFTiW1_aZPvP1en9glM2PdbzHimDAEX8jsc34Bz27wTjHcx0OEnlm5SifKHz2VqL7m0fbUxPwgVLOBaHsxCOwyRMJgpSEUi2Sxi1Gep1RhwUd9rPhXu-KF4ni-QFTEksma7X03JE1vf63XpCZ4krpQzEy05Kfv4TanpxLk7RfeSlbRDt4y_lL_KJw_uOkcqOa54qHbpPVPy4paJCsJvmdW2fLj03YsnihIcSlV7XMtCgVNgwrxXpss2Pd2UX6-Fs992aUlePpLhweb6I4LPbknZ7RE94p67Km1POcEUY3nBVu1jGT-tSA38AqH41NS-F6_aXh-ORoX75qKC_LNPIyMPuTzHgIPX4mDBhj5fu48FCR84A9VEdhXSvzkplm6ORT_LhDsxr9NpgcEvYcUg7DTEGxKUk1sXvmIMW-jNX9FcoRiDzbJXz8aFdaQb8_Nz3kl5UDG8nd-q-UqsDE_vfwbykFmithHkwtafstbjef79tUC8l020dzTi9aE2SmOtBLrqHdgr0Agnh9feb6OvwH8T-J3PrWOlM6uZyazO1O689chsT3J5ESW19KsnBGHyUEb_HvrCX4fN27N2in7EXUqieNGuI_TeHiU40S3oFGj9mIe2xEn9zIANkgIfZU6Zkuf2OYfci2zj1NQEmFj-rROdtMB_inyjuUkFZ5R_6RALGrYqjwTb3a12jVj9KODq3sGb8Bz3uRHr8yDzJc09zqPBlnIHmQmDHqQtGbEBwIVab2G50x-w_fKG-mJh6HUQcMI6wGwci9EUV1sUXLgjRNM2uoisRqgHLoNL-W_obyWW-jwh1pJbNIMelIHA-LIBWXSf8hKAFB4nuEro2VzgH-SnznD0SmEDGSTsRLLsfel63a7dq7bNoGMSV73xSnMTxyfaHwrbVkoCJdTPLzObFxANGNbe5PwcHQ5Wzh_lLv8FwCGoGeqotzOUAUUoqoMDn4otpL3MaAQiFxvbJputq6VHN1dva&searchType=return&searchBags=0.0"
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HXQODJDhpa1CpEoVQ6Srm67mNYuEQn9cjtHiyDEoFw8Fwn-YqzSqvY6nDqqu8bQ-GZx-tXlCpUqdqyoS0EeDFh0q1w_eOx6e6pO5X0oldtZw2A37axxMyDxdpzi8HjnBVckNOtcsUyvymyJE3Vk3bgX4iq4XIWQDl0qVI_fj36a2Bem62yddkUd-TsXE6jsgtszhSuIzjgO0NdGbR4wANDuoDtuXRlpCJX8fLtnejyUupeKJv3mzebOULkoioeCWju9aedQ3YnAsNKgM34yLCmKwV9qvqwm94c-KNl2yEs2nEtM85JKEymvRZ3ABPbgTRCn08p76iSerskOUolGhIIP8xLNiJNx4wZhCLC8KGDHEQ9qJjVYGaD30vhGrm6uhvpYEioTV-aXbrpSWGbv4v9Msn7S2CKlG-7teYP6ax3UT_HE7PGh0lWshbiPuSbMyZMILe1OMQTNdRAmbpDc9bLzGsW6D6cqbjp67ZTHQE1I-RGbCXSArP9G0w6o2LtU8PIYu4TCVtw42OSFz1B6Vcl6fEzZ6nY9hmD4DwZEzcdVa3pyaFidNbECzheJCmmR8G9gzXxeCJX5n7VG23yLMLM9N9aQ2Qj91XvIuNlANmXTNqzBbViTYJ7rIm0IdnfVM3MXw-lz8Vl4g3uSV74IfEn8zsZycVt67VItAF0MfMMArWxhLwfjnN5OmInk7vvcSuQ8kM0cx082KqyOF3AlMh360H9t5FFAiNCtXS2Mkmd91gvWPZesscYcNOd9NMs58yZITKkkbzpU84ZvbO946nHlcYo0V3pDp-0IMuabjomIPm4OgMNvz-tSUmlkoGLZdRpgff5XYnB6u9yaigLeK1YJKIyqehkrH-NSfRBF3iuMDsEi7CGkWkvpO3zP-G55xbkVaXmc-ehGWQWGJWzA2iSJhLmFDqGAH2gscqnEA8ObSVtSNQzcKI5XUr3sE0Hu613t9rsbZXLArbeJQk8KeqOIjwyUkEbB8iyWhJDX5RKQWsA71nqn2tV3GHos3ivO_Gion7u6pVO9YOSTEY_TN5AHddmV3KG66zWNeBEty76SMPwcjIzUwvGuIG-dTTCxu89Enpvi4w95jPpFdgH2KgsBQuDq_BdMDLonD9oNLjmej6UlkZAMoVein7dagoWbqjrLsHY9swsbutYThldXcaSOfkcvdB9raaXGpTl4F_VZqqIdTsPVyxGY4ExfdQU7zSyNTfhd7idxr7RfWYmuuBzFxxTQ6ILFNEd8AfZkaFBWN2LSXaA6VsitHzUAfab9Dv&searchType=return&searchBags=0.0"
         },
         {
           "destCode": "FUK",
           "destCity": "후쿠오카",
           "destCountry": "일본",
-          "price": 332100,
-          "depDate": "2027-01-31",
+          "price": 329200,
+          "depDate": "2027-01-30",
           "retDate": "2027-02-03",
           "airline": "티웨이항공 · Hong Kong Express Airways",
           "isDirect": true,
           "duration": "1시간 10분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HjgxoRsqrQUOEUhRsxQiJIe65B6XSTMuAvAjvVbg2R1aNMksFCkrbfgYLrb08fm8Bx5e1oG9VVwnsC9VMDjDzIHmamocplmEW3vn5L-rMiempBCHqMJwv9xUogsTdpZ6listTVyLmEsuC-q53WOkoI13PT2_-TZeW03aicXLWQpLgrC1ueLOQcWm5bHIZyXSBpIQyXTrQHhZMOUMUQMIf8Z6L_sET535E7LgHUXIEx1Ck-3t-abH6eeGagvz0PSTxkTQWjCc3Ak76A8FDs_qMOi_pYaPPSu9Y4F4MvT6lvL2T7U2AGCLlYbOtXxj-bZsCq83aUm84Rs5dcIQNZIgdNCHlH5GbrPJhrZpkrh3Vcv9yifAqC7BlzLuPEU0iYP_5zQGTMF0dZn3bn7iKVvG3c5VJGTzO9gpnUT0A0gTNXCVmFFjcDUlwdWwmDJxuxtKLb3VEpxWB4ORNipJIOLrQLWyDUOq6keZcIQktDkZ4G3jM2dFCpR4CSHeDkYy5aUp3AtIV-_TmXlcxk2XSBooP2YEnMq-r_gHmQuJR5p-aYqmgnDhmYfsdkhDIweLgycHchTrIrzfka_-Rzcned8KWar08SyFkd0z64AP-ohxP1VfOPaTO3E6wQvcTi7NXfsIzoUw5MkipPZOm-BJxxgumq-vYSh2U_CpA9dHxYe4fatiPlN0AnBkKQMLj4lLWz-3HIjcrWr8nOPOaasOeWp8-MRQ0MfH4ZC-mhtprcTYQ4D-PPh0xHxlkjPxAHLHMqXzPtkQlI9gaqJbVgry-g14oHpqwSwOnVSt6de3je62cDmuCGY294C5iS4iuV0cCEka6YTdkEPGaMS225tLf-0O-Pp9M3ekNpTWVfrurU6RvMtqMKnM-Cfl0SR4dbrnyu4CO0lpUS_oDoJ0dX4d5tQFSQRhpTokOny0abw9msCdfRooteon3zeaoeagkgT7tcwHXpyGDIpHGsBp3DSkdxrLG--PNpab8M7QNc21bELTFPkm5xwJls_vjA9zk4MydbSw5G_90t3YiNYHjIa_AQK1vwEdu7WoPN6J1KUUjAlybaJCbjy8BcQYbtKD9Qr7oIPkwFqOuhi_urt_8gNVzewa4BV5Vk6F0P4Xzir0zgUnQixo58ipFYsa4wn9SktIeDCMWAAqlJWejQdj4B_f7riziYzNJihhq0vuL6Lk1GGFu6pqQELJokUXCSRr5QzWF5FbE0LLW7ca_OgFJ5RN_dX1XLd3fQRLw7_Wty8uE7_1vrmI%3D&searchType=return&searchBags=0.0"
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=Hhb1lh0_J8lYRWigq-gILRMtf-tQClQg1XD5epflDaJXX7lhR5YBq72NTWM826Z0qO3h6dduaU0Vo3Zsxprmlv75NWgvq_erikawxUe68bkSxsj0CVi52iy9QpfyYPdsfwPElu3CAa-L_y35-VI03OrkbBN_Ehrj2q0cxsFNLiof930c5ec0vbwzU3oEnki0hx9SiBKGWKK1b3eBYk-og2P94VfSCSki-gkV9367FFMP7oAZo5Sppfrdwkppw6-C8g8Idklaniay0NxjD0kQQfQkih2qcx8uWV5F7iP7dLqBLea4Kp-XO0L0Ar8RFzNcV9xkI-I0O6U9GSUbT2kL6uiqsr83MNsPKuPTo1Zt-qfplcUxSFu7prnbwSAEnlw_OTJzteT4Klwtmxn5XTtfin_FP-u67PMY7V7YWPpzO82Cy7mNfXEVB9nj5JCNqMXl_ygWc-VxJJl4ru6kIJVYybwiGcjettu773sD8Hm8VAzKI5snlBKBLL7O4H1gqYNfYEq8P394SWnJU0GIBNMHiOGnOeDlZSPb34E8faVBOdP6nqAMp5D_D6BlEzMTHbGTkafas4YDP1AG4L6GdjBzQNIb7bvwnsuZO34kdccyNQRvLuzJo-iW2nA2S-9Tbt45QUcbbsOuQ4qPnAzYhmYIOsjr4IbznwxWOgyW7RvrFnOc4WLs9FeJifAVgCXKAV16BUoNM2n9xwTbyeNSOFNZeHpkEzIVfB7sp3jEkH7i0tPNoojYGJln6n9i9HvTm5TChyl9kyXK6dno5jsVPb-N-Cyu1veX9Pu_H4dGI3rqCJTCnc9nZmkKK9MLj756kdNN4ZsSuBgqTouE3LKENMI3kedskM_qMC-Vla7iNtf1e41SNLNowViHhDV6eYka_z2VLEYxeMb-52OQzJAjDmjThIuNs0H0iJTfK77zUEcHDyxpBdQVGbFP7G7ilJ5Dg8kCkYcpdsGRNdnqvjXFuYfJ014EH29idD50azMJg0Q6Zrjkl-NvaY1X8HTlOC25AxYWeMfEJxQGCB55K1IiMKrJ80KHuE1l5oT-Lh5IzTu6eYWPC-Zb9tifs-3zEDFM0a0QY37VUhvVfbb0111kegumGDuquuFPodYo7KACkJ20gaoA2AZ_YfzlWfm73dXXP7OZY2fESU31fhUUM5l3YKJNgFCk1xKKAjB8xGFwTrYKuTTGhupyWZZvHxegszHy7Q78MWIKENrX_T4KscpsEJhZOREna2Ri4wO_hCZj51eC4NOw%3D&searchType=return&searchBags=0.0"
         },
         {
           "destCode": "KIX",
           "destCity": "오사카",
           "destCountry": "일본",
-          "price": 337300,
+          "price": 337600,
           "depDate": "2027-01-31",
           "retDate": "2027-02-03",
           "airline": "티웨이항공 · Hong Kong Express Airways",
           "isDirect": true,
           "duration": "1시간 20분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HieSFYpBSA2bJByJ5xPQXmA40_0bDz_sJl-gfJNridOWSSqHmmP2R0uFW_J7azN0xCBRtUxbwPtjply6a32yLb4Fsb2wNQk3NT_IzqAe5Lxja3qy8GHr1TCrB7eBPs369bW29wdQc06CCjrblfFUyB8kb-yyv4Xa61mtAh4KyS-3ENhf0rkJmZlfHjcXONcsOE2un_Sc8_-NakopOrdb70RbOnZq1915SK9jTg7GCs0OFJ0FgGUW0l_fDLg0NrrPeUVP-CKMAabNzyUJ23ONuMfp478qpnytJj66Yo5RjNB1w7939ZPgoIPYAHAh0QIWX4AKY00oK3obPe4xhCxwxRdhbVOH9ihR3FUh9v-7pi1IpH8tUSdpQi-fv10KTnD_J2xxfl0HJIL7o2NlBXVl1c-TH4RkJfJKdpnwRKo7Xrpmld0aCMn3IWkeQADqBjP5Qxzb2O29bX-wj1ChMyi12L5sek4QBdt1TLYqD3PegXNNmfZt0Wb8gMkl3ZFHRAS2P1pDFEkZO8AxqVQv1Lyd6wCJrTBYa8-3pO5VAzV1kSKoE7YuyMFTxsNUes-OiNUXnX4to88_2dVts0obudjpfkA9KJPYNg4SOck2YlD1RCaNFudNUXSCP7Gi3wvj4dbOuB7rRu0MN25jVw8XoHZuPV-KTqGEeEe9psbaUHmU56FGL8RjjvZLWA4-6iR5_Evj5cf1hf5TFP4AqLi9bZyGTWQAiuZ-a4woaBPjp5Ki64fk3CJ073Jx3Y4-GLc-bt_cgoQYKKVJwEwy5K9Up7gYzPbwjImCnoP71kHD8PauQmsDkT_pc9UbQWQoY6b4VbgZW2CK-I4MtmT9XvKmz2CxBRCwGG6qh6iK1O5ZLg1FZ5bhksOA3K7NTJH56yvfVDvcdDW1DzXjD7-RdIQUdMNhgV6k7BpcR94yYMXSI4u1OnkIiiygl-F1VsCu8myGXcsWPssJKZXZMTWBSV_rlAxmluM01rmdvWVgZaBxF8TMwEQTgoYrowxzFE-LxCAZbM8_rSYiNL_f886mvKFVpKj4iHYDa0ukxsSxaloHSs9Z3ZpILRzalkxrqbKL_O2X5PjzKYssguTkNshFfrcVj6WQ00rE5ljakj_j_mHBl7sEzPNjs5Q2mQC9S3wE0621JdFejXDw6FYP_lghFKKTssjLOO5eJwK1kjdkVMlzOoJIM_5akFDzZ_qJ0v4Waj_A-CX0yE-gFWoXQ3dUnoAa_cxiOH3M83a2JDpQ1CVye4SofJqo%3D&searchType=return&searchBags=0.0"
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HBtyZqZ0AcO4qKYKpv2i-TM-_ZSMpCrRex_WC8xtzLWQo4uM3peTcI3ggEConQ7aynM_udFmlg2Zk2dPy59woxjDXX1_zueDcjrfS-QJ-QTCCGC2dyJ-veTlQs3-Az1AQvGpiNNGhksM142IIhnngLDVE1CxXES3qy1L5cjFXqHN9lvZD9COk_s6gqLxUFZ_xW00LPtacGrHJNYiFri7DLy2jOTH3aoumPkTzxgQbfCl4O5be3k5fJnftzQr4Lv1BFXu665AC3LXjdHn0KcfvczsJx476P_at8VJ5fuZVv8yUKMulS092EgDF6ijFPmoKc3MHsM70bcYuafRhmN2PI5Y1ocebdVV18nw_um08jhs0XHNQvCyv_lD5VWzzmOul940tJ8Cb-Rf-XOyU4eKplAaqeeFbSozJFLtnyp90aWGeAnHEuF8Qvq1J9qavwh3639LpqlIOl52dsr0usB6GpMfBPGKXcnYjam-U55roxXnQmpRSuRUZwYOgs2W-__y0wb6mZy-hWHu03YmTQqH_uRdZYmzqXw0DSZl0KWxM-y1tceNksS6XIk8Ye2yBxrzIN0KLiSrylPaTTojsTsN3Raflj-ADJoYjHUqs2Weo4wDtZQC4-HZ0cQyDNT-PX2wVLQKNqA_f6HpEjbg0hd2D4CR38Kt9Khg26jVNvsFGndMpn5r_3YHZuasAiknr5UpTl6i8N7A3zCq-XAe7XyFjvmOf1iBte5AbrpJOwcUREi2E5phfO5okv9rNjpiNJ7ma48IRW65UamC_i1eQ9dXm7NacI36qQQ6LkalVj9SzusWZ1m5o2dA-RdwRO-A696vQx6vX8R1fFqCiOobuYTx164ex9B6JHvPLwoVmgMzxscC_6qagjY_pGWD0i0F7YT1NPBaTVbndjp3kHmd29kbfrgLS9mUirwyqonlN2cyMqxYId9qgDyXuOx1gcR81eezZod6djlExawsyilEX2qhcTefrwUNxVfKv7z7Jj-VWzxg-LR9S87HP8ne9kYZowhPTl_1PvAF9KT09doluO98tBIx-FBOWBtaPmNWuFM34WKvhIqEqPPGoVcVUe4Yb7TpP5rcGaRKB3gstxEj-T30q_rwGMVepfp0DtS_34Pyu9HzLEQlZFKTXQGLJyvQmY8T1_FfA_D2_JumgPvxgAQQxbQCfDHCbzC0Pu1KQ8udx8Ftcn4q3yV8xLVQG_28jpA2T2WF67s0X_rkfd6KgPZSAoWZGEuPj-JGt6LReR7LQQkU%3D&searchType=return&searchBags=0.0"
         },
         {
           "destCode": "CXR",
           "destCity": "나트랑",
           "destCountry": "베트남",
-          "price": 463300,
+          "price": 464900,
           "depDate": "2027-01-25",
           "retDate": "2027-01-28",
           "airline": "티웨이항공",
           "isDirect": true,
           "duration": "5시간 10분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HwZHkS193PChMcG_PwNPSO77klLeKL1LfJzde9aqCr-TsHPOSmhz5MN0b_WX7ZWcwriE8fFEjtsVwBrADyj1ED6iF5HYufhkCGuIg4OpAanODsONwcVy_tXAP2cSFyHuGjy90jwrlWiIFEaPJyrzd8m8ufR6HCvEubu1VZ5nvrLS_1kamV9hZ17JqhFM-Zc-XhDgeU8lyI2n-ZMcGyOoeywkrMlpzHibQLm-w0M70bTkiHwXlp6GdMzrbYsikeHz53gGMvN7U5NmcPo0dYUTBSAgJMKN4zrmshJoGAWhsLkrBu90pUl0LREI4eDxD1bXVajSsdz4jJ3vXSxpYrQpu5n07P2p2lZ605Zfc7jR22fprZIumq6fOvTvTvZb4nnErltfmRoU3frAmtD1Zo6sbLNr-t0LXdScIuK5sitFu2yFqnRYodgG0IHCRoDHaCrmuZmarEqAWb0G0L1dYIbjR5CYQ0uEDj9UDLmcdYd1lhcvSEqhJTmQho1AYW1rzkgRUWvff-FeXF9oBabWQ1W1DpOajDgrUyfMIPN6Vl-hZP72fUJ6F2nHamgienbSrTUQZ9KV2y4aRacicJWpJ59Ic6Bdw0SAH7__7ZK6p4rulDOBUeBpnTlwGYKwNLXaItQcxpAV9ZZxpuxDihPcdoQEp57Iu0k8HsoJCy-JPCkFY06OeXyGbZFA6quMSf38d5x9NrJjfyrzJOu8JcOKHMBKWbeiKbiZpgc-dD_lR1UE5ceb4cU6wd4uXQGloiOFfboMW1D_O_-UmOoyUhBhm6C9OvcfkehOe0qPShSVd0TAjowXhmLTi9UoVSpKN5mles6P-5czFg5_vWN6H9bXopydnawuhaPiGPkCKrbtVY1zFhqdpdNgf8L_NJQvCtlsWW2i-rvHh1QV_czM2c6gqop7ECOWcDGB16DM3a4XzXAvhV7x9RkRGOdrFARvYA1CXphJ75-uzmIeSrjRcpylxXvRLtlkhuPWTlFGtJ-J5vLAXeeomGVdOque4GYfqI9IOSLVvCIbww7r2iVHfpN7Cuqq-9ouwT90KfUA937yT2zOEb6BVfKH7n8bJg7ulnOFqumn8XHWxkNrgWyeJvTNly4IDB4PT7Sn2NNuxMbh-1CceHCvn7yLCr-_GJRMzlPT7OBVDnG4WmG8N16JUmlCV0LI8nakvyNESah2Byq5vzt0Od68NiKT5YdR98tdGnSYKxbzP3QsBRa2OaKmbhtE0ozHTHWwyAAV-X9arCKzbWTEiWAcN3C2taJubHSbRBGhhbAw0&searchType=return&searchBags=0.0"
-        },
-        {
-          "destCode": "BKK",
-          "destCity": "방콕",
-          "destCountry": "태국",
-          "price": 471100,
-          "depDate": "2027-01-26",
-          "retDate": "2027-01-30",
-          "airline": "티웨이항공",
-          "isDirect": true,
-          "duration": "6시간 5분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=Hw-QtFUcy-OAxM-iB_QSfsGwcYxAcgpEObJ29hbZoi8KAn-vC_dohF3kJRJMx-xUatPWwfq5qdN2Bo7-iNaWXnGX7VOJscwFfsHtZGdSt1nYu0ipvJCPUvKkViCoWkJWyPn38b0p6J3OggZPdoHwJGK9fK_SPE-5xS1HvMAuE8NSEa9ojsUBI-pkwD5-qnAdHwGM5BVbgnrE9ezF8cu9rgSUSrFgS3VsjOxP3LCDioa18-QkPoN9R1F9lZZyZdnpfS7APRR9KRqGnuNCwNfh2ipIodi3mXWzQXRxnsJCEw4mZswjUispUt1k64FbjhGjVjmrduHmg_DLVjQH0CBXnw5jdGWqPFuYOXTve8m4WEPobyoLDD6GbfIeozucvSza-2K7Tl9113uu9DepmkyWgepigBXs-yaOe56Ljcv3hyMcH-PcGmjIZi-bnmVCgy3j6tSSy6l9zCt_zImoDcgwtHCALcmJcL6zYQJQhA8GXkvhNX5BhzKqfzpPPbphtcu8TtD09SZiq2wA3g7BJjtM-R4gJUxYu55MZ_9nC9-cusooD7LPOAjrMYm3a6tdep98YNL7GtkmD7mkh3g14prundS-RhyhLx_IuGXm4oSC3j-vlXcsi-QBc3xA_x3iIx06LkFtmcBToEt-6glCWNYpfGT2FP_-x07GbEn3NwjZYhwGL0B13dbDGKTzAsRitEN_LUDfmGIRBKdzBZsi2W2eCTysXd5yOgYXs-tKr0cAFifgqGJa2OEXhhSnJ3VdzuPe2yTZy-bobk_Zgr28lwHxzj1UOY_wQGCT5s5X0bgO3GRQGg0-b1QOmOsg05UF5ltdA5rcY3GVc2XPGJCUkPABvw7Et0Si-QI9HdkX5_3wSWucm3cqe-ipVTIhvNHyYJHWzjFKlGCuOeQryLaFKqjej3Oj3ebwa0vsbysB4o3Qtb2O94pAiHoh29OzMg_dLaigUga-cKiX4_X-_GEqOUA11ucgeO_9w3F8X5lTfdIsPyZ29DidyMU005DdQyNr5E0GkGzQMyH8RW1qg2NSPNPPQ5rWd3vtNYrNu4RZ1Rj8vC7lkZKGy6lZJC89a3133nZ6KaYZklDmKyE_iGMz2TGDK9Li2uRLiMwnBtnlLTIkm9-hgfVnjmYFd4zImfLGTKkm-pquQGQ25ymQsmHWt3RVFSlCh57zHAONQgddZicI4yjJBDbnUZ1r-N5FC7feAN5YEGVq1fyFym4E6luCKFIsXQqP5jS9csBx2K6iik5DYRkg%3D&searchType=return&searchBags=0.0"
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HYU8S8JXYRhDDaeqfkHrMsKJF2F05eF0HPKfQ72BMIO9JuJi-0js45s1zGTnn50copqNsOckATIB01gv2lr9nRXSvBbnhfyssujWYK8JqI8IHGeZWQ-5CJJu_00NQKLWLM_S_Lx3RY0rlAN-z-CsfqRta8NoNLp8Muule7vCii_8G__eJnUDbKTPrrEZm_6B0jjdi-xIndzzgP0-Dbd23rwUSBHvm982mtgNAyAPqjmDOP_OHWsO9oPibNB5jQ1S4E3i5tfgLE56TyE3UB-Bimuy2XXrXAARmkNSCzWocZxIPNwyjgl3k4jdB7iSHayNNKvXLdAjNrzIyH9f-Tvwr1BDspLTyWtjeSAHxVPjWDleDYVUD4qUQQCLvOZG8RL_e6m2hPKBraRGh5JR3Yj9hGw3zU9eT9yNx8WzlJbs3m8hcCvzacXCb_ZMUEKTontdNnN1Y1j5cRzLr3Xb5pP-dopUGRYl0OObbGtrMJc9O-XryjZX8qd59m9ddjm11GlbaKfZdfByLZ1tNGeTgiaLMjN9t2OFMiqv7TTKLb_RQLaftn2R7zQqP65m3afdsMB4BEKY9n2Kh6EN8DGD7G1CiYOgg-kWM5gPp20AEHyPNABLNn3Kgnd08ZzeUKxkumV_T2zkFJ_H0zfrtlWr7lbhPdlGC2ZQ-XW1Cnceq44Pm13_ELrIUOaCnNxcbcbdHhh9bQjS3UfUBC-FCbigvGq3chVVVJkRYNqt-G4Pspp5OrPUV6gG8PJ4d99XI92FOMeD0f5vQ9BCsxE7HQY5r3I46F92iHdyy_KRac1Pu5bfN6U26A11ZQANcWhsxBFbWCcvkqrXnhmxPsH6bugzSm58l4vVIVEl5PNDRx3rBCKtBxACv1-jptBetB_J1yjFylPiVLTEtQmOBInHiBlzEm0Jm1HJxgvEtZIhkDxxB7Vw4oon8UF_JvKt5lHHJVJwwCLsF1zUBx56r_3V_iKPSVqnn3QwXSpn3a05e26g120pPh8VkuZGL90wNOXMemLSy0VM69xodS8FtJTPmcAx_dWMMeMjJ0jU0St5rR3JYVdEjDVobyqJR8ra0hI2Pljs4hg2pKSpSA8vVcr94U-gGmgZPQfdJt81vpWEpHYS1xAKSx6hdNf23zUYgJddC6DeYOJ0OWLxZXAgeParKrZcM2_7Hc-tVyb_0X4CnsmY8wZ-_-OOhpd2pjomjKlHaSsQVDVTyHZ8i22uHqWwwSPP0lUBjk_wuyZPcIyxVWlJ27WfBoUI%3D&searchType=return&searchBags=0.0"
         },
         {
           "destCode": "DAD",
@@ -2691,29 +2735,41 @@
           "airline": "티웨이항공",
           "isDirect": true,
           "duration": "5시간 5분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HrDfSulvEmZQbRq5rgFm8bSjHx5-edzIYdvAxixnN9lw7bM-61Qypyo4korv1uCvIb0poWO7OEatuwSbEmH6cvUlnrHzBPKubJcYQpFvcOaOsbPMlj75zAsqLctXMe1b0F3tWph4Upwsh0yHLKG0kdv4Aunum-c4voqDqef-WCZB-yt4fita5vWqYP1DWmjcIaJlPD9loBQIoIoyi8acA0nki7AQBeKxCTbITWiZvGuMWfoVR06FBG3xFQKQumjggozi3nUPit2-RrxC6QWuILSh9cs_qLgWXa4lAz4_5R4An3FPu-ZTlrVeQYz9nZNBG5lP3iZvRg3Jh3C3uto65BZEAFlfqLrI8Jm74kcJf8McSBcYO-AQfnXrcJ6-igeqSvfc9zzr0gvAR70xH9FJLTd6530b5xoHPRIHQcH5r6w-sk0CLrz7Cfc9wDpWx2PLlHqfLTeZbq34jA7HHS0-0a2sm-0I06Wh-8k035ri88-0y5Zj9cUWn8v_msSU4T5PKv_Gi9gOUG2prQ3l6tyQKtTFGugLN3-6DVU8e8qv0leLc8vvhY8ouGnmNvWt-90IS6z8d9a31XVnyUa_I1dPKTTx42xmXM5Xiwt4BrnPojiN0iRsF_gEJB4p8iaASIpFgLoKalSyX92xW2uIJhgF4FyTsNCzwPnEiNyKCXvx75zfnpig9XVeY6P7wFejIx1hg_UC4hYK570sVZLF7wedqstAu02dCag24QotR0PoIJYXonIKS_t7kzQ2iXAjArB5alI_90nljdfu8g9WARamz1hU_vuG6PLad_abBa7d1AjqGHbcwxxaEH2UFY2UTbGiejejMIqxBfcMfGRDyctdT7rgkqMJlYsxOudtuCz7wgfwR1avFKH2hormXH8ZWkCif9Nvmtz5C4hmaMBn-AslOr_mPjGaHsrQhy9Ig7H0HErFTcrVqqhsAN9bdRRlBCckZydNilXxdfKa2DSFP2AXH2LpTBpYp_9gHBeUBE_KZO9yMKYhEEU35IruIHtrlepnLA-to9B6UX_Z_SEaOjHD5nTugHQq_VYqvCU2ivDHr2cBfuVTOXwRBfAZjo1k9ZIgjsWQpg5lsBBZzKKYrim6LqT088mwshCTpn63aTt6N2MlAJuTUi-30G9ppNffkkGihzSPB3vTASTTRbCCWdq_gm8-vuVajjgBxtHCTOBerNqSaOZK2lJGHYxOZSz9MZwrsoIqrfGaMJhGcu6btN4sBXFBksZvw0QoEbUI0iAZOTSk%3D&searchType=return&searchBags=0.0"
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HJPd4xOEqJSZkUiFBLUeu1dXLrJpIfGKpTZY9SJV-E1Vvh1-QXNRddvHAT20AZh6jRzEL_maKhuu1mdnhIYq5rlU85kwYxX-lno1h9yjd070hVXWDgk3xycKOAQoT6UD5hvDGth57w-nAWPNUhMSp0U7RZcfNKmVGgtGJ-xl2gRcA-JLkyh2THRPyPKbK95IvqBZi_IdbZYi-DB97IZRPg6UlWlRXTADv1l1HAZAnp0aZBpRk08iR6ALWpmIJQUjGjrRfccQcsegvejsDt-jFVuJmVuixBlG_IgKy1yEOWKlklW9zvrVNAcO_fQ7QAeCWXB8cUBItqI6K4kdRJGPlwZ0FYTiWxvN6D49cNq3JwkxXfFqsXzeUYUknvysNZ8qC7HnbcKwyBqNoRck_sBAkCC4E9BflnbC6oIjpQDEpCAVLlZV-44IWl5ds2PaiCzqEZzEU-xwlTSVglSVmtXBgdkNvbOgItzuSXXaiNf_cD_xIMTmQW9v3W6Uu3VEIP_kIkCDHZEmJ_4lFg3gXw1Jv6gvjoyeXyuvqV1Xaf2kOTRXUj9O562S6PHE0jAjNGd8tPEOTL_VdqAtIFfw057jAhOdHafKt2k4fRJ7n9hTyRRKwjw0lI3u4A4dOOEIAYq_3AZ3SYgohJ0W5KG6yxCpWE4ly1kPNaQ48ilcrwLf2_OZSa91AoSAuDLPHjM3DSSprnEZImRN_jWBUDR1FxWuE9O-YwuXnqzuT_P-Rcw6a9SpiZujqG6x_wY9UU1pL528wEkCtiqCOq7zaHumaxH8Sycvx_zpQ205uIZysAkyw2hy6uZfI-I2PbccRjT9Ikf4SN-T0RwFBaECNARS99QPV2G5t5ilhngdvnPJvOcBxs0CHSJINxOwKMfG3Y_O3YrqvRaXTh6jFTvBAwgSWqpKVWjl2MmRpCI3X4F_j1dWgmYE3nZk6BurKZ0YkaTE7kngD8fvnsEE7vDkuo3Tp0zdW6NUs6hG7SYuRhAAXqU9S-zlPqEGXROwhF1IduLOfQEiCKnMl13AgBQ6H6lJjPyFPZ2_u-sABs6Kl8xTNu_lGqeST_NG5rSYOMq83zGXgeLVxOwWUp9JnGbkKVclKHQhbgnVXLrXz6hHnwlPxtGT09DWdg6-TP28rueryNpQyzqeG5DZmVHCl7RJpohCJTJh-phrQSv67MdZ9ZJKifcnpA7IpRhAZrpAEtCn9Vi6kaUKQ6cC8ULD0KyPk0Raz2XYiZXcOvDINWo9qk_Tg6Z-IC7w%3D&searchType=return&searchBags=0.0"
+        },
+        {
+          "destCode": "BKK",
+          "destCity": "방콕",
+          "destCountry": "태국",
+          "price": 481800,
+          "depDate": "2027-01-31",
+          "retDate": "2027-02-05",
+          "airline": "티웨이항공",
+          "isDirect": true,
+          "duration": "6시간 5분",
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=Hvai2uOJQBFfFrVItUMe0svjgrxOdnPHn-19HI9d0VmyO_ybuZmwWLNADAuKS1DFciIW3hrDUgZgPMSjnRxyo48DFVdLOlx1wLC_xpWlaxZMDv20HDAY8WYnnly0NmWoutam_EcErbTV-z2GAqlq7JEfxMatoIR_roPn1Gkna36u2B-GRQo8lt3qirIY0PIfWwremNEwFMEZhfM9xjaIcMvENY29c_1-zoU94Pvih6516N9jZcUT7oN5EX-BM9mnR-8_UsD6VGaBaqfUvaqpfJhtsG7dKyL_rg821LEwGSjx1eLpbddDSikvWapsZ7ElyU1lMYA_4qJWO44gJjgLvpGRxDKSpOWJ4RFxsTDJnUPULXAI82Pzd5g7LZ-LzBAQ3rpcV6Vp9laDsWwAKh2OVO1N170wi2pFQ0pqwoNWwZU5MioirYq3Zf82Fcls2aH4dJso2wzP1o06mFITX2yW8vu-VuVByGeWybPMbIoNr0ihX-3KQPDZcUbAxR46NjiUATjQsbYxgqoLQfhtAq2bloEmICE4HCPmnRf2hkNq-4XoL7SqPN3Z3_xlWIof3czk7dH111BCri_LK6C_va60PqJR00ACY0EfBn_ctKzp-dSlXK4i89O5_WYvNXg8fKcvXxTdCW2_IMsrqNtqtYVdnkuFd0qF-p-fkwpXyrWs1EflxPqV5vtG39wa27kJ2Lq4cG_RFEOW9SYz8RnOg7KAgnHZZ-TWIHSKGuPiuiEli8NxJV1ibjXevXvXf2MavcvGoaar5oZkHIgbnBbFQMDk4eyeeZDZrq2Vq3CPxlQ4Q-h0e0jxutWFDHpoqVo_tI3cK8eH_dGNWeooHJ_EPJFh9yf0gTVLqK8EHTC1NGLdqd4zjMVcUj3mKv4crf8VukWm8ViDc6SueipM2wTevgqDzw8uEstPcRgPHi02JmqO_U9kK30GyCz2hWPzt9Z5_Zf28TiyOa2BjlNB0VneRyWbyc8dmICWaVO1AYIlSuwajDBSbanJyHr9wiBThaFBmPwJxiAosjD97R9RGmIOIb6pgksV3LKRN1I9yT2Pmu_O02Co_CEWAff6XoM2UCPk5cwjMXSqjhMF3SiCfsCcPZQ2IlszMidCyMAWQVWe-ZYI7vcI5aEKVOh4UxXil46oahoDylBKEh_nH6tx91EGZiSp9RToHisPnSUkHgLEP-UA1_LQvhpV4zhnxGsT33ev1mMGIcb77jophkb0x4yZJUbxeNc-EkTw1RBaP93SiGItWNdo%3D&searchType=return&searchBags=0.0"
         }
       ],
-      "lastCheckedAt": "2026-11-28T08:29:15.898Z",
+      "lastCheckedAt": "2026-11-28T17:08:34.686Z",
       "lastAlertedPrice": null,
       "lastAlertedByDest": {},
       "baselineInfo": {
         "source": "calendar",
         "destCode": "HKG",
-        "median": 302200,
+        "median": 291400,
         "sampleDates": 10,
         "totalDates": 17,
         "periodStart": "2027-01-15",
         "periodEnd": "2027-01-31",
-        "min": 275000,
+        "min": 275100,
         "minDate": "2027-01-31",
         "minRetDate": "2027-02-03",
-        "builtAt": "2026-11-28T08:29:25.523Z",
-        "weekChangePercent": 13
+        "builtAt": "2026-11-28T17:08:42.782Z",
+        "weekChangePercent": 9
       },
       "calendars": {
         "HKG": {
-          "builtAt": "2026-11-28T08:29:25.523Z",
+          "builtAt": "2026-11-28T17:08:42.782Z",
           "destCode": "HKG",
           "days": [
             {
@@ -2723,23 +2779,23 @@
             },
             {
               "date": "2027-01-17",
-              "price": 291700,
+              "price": 291400,
               "retDate": "2027-01-20"
             },
             {
               "date": "2027-01-18",
-              "price": 291700,
+              "price": 291400,
               "retDate": "2027-01-20"
             },
             {
               "date": "2027-01-20",
-              "price": 312600,
+              "price": 291400,
               "retDate": "2027-01-24"
             },
             {
               "date": "2027-01-22",
-              "price": 312600,
-              "retDate": "2027-01-24"
+              "price": 313600,
+              "retDate": "2027-01-25"
             },
             {
               "date": "2027-01-24",
@@ -2748,13 +2804,13 @@
             },
             {
               "date": "2027-01-25",
-              "price": 312600,
+              "price": 313600,
               "retDate": "2027-01-27"
             },
             {
               "date": "2027-01-27",
-              "price": 312600,
-              "retDate": "2027-01-31"
+              "price": 312700,
+              "retDate": "2027-01-29"
             },
             {
               "date": "2027-01-29",
@@ -2763,34 +2819,34 @@
             },
             {
               "date": "2027-01-31",
-              "price": 275000,
+              "price": 275100,
               "retDate": "2027-02-03"
             }
           ],
           "totalDates": 17,
-          "median": 302200,
-          "min": 275000,
+          "median": 291400,
+          "min": 275100,
           "minDate": "2027-01-31",
           "minRetDate": "2027-02-03",
           "key": "TAE|ANYWHERE|2027-01-15|2027-01-31|2|4|direct"
         },
         "TPE": {
-          "builtAt": "2026-11-28T08:29:25.523Z",
+          "builtAt": "2026-11-28T17:08:42.782Z",
           "destCode": "TPE",
           "days": [
             {
               "date": "2027-01-15",
-              "price": 357600,
+              "price": 357300,
               "retDate": "2027-01-20"
             },
             {
               "date": "2027-01-16",
-              "price": 400300,
+              "price": 400000,
               "retDate": "2027-01-20"
             },
             {
               "date": "2027-01-17",
-              "price": 400300,
+              "price": 400000,
               "retDate": "2027-01-20"
             },
             {
@@ -2805,17 +2861,17 @@
             },
             {
               "date": "2027-01-20",
-              "price": 320700,
-              "retDate": "2027-01-24"
+              "price": 318900,
+              "retDate": "2027-01-25"
             },
             {
               "date": "2027-01-21",
-              "price": 400000,
-              "retDate": "2027-01-24"
+              "price": 401100,
+              "retDate": "2027-01-25"
             },
             {
               "date": "2027-01-22",
-              "price": 376400,
+              "price": 376500,
               "retDate": "2027-01-27"
             },
             {
@@ -2826,43 +2882,43 @@
             {
               "date": "2027-01-24",
               "price": 400000,
-              "retDate": "2027-01-27"
+              "retDate": "2027-01-29"
             },
             {
               "date": "2027-01-25",
-              "price": 400300,
+              "price": 401200,
               "retDate": "2027-01-29"
             },
             {
               "date": "2027-01-27",
-              "price": 376400,
+              "price": 376500,
               "retDate": "2027-01-31"
             },
             {
               "date": "2027-01-28",
-              "price": 376400,
+              "price": 376500,
               "retDate": "2027-01-31"
             },
             {
               "date": "2027-01-29",
-              "price": 359600,
+              "price": 359700,
               "retDate": "2027-02-03"
             },
             {
               "date": "2027-01-30",
-              "price": 340300,
+              "price": 340500,
               "retDate": "2027-02-03"
             }
           ],
           "totalDates": 17,
-          "median": 376400,
-          "min": 320700,
+          "median": 376500,
+          "min": 318900,
           "minDate": "2027-01-20",
-          "minRetDate": "2027-01-24",
+          "minRetDate": "2027-01-25",
           "key": "TAE|ANYWHERE|2027-01-15|2027-01-31|2|4|direct"
         },
         "PVG": {
-          "builtAt": "2026-11-28T08:29:25.523Z",
+          "builtAt": "2026-11-28T17:08:42.782Z",
           "destCode": "PVG",
           "days": [
             {
@@ -2872,23 +2928,23 @@
             },
             {
               "date": "2027-01-16",
-              "price": 386600,
+              "price": 405600,
               "retDate": "2027-01-20"
             },
             {
               "date": "2027-01-17",
-              "price": 405900,
+              "price": 405700,
               "retDate": "2027-01-20"
             },
             {
               "date": "2027-01-18",
-              "price": 388800,
+              "price": 392000,
               "retDate": "2027-01-21"
             },
             {
               "date": "2027-01-19",
-              "price": 392000,
-              "retDate": "2027-01-22"
+              "price": 411600,
+              "retDate": "2027-01-23"
             },
             {
               "date": "2027-01-20",
@@ -2897,33 +2953,33 @@
             },
             {
               "date": "2027-01-21",
-              "price": 405600,
-              "retDate": "2027-01-24"
+              "price": 405700,
+              "retDate": "2027-01-25"
             },
             {
               "date": "2027-01-22",
-              "price": 384400,
+              "price": 384500,
               "retDate": "2027-01-24"
             },
             {
               "date": "2027-01-23",
               "price": 363000,
-              "retDate": "2027-01-27"
+              "retDate": "2027-01-25"
             },
             {
               "date": "2027-01-24",
-              "price": 405600,
+              "price": 405700,
               "retDate": "2027-01-27"
             },
             {
               "date": "2027-01-25",
-              "price": 411600,
-              "retDate": "2027-01-29"
+              "price": 428300,
+              "retDate": "2027-01-28"
             },
             {
               "date": "2027-01-26",
-              "price": 428600,
-              "retDate": "2027-01-30"
+              "price": 392000,
+              "retDate": "2027-01-29"
             },
             {
               "date": "2027-01-27",
@@ -2932,136 +2988,39 @@
             },
             {
               "date": "2027-01-28",
-              "price": 405600,
+              "price": 405700,
               "retDate": "2027-01-31"
             },
             {
               "date": "2027-01-29",
-              "price": 384400,
+              "price": 384500,
               "retDate": "2027-01-31"
             },
             {
               "date": "2027-01-30",
-              "price": 388700,
+              "price": 388900,
               "retDate": "2027-02-03"
             },
             {
               "date": "2027-01-31",
-              "price": 388700,
+              "price": 388900,
               "retDate": "2027-02-03"
             }
           ],
           "totalDates": 17,
-          "median": 392000,
+          "median": 403300,
           "min": 363000,
           "minDate": "2027-01-23",
-          "minRetDate": "2027-01-27",
-          "key": "TAE|ANYWHERE|2027-01-15|2027-01-31|2|4|direct"
-        },
-        "KIX": {
-          "builtAt": "2026-11-28T08:29:25.523Z",
-          "destCode": "KIX",
-          "days": [
-            {
-              "date": "2027-01-15",
-              "price": 403000,
-              "retDate": "2027-01-17"
-            },
-            {
-              "date": "2027-01-16",
-              "price": 370000,
-              "retDate": "2027-01-20"
-            },
-            {
-              "date": "2027-01-17",
-              "price": 403300,
-              "retDate": "2027-01-20"
-            },
-            {
-              "date": "2027-01-18",
-              "price": 403000,
-              "retDate": "2027-01-20"
-            },
-            {
-              "date": "2027-01-19",
-              "price": 406300,
-              "retDate": "2027-01-22"
-            },
-            {
-              "date": "2027-01-20",
-              "price": 369800,
-              "retDate": "2027-01-24"
-            },
-            {
-              "date": "2027-01-21",
-              "price": 359100,
-              "retDate": "2027-01-24"
-            },
-            {
-              "date": "2027-01-22",
-              "price": 378200,
-              "retDate": "2027-01-24"
-            },
-            {
-              "date": "2027-01-23",
-              "price": 374600,
-              "retDate": "2027-01-27"
-            },
-            {
-              "date": "2027-01-24",
-              "price": 369800,
-              "retDate": "2027-01-27"
-            },
-            {
-              "date": "2027-01-25",
-              "price": 369600,
-              "retDate": "2027-01-27"
-            },
-            {
-              "date": "2027-01-26",
-              "price": 354500,
-              "retDate": "2027-01-29"
-            },
-            {
-              "date": "2027-01-27",
-              "price": 354100,
-              "retDate": "2027-01-31"
-            },
-            {
-              "date": "2027-01-28",
-              "price": 369600,
-              "retDate": "2027-01-31"
-            },
-            {
-              "date": "2027-01-29",
-              "price": 369600,
-              "retDate": "2027-01-31"
-            },
-            {
-              "date": "2027-01-30",
-              "price": 352700,
-              "retDate": "2027-02-03"
-            },
-            {
-              "date": "2027-01-31",
-              "price": 337300,
-              "retDate": "2027-02-03"
-            }
-          ],
-          "totalDates": 17,
-          "median": 369800,
-          "min": 337300,
-          "minDate": "2027-01-31",
-          "minRetDate": "2027-02-03",
+          "minRetDate": "2027-01-25",
           "key": "TAE|ANYWHERE|2027-01-15|2027-01-31|2|4|direct"
         },
         "FUK": {
-          "builtAt": "2026-11-28T08:29:25.523Z",
+          "builtAt": "2026-11-28T17:08:42.782Z",
           "destCode": "FUK",
           "days": [
             {
               "date": "2027-01-15",
-              "price": 407100,
+              "price": 399200,
               "retDate": "2027-01-17"
             },
             {
@@ -3081,52 +3040,52 @@
             },
             {
               "date": "2027-01-19",
-              "price": 376100,
+              "price": 371100,
               "retDate": "2027-01-22"
             },
             {
               "date": "2027-01-20",
-              "price": 334600,
+              "price": 334900,
               "retDate": "2027-01-24"
             },
             {
               "date": "2027-01-21",
-              "price": 345700,
+              "price": 345800,
               "retDate": "2027-01-24"
             },
             {
               "date": "2027-01-22",
-              "price": 398700,
+              "price": 399200,
               "retDate": "2027-01-24"
             },
             {
               "date": "2027-01-23",
-              "price": 377300,
-              "retDate": "2027-01-27"
+              "price": 377600,
+              "retDate": "2027-01-25"
             },
             {
               "date": "2027-01-24",
-              "price": 354800,
+              "price": 355100,
               "retDate": "2027-01-27"
             },
             {
               "date": "2027-01-25",
-              "price": 354800,
-              "retDate": "2027-01-27"
+              "price": 355100,
+              "retDate": "2027-01-29"
             },
             {
               "date": "2027-01-26",
-              "price": 346100,
+              "price": 346000,
               "retDate": "2027-01-29"
             },
             {
               "date": "2027-01-27",
-              "price": 334600,
+              "price": 334900,
               "retDate": "2027-01-31"
             },
             {
               "date": "2027-01-28",
-              "price": 345700,
+              "price": 345800,
               "retDate": "2027-01-31"
             },
             {
@@ -3136,34 +3095,131 @@
             },
             {
               "date": "2027-01-30",
-              "price": 332100,
+              "price": 329200,
               "retDate": "2027-02-03"
             },
             {
               "date": "2027-01-31",
-              "price": 332100,
+              "price": 332200,
               "retDate": "2027-02-03"
             }
           ],
           "totalDates": 17,
-          "median": 354800,
-          "min": 332100,
+          "median": 355100,
+          "min": 329200,
           "minDate": "2027-01-30",
           "minRetDate": "2027-02-03",
           "key": "TAE|ANYWHERE|2027-01-15|2027-01-31|2|4|direct"
         },
+        "KIX": {
+          "builtAt": "2026-11-28T17:08:42.782Z",
+          "destCode": "KIX",
+          "days": [
+            {
+              "date": "2027-01-15",
+              "price": 403200,
+              "retDate": "2027-01-17"
+            },
+            {
+              "date": "2027-01-16",
+              "price": 369900,
+              "retDate": "2027-01-20"
+            },
+            {
+              "date": "2027-01-17",
+              "price": 403000,
+              "retDate": "2027-01-20"
+            },
+            {
+              "date": "2027-01-18",
+              "price": 404800,
+              "retDate": "2027-01-20"
+            },
+            {
+              "date": "2027-01-19",
+              "price": 406300,
+              "retDate": "2027-01-22"
+            },
+            {
+              "date": "2027-01-20",
+              "price": 369800,
+              "retDate": "2027-01-24"
+            },
+            {
+              "date": "2027-01-21",
+              "price": 359200,
+              "retDate": "2027-01-25"
+            },
+            {
+              "date": "2027-01-22",
+              "price": 372800,
+              "retDate": "2027-01-24"
+            },
+            {
+              "date": "2027-01-23",
+              "price": 374400,
+              "retDate": "2027-01-27"
+            },
+            {
+              "date": "2027-01-24",
+              "price": 369800,
+              "retDate": "2027-01-27"
+            },
+            {
+              "date": "2027-01-25",
+              "price": 369800,
+              "retDate": "2027-01-29"
+            },
+            {
+              "date": "2027-01-26",
+              "price": 354400,
+              "retDate": "2027-01-29"
+            },
+            {
+              "date": "2027-01-27",
+              "price": 354400,
+              "retDate": "2027-01-31"
+            },
+            {
+              "date": "2027-01-28",
+              "price": 369800,
+              "retDate": "2027-01-31"
+            },
+            {
+              "date": "2027-01-29",
+              "price": 369800,
+              "retDate": "2027-01-31"
+            },
+            {
+              "date": "2027-01-30",
+              "price": 353000,
+              "retDate": "2027-02-03"
+            },
+            {
+              "date": "2027-01-31",
+              "price": 337600,
+              "retDate": "2027-02-03"
+            }
+          ],
+          "totalDates": 17,
+          "median": 369800,
+          "min": 337600,
+          "minDate": "2027-01-31",
+          "minRetDate": "2027-02-03",
+          "key": "TAE|ANYWHERE|2027-01-15|2027-01-31|2|4|direct"
+        },
         "CXR": {
-          "builtAt": "2026-11-28T08:29:25.523Z",
+          "builtAt": "2026-11-28T17:08:42.782Z",
           "destCode": "CXR",
           "days": [
             {
               "date": "2027-01-15",
-              "price": 581100,
+              "price": 581000,
               "retDate": "2027-01-18"
             },
             {
               "date": "2027-01-16",
-              "price": 580900,
+              "price": 581000,
               "retDate": "2027-01-19"
             },
             {
@@ -3193,42 +3249,42 @@
             },
             {
               "date": "2027-01-22",
-              "price": 558800,
-              "retDate": "2027-01-26"
+              "price": 577900,
+              "retDate": "2027-01-25"
             },
             {
               "date": "2027-01-23",
-              "price": 517700,
+              "price": 516200,
               "retDate": "2027-01-27"
             },
             {
               "date": "2027-01-24",
               "price": 516200,
-              "retDate": "2027-01-28"
+              "retDate": "2027-01-27"
             },
             {
               "date": "2027-01-25",
-              "price": 463300,
-              "retDate": "2027-01-29"
+              "price": 464900,
+              "retDate": "2027-01-28"
             },
             {
               "date": "2027-01-26",
-              "price": 464200,
+              "price": 475900,
               "retDate": "2027-01-30"
             },
             {
               "date": "2027-01-27",
-              "price": 499300,
+              "price": 510900,
               "retDate": "2027-01-30"
             },
             {
               "date": "2027-01-28",
-              "price": 543300,
+              "price": 554900,
               "retDate": "2027-01-30"
             },
             {
               "date": "2027-01-29",
-              "price": 510900,
+              "price": 511100,
               "retDate": "2027-02-02"
             },
             {
@@ -3243,14 +3299,14 @@
             }
           ],
           "totalDates": 17,
-          "median": 517700,
-          "min": 463300,
+          "median": 516200,
+          "min": 464900,
           "minDate": "2027-01-25",
-          "minRetDate": "2027-01-29",
+          "minRetDate": "2027-01-28",
           "key": "TAE|ANYWHERE|2027-01-15|2027-01-31|2|4|direct"
         },
         "DAD": {
-          "builtAt": "2026-11-28T08:29:25.523Z",
+          "builtAt": "2026-11-28T17:08:42.782Z",
           "destCode": "DAD",
           "days": [
             {
@@ -3260,7 +3316,7 @@
             },
             {
               "date": "2027-01-16",
-              "price": 575200,
+              "price": 575100,
               "retDate": "2027-01-18"
             },
             {
@@ -3275,7 +3331,7 @@
             },
             {
               "date": "2027-01-19",
-              "price": 496700,
+              "price": 501500,
               "retDate": "2027-01-23"
             },
             {
@@ -3290,12 +3346,12 @@
             },
             {
               "date": "2027-01-22",
-              "price": 585100,
-              "retDate": "2027-01-26"
+              "price": 601200,
+              "retDate": "2027-01-25"
             },
             {
               "date": "2027-01-23",
-              "price": 565800,
+              "price": 564300,
               "retDate": "2027-01-27"
             },
             {
@@ -3306,21 +3362,21 @@
             {
               "date": "2027-01-25",
               "price": 508700,
-              "retDate": "2027-01-29"
+              "retDate": "2027-01-27"
             },
             {
               "date": "2027-01-26",
-              "price": 475500,
+              "price": 487100,
               "retDate": "2027-01-30"
             },
             {
               "date": "2027-01-27",
-              "price": 478200,
+              "price": 489800,
               "retDate": "2027-01-30"
             },
             {
               "date": "2027-01-28",
-              "price": 528300,
+              "price": 539900,
               "retDate": "2027-01-30"
             },
             {
@@ -3347,32 +3403,32 @@
           "key": "TAE|ANYWHERE|2027-01-15|2027-01-31|2|4|direct"
         },
         "BKK": {
-          "builtAt": "2026-11-28T08:29:25.523Z",
+          "builtAt": "2026-11-28T17:08:42.782Z",
           "destCode": "BKK",
           "days": [
             {
               "date": "2027-01-15",
-              "price": 610400,
+              "price": 612600,
               "retDate": "2027-01-19"
             },
             {
               "date": "2027-01-16",
-              "price": 543900,
+              "price": 546000,
               "retDate": "2027-01-21"
             },
             {
               "date": "2027-01-17",
-              "price": 645600,
-              "retDate": "2027-01-21"
+              "price": 648300,
+              "retDate": "2027-01-22"
             },
             {
               "date": "2027-01-18",
-              "price": 564000,
+              "price": 566300,
               "retDate": "2027-01-23"
             },
             {
               "date": "2027-01-19",
-              "price": 539500,
+              "price": 541600,
               "retDate": "2027-01-23"
             },
             {
@@ -3382,47 +3438,47 @@
             },
             {
               "date": "2027-01-21",
-              "price": 588200,
-              "retDate": "2027-01-26"
+              "price": 606600,
+              "retDate": "2027-01-25"
             },
             {
               "date": "2027-01-22",
-              "price": 522200,
+              "price": 522800,
               "retDate": "2027-01-27"
             },
             {
               "date": "2027-01-23",
-              "price": 511200,
-              "retDate": "2027-01-28"
+              "price": 513300,
+              "retDate": "2027-01-27"
             },
             {
               "date": "2027-01-24",
-              "price": 539500,
-              "retDate": "2027-01-28"
+              "price": 541600,
+              "retDate": "2027-01-29"
             },
             {
               "date": "2027-01-25",
-              "price": 478000,
+              "price": 491600,
               "retDate": "2027-01-30"
             },
             {
               "date": "2027-01-26",
-              "price": 471100,
+              "price": 481800,
               "retDate": "2027-01-30"
             },
             {
               "date": "2027-01-27",
-              "price": 508000,
+              "price": 521700,
               "retDate": "2027-01-30"
             },
             {
               "date": "2027-01-28",
-              "price": 497400,
+              "price": 499400,
               "retDate": "2027-02-02"
             },
             {
               "date": "2027-01-29",
-              "price": 497400,
+              "price": 499400,
               "retDate": "2027-02-02"
             },
             {
@@ -3432,24 +3488,24 @@
             },
             {
               "date": "2027-01-31",
-              "price": 480000,
+              "price": 481800,
               "retDate": "2027-02-05"
             }
           ],
           "totalDates": 17,
-          "median": 522200,
-          "min": 471100,
+          "median": 522800,
+          "min": 481800,
           "minDate": "2027-01-26",
           "minRetDate": "2027-01-30",
           "key": "TAE|ANYWHERE|2027-01-15|2027-01-31|2|4|direct"
         },
         "NRT": {
-          "builtAt": "2026-11-28T08:29:25.523Z",
+          "builtAt": "2026-11-28T17:08:42.782Z",
           "destCode": "NRT",
           "days": [
             {
               "date": "2027-01-16",
-              "price": 456200,
+              "price": 456000,
               "retDate": "2027-01-20"
             },
             {
@@ -3459,13 +3515,8 @@
             },
             {
               "date": "2027-01-21",
-              "price": 456300,
+              "price": 456000,
               "retDate": "2027-01-25"
-            },
-            {
-              "date": "2027-01-26",
-              "price": 460400,
-              "retDate": "2027-01-29"
             },
             {
               "date": "2027-01-29",
@@ -3474,24 +3525,24 @@
             },
             {
               "date": "2027-01-30",
-              "price": 439200,
+              "price": 439400,
               "retDate": "2027-02-03"
             }
           ],
           "totalDates": 17,
-          "median": 449600,
+          "median": 443000,
           "min": 395700,
           "minDate": "2027-01-20",
           "minRetDate": "2027-01-24",
           "key": "TAE|ANYWHERE|2027-01-15|2027-01-31|2|4|direct"
         },
         "TAO": {
-          "builtAt": "2026-11-28T08:29:25.523Z",
+          "builtAt": "2026-11-28T17:08:42.782Z",
           "destCode": "TAO",
           "days": [
             {
               "date": "2027-01-17",
-              "price": 334100,
+              "price": 333800,
               "retDate": "2027-01-20"
             },
             {
@@ -3511,7 +3562,7 @@
             },
             {
               "date": "2027-01-31",
-              "price": 328000,
+              "price": 328100,
               "retDate": "2027-02-03"
             }
           ],
@@ -3620,6 +3671,10 @@
           {
             "at": "2026-11-28T08:29:25.523Z",
             "median": 302200
+          },
+          {
+            "at": "2026-11-28T17:08:42.782Z",
+            "median": 291400
           }
         ],
         "PVG": [
@@ -3718,6 +3773,10 @@
           {
             "at": "2026-11-28T08:29:25.523Z",
             "median": 392000
+          },
+          {
+            "at": "2026-11-28T17:08:42.782Z",
+            "median": 403300
           }
         ],
         "FUK": [
@@ -3816,6 +3875,10 @@
           {
             "at": "2026-11-28T08:29:25.523Z",
             "median": 354800
+          },
+          {
+            "at": "2026-11-28T17:08:42.782Z",
+            "median": 355100
           }
         ],
         "KIX": [
@@ -3913,6 +3976,10 @@
           },
           {
             "at": "2026-11-28T08:29:25.523Z",
+            "median": 369800
+          },
+          {
+            "at": "2026-11-28T17:08:42.782Z",
             "median": 369800
           }
         ],
@@ -4012,6 +4079,10 @@
           {
             "at": "2026-11-28T08:29:25.523Z",
             "median": 449600
+          },
+          {
+            "at": "2026-11-28T17:08:42.782Z",
+            "median": 443000
           }
         ],
         "CXR": [
@@ -4110,6 +4181,10 @@
           {
             "at": "2026-11-28T08:29:25.523Z",
             "median": 517700
+          },
+          {
+            "at": "2026-11-28T17:08:42.782Z",
+            "median": 516200
           }
         ],
         "DAD": [
@@ -4207,6 +4282,10 @@
           },
           {
             "at": "2026-11-28T08:29:25.523Z",
+            "median": 549300
+          },
+          {
+            "at": "2026-11-28T17:08:42.782Z",
             "median": 549300
           }
         ],
@@ -4306,6 +4385,10 @@
           {
             "at": "2026-11-28T08:29:25.523Z",
             "median": 522200
+          },
+          {
+            "at": "2026-11-28T17:08:42.782Z",
+            "median": 522800
           }
         ],
         "TPE": [
@@ -4404,6 +4487,10 @@
           {
             "at": "2026-11-28T08:29:25.523Z",
             "median": 376400
+          },
+          {
+            "at": "2026-11-28T17:08:42.782Z",
+            "median": 376500
           }
         ],
         "TAO": [
@@ -4482,13 +4569,17 @@
           {
             "at": "2026-11-28T08:29:25.523Z",
             "median": 330800
+          },
+          {
+            "at": "2026-11-28T17:08:42.782Z",
+            "median": 330800
           }
         ]
       },
       "sources": [
         {
           "title": "홍콩 최저가 예약 (실시간)",
-          "uri": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HiWGY-Ub3kAXGqy5IeTQ44-Fli5oWyGOl4XfQ0afza-uVZdR8GcvAz9fnwyzPcQTbT5ST7leIDnZUYTM-l1BCfX2LA5TpEpaOZkXobC1vjJXOXn53Auno4HIzBIxEeAvZ8ez0GGPrwdcN0hx9s8Ejmn0VyfYI0nYHCC_ZC1exvlL7WdaIl0WvDuhfz_ZMmRR3Q9Uhdb_0IERaTm096KoWW9z7e5_ReIidNXd4JdB2BP4ndtJEWR5hK8H5LfwE8DKguig-h3gqfoMJsm3RKcmGCAMmA1kvQDCPVma2i_96Yhc2nvRbqPleg6xL30E8g5IIIeCDDHUnz-2JH6aeqq15QNYTWmUNj-JcsY6GT7GD1umcpM9oMaDszlKJ-zzF-9U7sxGDRu8kru2iwIqmIBCs2cSyJLrxHti6bUThP76QolSr6204K2IFFMrsP_fZ1BThsxLzjkVclousfppCquOoVJ5t5NOchl2xbqAYK2BYYPrzsdZfkD7ASjKlLOgThKiASET0qwyYjFb99GdBYMnfeZOYynTCG_uRGvHEdAoFJmRKyS4RsJdWaabdLh2ZqQrTFtk9RmA8sH-rcun0xvCMn5nQToDh9ePKCGM4wUEiIM5OBrF0k6HVrhl4xTr3VkuQHfMFZ48mRhe8Dqp62E4Cvsld9Jq3n0wYln4HAAL5Ulis4rA7HRYLx8A8DbyvJl89intUpeVm-fAVPAHon0v_n_XKGuou7Fff9CMBHKJ-Yr0loGBzQIyFetif3pqXwx1ru4F3vHTDEy8B0mI46lJee6bX4UiH77rYEn8IP8J0rjIQrrlaIlaike9jD1FRtiHVdpi-HFQCb_FX634BlU0oAtH5Y9_p6v3vr2zl_sW4_acsq8Rap9bBJwiLplT1rpBxHQKzTVY93PneXB4PPbNifKJ6n0zOKfaAC0rmWfO9iF2FWBuwngrbb7R0DcJD4KVEmerJ9qM-ltpAWbUt3F1RyvzJg69PNnf3n_JbaWGexTH_LuPmFTCDa9g64y27ZCZVD-SnsxIvGUZV2kQLxnEzswqNLC_3JK4rXWWV5NMRTU8loLN3fCj_ZlfvqYd6NYVO0Gf1h3WvXpw58wZrfPvhmy_4-fvSBiI1j2Jp5STbQFmjSaRf97zcJLqeH9GcaKzs0h9nXl_LvVOevQhkHUlcAzJhzHdD-WT9E92Kre3WznjQbO6EnVW1OSz16InDrjtJubiSQkX-djoSjjuZJSQHr4-nTRfWTCPTLm8upr2vWaA%3D&searchType=return&searchBags=0.0"
+          "uri": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=H_2-BMnGguLBq_6TZQQrFclTuPLqUc6SIf-meTcPecwRx4-nkekHpfgNdFD3nALhNl5r2nf6fuktl1cc-yITQmwxEYMYnPKfmrojy040exFBvi54cCJSVV_urhE9Eu6odpxPEGUrNPaXMiEiEHWd4buAnlNDXXFWFozD9U3Wa0ej5Mmv5kfv9Qtv54Ke5VJkdkV5veQBW2J4H96q98FtNOVU2gMgDpl-yS0IVWZ-WawSX1DF8RWW7bNAf8vvt6drEpunchCREWoglEGzpARN9f16YO6ig1Hco6GAwLHnqQZG8DeCzBMg3Y7mSUxMdSMATtg-jPcNXnDNSPIeaSiFHwCFbpj92m3mWa2ePbkYiWkHh9lJ3QaeLZvlENnYJ3CwLGz1Vywe7pQJVH98OX3QbsZYEDmsQB6UxPI1guWzW7SNjbeeJBEubAhRFHsfnwYKl1rDZmZcHXEWYMgPULwOCL29ckZSOExr4m0-9nNgtT7PoU-iqmCKuPmp5KvjyTnz8nZ0ziumA-uh_9dliyNY69nQmUpuB31Jt3OvKdMee6zpD_umORixfOPWGkaj897g76ARVtE51C1dQe_2X0_Bi-RpS2QJ7EOxZP66eSDo44WXPMY6FEYJsER3tnhaisp6YCflXD3eAcKmtNfkN2gDs_VKVTaIihYZP0x9EPHIHSBQTIBlXrsJWdDU1DxOraZOzFjbo_WtyWaR492OcFdrh7XnWXXtDT4_UfSgWlqVHcT7YBAasTL1NFqhEymMgawf9yIt2IqpplB_ycbs1GSn3gPf9ABf2UD_sHjQpXeZLWMPvoQ2z-m_Do4sU7uk-jnKDR5aUxWamCkF-auth4AslI8h0AOl_CiSUv1ExqOva0rY9bzd6OTgKUQpX3xuaTgV4emi7xL1sZa3yXTUSewkEDBxv1LjCRiL6ydH5hX5Myviffg6eso_xkJpX7NhxIE3mtQP4aKoXP-sV5DNArGcC0x9F-tLdE16lD0x2cvwc6ARgNyRzyFAfnvHoqswceJt3jhog1ual4_G-58WDUTEpeWyUJ6fgEuIWJ7qH2A30PdsVhIknbJbtSiE6dTwUIY1qJ9LBcr-xfEbLtaO1APIT0arXA9s6IrJCr3cpAqFdW6r9G6J-MjfCcQ8R2V90K8lK0AqAQq6xzyuQH1QXjgJ_gsH_piUodBY23R-S3ON_3Z0FHgQmTLieSzc9uzCZCYMb1E-FCIbhpBR6loa0thVJIw%3D%3D&searchType=return&searchBags=0.0"
         },
         {
           "title": "Skyscanner 어디든지 검색",
@@ -4500,15 +4591,6 @@
         }
       ],
       "history": [
-        {
-          "timestamp": "2026-11-20T20:46:26.841Z",
-          "price": 243700,
-          "depDate": "2027-01-31",
-          "retDate": "2027-02-03",
-          "airline": "Hong Kong Express Airways · 칭다오항공",
-          "destCode": "HKG",
-          "destCity": "홍콩"
-        },
         {
           "timestamp": "2026-11-21T01:58:45.775Z",
           "price": 243600,
@@ -4715,6 +4797,15 @@
           "airline": "Hong Kong Express Airways",
           "destCode": "HKG",
           "destCity": "홍콩"
+        },
+        {
+          "timestamp": "2026-11-28T17:08:34.686Z",
+          "price": 275100,
+          "depDate": "2027-01-31",
+          "retDate": "2027-02-03",
+          "airline": "Hong Kong Express Airways",
+          "destCode": "HKG",
+          "destCity": "홍콩"
         }
       ],
       "errorMessage": null
@@ -4735,7 +4826,7 @@
       "targetPrice": null,
       "checkIntervalMinutes": 15,
       "isActive": true,
-      "baselinePrice": 392200,
+      "baselinePrice": 392100,
       "currentPrice": 304000,
       "bestDepDate": "2027-01-23",
       "bestRetDate": "2027-01-26",
@@ -4754,82 +4845,82 @@
           "airline": "에어로케이 · 춘추항공",
           "isDirect": true,
           "duration": "2시간 45분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HDSeksLDAN0FVliMo7KszRhOJemxNqkc0IyK5J0ccEn1W71ZI1CennnpbdopRJ0PWSwbd4Qp8vddq2ue_pmchhZKjIfpU6SxWt_I3AzpnbV563UwILyGv7teUJ_9HqRAPKX4grTxsgoRYMHlEbGyyBSQJhVsxBnCyEoogObqiqmRgA3kwqab31x8_r54ERXHzselP_D88_I8f_F4m-AN-amyNDU_AH4ymu0YJsyQFshhdLoOLCZz1_Ctje8CEIlu3eobF_xUMDXW_2I_9ORMxLVSwvJbLw2xt0pDUNd6cXOXfRfCGuLI7g7TKYTDxq_10EsG2kMG2Cg7o3RIrtiESdDwiXMnhkjHut_NrurbE4j3QIEnCa16kGqq_fhV-x2M9q093mezkXl3yztX6hQTwpLWAyGCwEqQ4RaULlBntLXTza0nJN_dHC4Y5LMPquKbodEyaGo8dPTuN8pJouRfa_Svsz2wLX6rAbIgX_I-zDMYdtoaESsAeDNn7gek87njN8mBkOO9lubWL2_LDiYmz_PnTH8evlXIomPCyzbaU4CrnrgcYeLre96zu0OHwWoENd9r_z4kjYQVhgy6fiIDlAtrITmJn6ngq_uU7jPIpyosVCr0UhPlS7wd04rXsSjozNIawn1-WxWod-baFeyFg-xqgRsldJuZfyaTS4y2kWJv_uLybZXeZs5TqUlEHZzi6mOKcuvM_IMUlBrZn7QC75lFdajlcLWcYyhF9R8mfywioKs-7Ik8IUzC8auwJWB4soL_uV_M_vo42BsugseZpdsj59EOpjdj0A4wApOoFrDU9NLyT6QWvKmROg32GipOu8iz8sMZn0VHzHp6OOWWyOfD025hGp1u4yvOPnGs5dth2CTAtlRjfbtRMvvUrUNV2hw8KErJl96OV0hrgUy253bLc3ILGGREH9UxkEsFBtqo1mwBgKtfnwGj_AM7oPoGOw8nGpqKErJEeUsLUGEdxQ5ztMYNgJX8gZ-Klmi1rn_1XxEfShw_KKbId90sSQ_SJqBO2TcDxDGJQnVdIjD8aIgRU-Xyz4gNjUvojJDc6PE0Vm4ISTTgPMcCFOgdzRI2Y7UELfbypBi2wcPuFkW0tKhJ2WAVeXVemkFzjBWif6vIrSIAv-EMGIm7f8mrgKOXRoSk_xuGK_Z6lc8boQXVdI_87scRgfM1lPlcn94V0b6YpwfDMmr-WDfk27ccN4ORBS8d6hT1dNnlG1eo7tmd4lw%3D%3D&searchType=return&searchBags=0.0"
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HXrh5BdC4UEQUO3wZJiQXo_CD9DyG_uCHXnQxOuKAsBtXk6Xl2LrofUvVB-0zz9PbOJMJpwsjeFrMGNlAK3YQNn_m7w-hZlf_u5PqyeOsqSSXT4eK2a7Ajw9o9noYVEyhuMvLjRW6Yh8KfX0f6N6zMAQfnhvPBe62MmY0e7z9oDZXHsdTxaRmTRg9VIahf6lQHh2jj1vIGaCd2O-8QoGF86KYn1HDV1noY7S9YPGlrkYqTnYhMA8RQpYiCRQyvqqDrVt7-Mv165FLUyXf2gApUtNtuzNuCDUSW2NWGI7jwLJrE5rHd19d3CVW42L_gdBZs8o05at4h5qjhOjY8EsShzKOiJVIJEKJhvCtZRc5A86HVZVndJmqv890rropL7UyzMqdeQNZhSU0I8ej2oWC3BBw9tTSyOiqp-Pnr6DC3XkT4NPh6bKkzOpBYDq1kl48vQ-jRmrrHdUqHnPpkfl13YYO0wlxpJUqoiIUIr9ESUJ0HA7Gm7Pb9PF1tImU08D0w_kWX168wbj2vnk1JSVniVACvZEkzWd75BizBJlY3qOIAYs_o88JDeBjoKJEuosU2xcgOpzkwZ8JM76Pn589fs1PlgL1cXT_39uEVBq9UHSNUgDGwR3OwwOkGvs_GT1eAy7RYy24BjqywhgFA3Z2uzZ3TZwCEEh0sdH01_GURJYEKDi_OuDLSkADtKdptxkiNOqW8zKs25OXsI2lLWe0NDz8l-JIgv_V9mZdYyE_ufqG468w-5Z9AKDrNROCSy7YSFSF4h_t9k8Dl4wIDVZgHHzizHZ9_MCH0WjK1u3XmcUw2wlFFsRYCd4EThDtTtvl9WY0-dyji-yZCt_XIk25HQn1TzuVwrkG0rR4zH3I4CJs4BgoZdsrJtVpdRCtm2WjBi0QfA5XHkezpKCLrE0XccXbhgJqGvREKYwb3Lmi5pCwmk0Z8LP3fJTKkfSks_KyGcDJBQHOqQAp20oHLvMcQvJRGGvgX7ohmNJ881B0_bCTTrw6vSTUQCl02yw8fn3ESnkzB96t_xr0lXVexDNtH_w8C8dC8loQfclIzyDqAwhNQbxNaj6hwrKa9gS9IZ0BnruOsTpl_tO5pDVQFmHWxsRlfaFWqCSv9AXTVsIm8vFnOb5gBHM0cnlwWA3GUonHrl2RsKUVHMC-dDOlvoJViTjRMBV-hp6nT-CL6GPGiyQOAxVtlawyE68RJcP-0sLImf_rzB2CUKTidibaDmO8rw%3D%3D&searchType=return&searchBags=0.0"
         },
         {
           "destCode": "PVG",
           "destCity": "상하이",
           "destCountry": "중국",
-          "price": 316000,
-          "depDate": "2027-01-21",
-          "retDate": "2027-01-24",
-          "airline": "춘추항공 · 이스타항공",
-          "isDirect": true,
-          "duration": "2시간 15분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HsUEKENDvauQ0_aSTlzwLVNXE3QluWP8w0hrvh_ouRqM6WqMEZAvbn4IqDrVyQWsV3cEcCYVG5wsUkqVLbDQHCECLFjLL_snpfr_X4OqFFCm4DiytNQkYQq1XFAwtr2kt64hBjpoN4woLbaZr8BAuiqRSPWz9daxeIjRDk0aTEyWMMrYYw8ijtsaHif6aFyH2wPDbLaoKqJwskGOjIKyaRVvBiE-xRjneZivtXlTeTix3WA6NOLw0WbiU2p8It5GtGvWvJ7_Ee1JSOVWsrzOLfcNx5_FWOnC9hQGqNaK4OAhxceLeXOCUkHM-1OgPGSySBFT1j_RMd-atxhfSzQiDWoQehOYYO1h8DO9pY3wHkcFYnXMr7Y0Aywr0Trt0bLhHrvY8amrVt4YU6jNhxv1onrZQ5XZSjltIIe2lzP5UApnnfJ1W7rucCPVOmA06gXZEyEjZ8usBzL128ihc0SmLq9p1OWSXdzWgeMgvEz5ieEQzR9rz-9roPcbY67924O0gOVrwg-o_ZKUg8_Y6UOHKMew85MQ9VnQn0rEs8tH3VLcOiS-QAHEqglODRBc_JiLSwtazaHQ-Q21p2JABqi9FkLZxMbxkx8HD6OlFg63U-8HpfGWiYvC8wedd7DlPyib_EUQ5lapVOzGjFwHgE4fHIOXPOmIInZ34KSGiff82n8fvhLBtOykPHRCPJZu2K9JagWsEb6JXHhLi5HMqiQ8SzHfYwD3sWgD7a60mDI62YkN089V5DLqOcKxo_arxWRRtYvg4XrLCc9nATdIa-BWeGqw3IOgMG2Fm2Hh31faEVSi_bJfsrIarlZpWC3Qag7Zw6HS-vLOPIf-477LJiIaBzsdrPlaRkdV761skDL0zUJUcRWsk2BJmzxplKe2aM1t80Dz4fRx-4zITpowsaTA0Z35lSpImj5sC90kodr4XtLvS5bo5QZRaAhbjTAUE7CynJt9AFgB-5B1fYUQljgF_bmXm5psccwfGmy93-Ajudy3vY7PqmozERWPyCEiGZOW184TGqs9RlvZUyOj5wGcr42dh3sEax6btrmX0Ep-r_S45cMHod4XN3adafXorCC_WS50ek6DVlgzh3KkAoWjqwwS2FwAf7DeTtsubgcdrHzxrQp7zRoUJRyUL7XggMirpqedAdXpNE3_wdeXubraFJ5-TZRbL5dF2JDBGsANynhZdBcquFdzHUK9lL0VsyVJW&searchType=return&searchBags=0.0"
-        },
-        {
-          "destCode": "YNJ",
-          "destCity": "옌지",
-          "destCountry": "중국",
-          "price": 327500,
+          "price": 313700,
           "depDate": "2027-01-20",
           "retDate": "2027-01-24",
-          "airline": "티웨이항공 · 이스타항공",
+          "airline": "이스타항공",
           "isDirect": true,
-          "duration": "2시간 30분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HzJrAPLqDwIrxVa26v7laU0R6YZ9uhmC8XMZRnZh9wSvo4fYpZaBraQX0Es4VLbmDA16QDD9JB-748qhHqqvPxvCwVe2-V5z2za1i1G-YkplV_-Le3--4v2_7SLFOGHNV2X64VieCZzEseC9eAoOS4ODW8FeNRDXAXvhcF5zFkmNCJ3RPxhxawRaJ2XhQgF4P_h5Jco4pTJT3x2hDVExNOqi-H1gPjRvlHeTGVaNyuk2TM2U8sBPMCep1FH4UlFyHahf3E6907vmCpx3lf4zj78f8jFYcCELqeRcA1VY-kiVtDrRq4bSZF7zX9sdffYSqC-Ee4CQjrpsKiH6XVq-3UFxsdiinoGQJNudc2hfFFA2BBNxenImO3UDAXfupNWwQmvAQ07By7gAoRqvR6uZTGhdFFOugLSMvzcvn5JQwgyiVR-kkfe0bMClORjiwyw9CcU_gVp56P6TLYmKM7LKYydO-74Jq2HH83njrXswEx_FMD1wU8qn9ZvPLsCiRUkVhVg7q6_bkqSaIw64O1DS4L8Zl4ZQteCxZiQsIYM5gMS8vKAoHWY0FwisYv2fbyRqaBCwvcOC8FwaM0U2Oeza2D-R4RlPyMioRoncqk3c6q6cggS3KIGOlieuEyN_DN37KLCnRxVvEOijLA2E8IG0TrQMdHYrltCVYcS_K1rWVb9pOiRe0p43pNVU9DzAcNchpH5r8AQa6YR0-mZ1m6JwymyKJujG8MdA9JPkAADYCSivvpm1ACBWalNilQLv4pI6GyrQ2jRxPFiBVXjPQJlqpJLmANJVFrKu-dJHC4gfKfkibqFcfWgv3Ny9ow7sxfSmPcoChSir_QA0RaU1Z_4tH0btMfbqeYLnZEiksmJqzCbU6woaVx611t_bHZLhYGi8-HEZatwPuWrf7YMATntUOdbQ5JedVVKtgq_e5Vxwf4L2G8v_XcABmRPdgc-0JCE_OmR0FDA92UaVOz1f15lmJJ4QWz3qTGmwVHd-hHQjito_B0dRihWdhEWmbYR_UK409hShaI7xaqDImYpP9BvlDREmok0cayvNMlutAoBYupSLeijw5AiY774kaTIQqNXQSpPLIaA1i4Qr3hadl66e_F0V_AhpHAkYLkoBFRgdVgSZhrpV3Nw8E-MnYkOMq7aaD2VvJlcowZe5s0M-alEb2kQJO7WsbqEUCmtMPRo-_SLjCd9cD7aQnb0MDhe4seY7N6zJgqqUu7ttUus9intgF5YctF8Tyok2hg1P89ev21is%3D&searchType=return&searchBags=0.0"
+          "duration": "2시간 40분",
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HyWf21D7ok6zhUilN9t_xqPdcHMISqpUR35_YJ5BikUSpfABWlQOQYXhVH7UcqFTeeJoqCVXPWY0X1k15js2xJJjThegASYS7FtPLFRfl5AKM6Ot0jaT8SI70lV2GEEEKe9xASSOSyHRIPKAVWFDabDxF9_WwMnj0essibNBIDzX-xVfOlDz3_OUwU4Na6Qz1Srcmk8XqVKjHTobkIqukTLF0bmIynIaH_BJsB9rQ2wOuxg2dRfSCml1P9q0T1c6uNhsM57FchoPzsGGZn2M3SgKj__RJoHobIF7Kj6mm8K5g9aL1JBAW0GF6goF2sFeoVrPYmNKi578IThdeUT8L_w6P13hi1id6DoH6U1h5jViDD7guyqKNoyiTGSNgobQhLzqoYK9w9txxZ99qaNtM1QOsnFVxIEnnL4MguIP-x2O46SsAK0Ipcfd2aG_UjS5D-hYSXAAq6RRsFYkhno1-rUb9gXi2X-zCQl0AdZbd6WDIyTDEyiqpkpgLjM8CdtsOb-dY6QiCDGpF1ewHdQJ6VQxxyZRMt5H_2V0m_U4p5WVqjY6gATBVs8_6YGkZ8Hl5tzChAxLvob5PYW28c2XmgBttu0kZRO21J-DHCveDJfwtPamko4w-VxccVyPwdGDuisEWoTKtt6znWqyf0KiLZ9sIRK6wc6E7FmWdIDu-QADoVey6O7u3H_R_lHLzqfLHO6Qt5osGbnWEHPQ1Ey4Gmb_wOqd-R5NeTJtvC4cx4Z6C7wUiq1KEegJ4lzYz2ToluRhUCs9j7MsW0OBVJnFYmpV37GdsU_6GQvi5jH7I3Vsjcv-gGTWg7RNeM1p7gi9S1HgjoqG2pecxNvvaXDaM-Yy8M5kiOomqQTb21A8h-QgWpjqpoWE-T-WYo3BmJ2iz9QPoPlrhquUW8Un1AEmUNpQVG-P8vxarA75fcg8Sk7eQluhnmgbH_NzZHlIqDkLCA1P3bY4ikB0RUDJiaXHd_5VFTx5Z5eEqNDBx6tYpXvc9qfSiMUjeJ7EsnHSQCLohOY1KRGny3kdeYoNHErXqD_bFO2invy35ET-ssPW9U7-aNfAp3NFB8Dnj0GWwbU6Gipcqbfp7If8z2q0W--m5T7SER-kvEEFMld0lHh1TYEsv4CeUB3d_NxMUZRFhdjlGNUJbYlfFpk0laOGxfr4uTN6rIjDpgABZLC56JisaC80ydr9M3T5iibePlOQ5OReA-sJhE9Ci4JDGSgECy0tTvg%3D%3D&searchType=return&searchBags=0.0"
         },
         {
           "destCode": "KIX",
           "destCity": "오사카",
           "destCountry": "일본",
-          "price": 341400,
-          "depDate": "2027-01-20",
-          "retDate": "2027-01-24",
+          "price": 326600,
+          "depDate": "2027-01-28",
+          "retDate": "2027-01-31",
           "airline": "에어로케이 · 이스타항공",
           "isDirect": true,
           "duration": "1시간 40분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=Hazn3DvIL4glQToBsLiTDwUInsEEjhV2oKzXhOndS-xIXz_ZbdeDZCveeJfQnxQLkDQVqMMHaSMYC-g20y0xtDy-Iqhx411A4FkRd7MS9jXqhmWWqlIfOLl3WC8yAKzhI4dMMSFVJ2PrzV71jtc_1J1wZFtYgaBUhFEPAQFjU_RlQuIlKPXPwGgq6n0mUVXO16EhZnR0Vse33TD3w6zutbBgF_0Z5ncYnO8VKk0kkFkI9qAzrNTx-ZwR5KGsa6FdQT5K6BEpYRzKziJGUD71nNN0bue9HbxO2JiUINYGlbAsOlUvKW1_SOM0kqmF2g1bQWRA3WSoa3xmR7_xlf2-i6R9_Ff6SpteMCt-7ee9qAmyzioPIh2k6t0ay821388xBqLpDhYb2DorsL4W0rOtwVnGBUQ_ym7Jp34SuYQ1BnajroPUiQudO-EHOF4FzM-EzCnIjOnri8DTRErV_3YTxEl4eXZEh1ILQQ5PoJBx23jGQspWU8zdSWediRdcHgR6L4zUkbM85tcqEYXS2mGT15ic5UolNFsr6WSuGs6IjV9uqBG19mj2ModsWUbNMGJUXbNNt1HWNNaxx7lKSbTg0LDihYHo7eA62XUQF2dWiuqVPMcEiFjk-K-6e8taGTQeTTu_tXlG6rtc-6TRTkERkX9F45F2kQ7oU28edX1Z7KdhQVDm8aW_aXQYqrlCjxVOTJaPDz4-AulgQzfSSUroIjyt5BJEFx3MK-ljFsX_JK0OxKF3p4ZGGboXCJA61r1ygmLl-cWZVn-iL6UfDwZFgA6VAOyRn0UW51kUIZpj_TwT_v2INwITlxpnGl0rwz1zEfPAakpqA6twX-fDcScmcQnw21k3UK2ksbWpIaJivkcJyWwet4Xi3WmsWoVEMrydu-qR724hzKHjgm1HQyClkZPeyzaExiDMNIfLlNiTNJoIiSgLAmBdtlnDQmlDxRdtzgsYIWxhymGzdvnFo9H9GpUGFXyxoVQUSM0OJQyCXfcxSpEzo93aZZuzygh-VvYkyLKD-CzYg3EhQCZSxrxH2UIm7irKGzFw0aBsrTIANoHnSoOJZErz8-eeszlL-O4WFJ57qF0rf3v7enLf-LknNI-r49Vrg4m_Zy7Zkdw9gqSwQXjVyAGq0FKkENDOkLT-28f4B0qvj0WJaToX-hIhUZeixKM2yysIedPUfFlxa_ziy8Be3vJg0MnJcRb3nEc7Pxj41HnG8665yN-U7tlmP_w%3D%3D&searchType=return&searchBags=0.0"
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HdLWQzd5g3M9njNZ4Cv4iEbD4Dn5n8YR7evyRB077nNFLVTyQCvB3Z5e3eXL_iUpshts9_bt-TYNmF3-ffSRvBlkHf9mVMoAz6Bg7TnEk6cLsDPDiugqAmxo2xUFL7ePpvZA5xy-p3hZP5SRQo_Nfv_qgzpSPmnPwuw34oLEGsQDxC4gd_wdlUwNRoX4MTs54LQI6G9VVIhKxU8XRdINQA7Rwt-eEw6VicUaIEpYEoLJhjSIwk3512LpfxT-_pLFPxtgCsAAwFRAhdRGOVh1PK-UiXlwcnmWXNFG912Ju-hhjSiypu5RtRykg9F6zh_xoceKvPCfkyeyWBZZpqV_EhvK22IpnzWCnn03XNqAkG5j9IMQK_DtfCgdllExkfTwb96uThBOe0NGDHzy4GOVyTOo2_wIuZBEj0IV74m7nc9gGqtUZDkSojpUJaYqP-I9I9HEnOOct7WvraNm7BWMzfisgV5fio_r8f1ZUmA1WpVYtJyiH_7buDfkJ-4RgLq5Lx4clt5lPZxLNgpMQsdn6X2kyGa_xT0a1mgLLSWg5xZnCnBN6_B_kwRq2-0VXmHnKkivkwFuoEpdAjUWMEZZHRW8XmWCi7VFxTfXabdpWksJTeqXvENmlaDA-tdHgjvjUkDiKj05kyFt2s33AXUkgpiDH2sNzr_FKW3DPKrVc7FyDYT53HjRam7EogpwwQuJEKWrTHyYbWVVlSqhv1A3wEJcK9J02DpFPfYZFsTO8m1mdP331qX6FUKYnhLu8C3hkNirgZHtDBvGownVkZPjQQj4-T7u--KgnbafMONnOWGFl2XB3-m2mr6cVRdIlO_J7WkCCNtM3Umlsx8KMTifv1RoqpxsoWmUeoqFgW1ETJyqXQ693-Pm8lGf3pEjQq8JT1S1sW7hKdb6xpdfVwvbJtHKECjkLpy2t5M88GheJqzvM3DGERo7sIfmrk7tbvEBCm3l0BQaNkmr-zwD2eGGm7wqxsGSOEV0pMLA7mcqeVjoZ4PRlg-QQCRHfW8QFafr6jkXcswjJ7jvEZ-JZGew4ZCQgQw5sep9N4vbOZ4IBRiwI3O_DMiYDIsc9WtKzp59-VuMUbx7kQL1l5YXmGAddSwo8HiJSRD_89FruYO5BRCnKO3VdfLgj3j2GzfowJXSKh1JzwQI2_AyxVZJ-SSHiQalDVDJ3ViwdbMWC8VzQSLzKYLsOr1ypQFqyPuiLBZsSEqsj_K8-uZXJYPbLImL0DQ%3D%3D&searchType=return&searchBags=0.0"
+        },
+        {
+          "destCode": "YNJ",
+          "destCity": "옌지",
+          "destCountry": "중국",
+          "price": 329400,
+          "depDate": "2027-01-20",
+          "retDate": "2027-01-24",
+          "airline": "티웨이항공 · 이스타항공",
+          "isDirect": true,
+          "duration": "2시간 30분",
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=H8r3qqEbdJvWw7uvVTzU2z5h7_EZ7NxDJzexyaP6GfaRuDh-JFwx64TcKNoQauw4pa8fGsTEXgPvXjJ8AikKzKUGZHgIAIuPsYxH04Jn-wtptk92D1a7ADgaUre3j5R6MZZisOuBwQuMeiSKjfXfGRQ46rljwnNyqMcgdgFGWqyFAkVlOqYShAglOfDGDjKumvtUypUNJKs1jeHok9ONNeh3ehq5D3wUXqrZfEp7h-eRUQPYpSJxcqIEHAuU7UqbtBibDYbb0eZl-LaQkdMZX1UK3LJyZ0JA4KNIq5rcMqxwpUgump4_oybiEedIoLj0q5_ErBue5fMz8WcVhrvuAqflDnVzzAZw6hblrAs8Ea6faUgKQZslspU-57nxltzMJ32SeptRBgYPmeb3RZY2ignztPdq4ibVqB3QFSLd7fVfdMpeqr1_oOe1QMOCoPiynW5rpNgCd7vjX93-tbebEdeg_cj_OrU_XbJBwvg9MpLyOvRgFZFtRGFD3aZSM2I1iX7VZ5XvQqcgaMGl0BxM3W54yFhnLoCn5_iuQ6-m0t3HiHdJ-czmgl3XXjjSH9Ff54H5CvgxoCQRGVjL-lw9M4q0V36t_1jwilb415SQvPqHBpM07VRx7aH7AciVlVScPvdPYW-enF5sPHB1QwcOw9XEkZlrVMThtCvRLPCK_Xb3NbS8ETnR5snlbRFFhSLOrZbVILBSzO5xPtcGYJFUGXsuQKyHTF4bbT3XTmDv3HC82Ni-ZaTKOTT7t1DABCXOzhMtvnT0ZGlFW7wYVHPlEV1dJH0cwGn6mQ8ejjnReiSgJkW3HKBJ2MAejPJdb0uQJl53NeXKocbVl5OnNGcS1Sidr2oPQOBsz6zBfqztAknMLGirqbdHV5GYlwGhjFywmYrbaf566-mIRLJsL4GOFHHsPsuxMPgRLS3kN2BCGQbCzRNq_2ETTTpfg_fLHU_nE8tWneO5jBxLvqI9AlR99I3UYPWd7lsrXeryGHlzahtEV2Zl7szOuDCfUlgr2vUyx2QWzCSgFhgdaJ8PWAFIsmD8NLiGoUO1U0JRrJjh0dKGq71fqMDJ4ipfX_fEmhF8HJRE4NZBUKwS6dvno2COyUodpDjeeBDb6YrimCT_LyBQ7iQom-oXudzo9Hj4-oqUyLon-kxz-g-CojjKA6Jh3nO8TL8TrEHSPOTV9KUmfVUaAZj3dCLPFRzHJrzkQt6eZn4bQD7WoLYzOuXwKijm6m2X7_qIGGRv_r_3uYLizpaPVHNq8YJsPJEoWNAPi9H-H&searchType=return&searchBags=0.0"
         },
         {
           "destCode": "CXR",
           "destCity": "나트랑",
           "destCountry": "베트남",
-          "price": 418200,
+          "price": 412900,
           "depDate": "2027-01-25",
           "retDate": "2027-01-29",
-          "airline": "티웨이항공",
+          "airline": "에어로케이 · 티웨이항공",
           "isDirect": true,
-          "duration": "5시간 20분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HAQy6-20YTNv23zcSNRuMWg_Zj94lU-OEwDKEsnyHMqXZci8pjN9SWvsgWf6qs0mtoKt28q_cESdVMS04DrT4vaTlfddrYMlxU2IxnVeVWT3KlP2S5K_eozobTomHb6AudJ18jb7SvnpuJQaLStZuRiGa2YACOSlZvKKpWgsk7H6FM3LN9tCTu_uprebZmpVgzG-PVi5I6J_7sspEW5zFMzqSTEg4A0sryP1QlzSiLj7hkUzzLtrnlB7dqdBW-4ExrU7F4VkUkADuPgkSOvTjhn4Rs0xfR_hKBI-LCgApwY6phZgR1xpCCrht7Xfq78CJkdcnS4kfu6gS-qGwTU0phND3DaJ4oajSKgYmPgg7f2eBaNEdCUHwcZpK4paZ1mlhxO3n3hN8BKIX1yg3X_pBWBNvnp9wNfFJiAMXPNYsJdL3uPgNcNX9NKprbCf_nn5AvlID_-Uj3OG3nG0nBIaXvyW97h2RHsMFttW_Da2YCjKPEMGvnVCC0UHP8pKHRL0LdrDutVv3OF-STNh_GEtRzUGXx_FZmBygZqDyc9yFN9S9x4u96rvpwpUkHrZ31gEWjh2LMoYxSmGl0R8j_SQidGyR4svX62eb15zDhdjB80PlbsV3JNk6dPZPRgNUUrLfb6JrnC6498YFr_g79myQPy-CBIKuBothypS7-57cO4Kz85R3ZA1n734JduiCQciNjPLmeG3G6o3GAbBygE40EqCBpk1tUAZFA7I4DWYToQh9XCLMMI9qwBgenax9Lt3rzHf9luR4VvUhhV-yi6KyFE6Ow-N1H5oS7kjEziq6wG97yGPSN88IT3hY_l2VhPY_BvKM-F3kppnReKS7bIRm_OuBsWV46JSMhxtfT0jqJKb1Du3RhjIRmmHT1_3NVM4bYq8PwwdwLWDUAZgP1cITv6x9R197g2JU8s0LVbC2GZVSS2Yp4t9H-2uW3HQRVRYugclH9Rxo5Woa839bgVULJPNBYTcII6VX2k2e-_1HfO_Ei8HzYj6AXePWtXUvKg5zIkAxOD-Bziiq2oKqow2fJ6ZRaRq8Sw8pNofnVJiebL98bfAS0fALuc5MdTA1iiAmfXLaWyM9_-I1qfSeas_NWzMS1q5Bk5UjBgVJy-UTk-dzy1bRdRZ6N90Tn4t0vt7bcq0tGXa-OdUH8jmrAkQk37Vk4BgVi9eL1r8KC3_CR3Fpd2akwjM83wLsmLyTuz26gfNGeMiH7GhxWqk7l5_SuZrrBj4NhKkhRExFU2QgApg4j4ysE3v3vhVFhhCNjw4S&searchType=return&searchBags=0.0"
+          "duration": "5시간 5분",
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=H-tWTEo16Z6MW2_CbEnSrPPNQychBP02_k9uCoTYVnYvb0OXyzdswbq1099h_7VzwgW9qX7szO2aQoWFJn_e7uOQfeDvPTpYWrOpffywR8hIb1owDMvUNyMZSd-wqAhS2EAK9Mc_JajcU5upIgQ5Iuxpu49wnTmRGQN39IV4yJz-AOl5BPoJJA3JZwpPNY6cuq9pnKS3jTb-gK1gSizQci1kU_IY_iu7m6Sx5gDcvsFLQoGrgv5aWa94PEl-HXJ5JsEcXxBfAIprYipXWGWM3ADDvZG6pkZrtEqJjTrel64Cq92CRcQwPi04jNCVJOdJklxPkSfQFQafxFPORVzdS2vqWZQfmmsTAP8WlNEzyhRgf5dlPoLMp2oXJpfuvgWCR5x1bj2BsyAtp8Iv5X6IJ0X1T0BY0rTUZBgGu5VGyZzrvASoD3_ZlI3az-X4EXElGQzTi5zXxQpa0S7u9ABOGZobTaaCTpDvfo49qXkkSWUTHxnvUDRgvZKrylWgHpQ9723h3O1IV93eG1PJWFCr-DokfFV8EwuNTkMx3SoXgOJWaQyMBtPFbmBFp_YzR0Alv331GZpZqam5wBR9YFc1Lhl2BYeaMv35Kqymq5niA35EndzPXooAnPoiRS8927VAvkmNQTzfbRETNG9NDWiK9fuXSqqV9kHBUNlfL1ZhNycuWMxz6cr4kjTqhqFPigvj7slYlDvPiB4QdBAe6Hhu7ap9DeyTWjC13zbVCFsN_Y0PZqR9OVBPrDxQF9kMu9nlbCqFCunM9QcA3CB4rXtQV7JYxN6P4kKntRCPEQUEkhha0ADVy00AkRTW9gWyR6UA2yfJn2HjK0MLnHA0wtn95gLsEP0QnQoLI3op4ls-59M1C1zLxejNmCh71rubT2ikgLJZVX-4mDL_3j4ALS57Na7ll9YSItq8m4E7WRu4q-LBX15frzPY_DcssEQQtGzLoZFifdoVRlhuPhy1_869_Z-55b0vTTv2R7UN8Wsk3541_Mmb4_3bzob9fYIvCiAr5fnNNUy1RJhjZ40zp0Qle0w3g9ElBB95d4YUh5twMdknqiDwQOQlCX3rWOeHNSu_mf5oeRIwhMkEJLNToAGKfR-qtLsGmJniSws2FWxpRS38R4ASns182f6L9iDj1r7CFZIA0sQCYNSHDm36_qA9_aBgrhs1tTOegGhtksb5DXUuG95xOzfkHmvillN05qBB5igroxyuCjYKLanB76kM05X3nskwFgmHkLeDBec8mjEo%3D&searchType=return&searchBags=0.0"
         },
         {
           "destCode": "DAD",
           "destCity": "다낭",
           "destCountry": "베트남",
-          "price": 468700,
+          "price": 471500,
           "depDate": "2027-01-24",
           "retDate": "2027-01-29",
           "airline": "티웨이항공",
           "isDirect": true,
           "duration": "5시간",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HHJvwHDQb7xChCA7Yq20Xh3vcbMIBGQ6OiVyBk7TVlHbjsduaaXfoVFRKTmiuEFkrpXWyjkYyNOH184hOoxL5-vfgTv_4nkAZkLT41_9suoFawnMoHVGjWFe38M-WVkt1xETZ-CER03XWlKJgJ60Mbw7qEhkz6BZDE6WAJSrHkUFnBTypEuBrPTuC_6tF6gxEm9E-TWTnTu2KF8AF1VYC1wXEjrAyFSAG-G8GfTO1zFxYKVoZ8KQvmgLbFYUnY6Ly3h4Q_NcaCFmOiJMsq3v5tmD2-eZpy4rPCxvHAkONboVuO7cdRoPb3J6VaGICspls6rHb0snUd_eAWbp1F1PhLMBvGDpCvJueP1ugTOA4k3gxliTz9ZgmoAYG42BMhNOmvje6ObLdcAsWSp4JcYOCXVCJnmR9Nzijqxor5KmpCGLnu-Y-DAjgml3eAVmzJctEqYR7LilwVHgrtP2NUiwHKIE1LPRSc9AxxFmYtQSOJA6P4VVnXYGtaI7gIW908TOpdNYDjQ-8tQ1T1ulYJSAgmcQdpuCjt_auifyesVr9c1NutYHB2C2sKHnFMynuA1nJuRDR0kGzAiCj9XoGttri-JNMKk2lPSrzzBnchBHp7ZzpNm05kmA2-3ivr6skBVNeK-k7WWTmaKL18MH_YW-gU4mEBLxvqD9ZmUsZ-46RboJa_onBlswXAbWuuTPnKGM2-1HFpo0EnxPltpYedzxB0iMXec-44cLJGYGOtcZPtN59VPCxo9EwT2hd4LJx2vfR2-5IoVZuODGU-7jfalMUH4xhkG_VCMjbJx0MyfvqI4eDYpsdu4h7q1qsVVT8IpD_k4AIo45fcsMFzFx05a8gRWdcyFKbiyBE4bY3B2jjNbmlebtf3QSTjjBzso_JLra8q5eM3xEXuxl7Pqk5c1oMVyAvxsKx_MhzVg-80ykXr-xv_fn3l_xeDqC8pTxUolqqRoAUmPQc3yelGg__LwpBXdBpf9-RE-ESuAKzeOTTjw3NVSF8-WEvEF6WQcup8dc4znCU0Fo2flrGGHkpxPKonmuBaU86fM6oj72U1scs8KiqO9ZRLSGuZ0OlCNuPxZG5ORSeLWFR7eu3HMcoJknOaNGbUOLEn-a_pf_DbKPhTj89JYxuluw-LG6vMFxxiHvDXegosK6VeRs41b-K-RTjGx1uDdcSGjuS9XZB3TnVSKXASq1Xpg2k1ZBLkFbAsvROmAjRkWgRx8GgVOmIpCAZV1TrubFdNW8otapO-oXw_aA%3D&searchType=return&searchBags=0.0"
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HnjxrcVof1AnNotlj7LNyOUpuHZh_Ri4_8Okf1Astt8hXaUtq0IFBLw-2h5WtPT9htT-q2fnUAy_gbZ4RRrI8GE_tFMSkFK-FRg25nqwLKJXh0vCg4BoJvsg3asDsZXfZ2B_rL5i1wnMEgpa9AHHyqkc64hAIeq5f9vLvIm-5yovJMDVpVq_upMiyYN1WXOKnwwkzEsa-qUxx2s1wjh8xZBmDTdLO8nPZA6Wk41hCEWUYXjoQyAR6CLFOYQJ1NNdhlXReF3GA3dNtTRGjlw4drb1kEnzYu6rp5pR0M7BSC7tKlI_40mLkS7MZ9gyxcKjFglUoWKsVIw2KnzKRveJDDqDgwELqz6EHwWafWSU7LGwk9pZhULdwIfneot_b6WccYnTtWaqGqL-4x2ho8kp8bgaj377jUmRTF0EYf2-F8albtuZfbJc6iPrAuSekUCSyTmTuyrzz1koi0h6Ti1lo_sfgkdtwQ8ZLdBcC0Xnz2keDnWqCqpKKI7Q_w5Hsu9fa2hYhCIsLBS1Hx7E1I6PhrYAegM4AMpKBGQh9MZnutgLOeeNLVr28l8my8W2DUEOHrC7AK4ee7nvRxG2GUEn_C8svOiq3f4s9MjYkYRojap6xboMgj_W68ChPdxmDDY8XZvKs3nESsUB7yFcrHIhojUWG00k2-T_etKR90dFQXlDWibsuwjXib29FHNVbPHJlALB_Xdyf-BovcxSIHVidJY49pGIYSb7iXXC4p7jClSwcoyJZnfl_tCveg9tal5iQmGywp01k9oAMeMdC2gg7zS7Iy6T5lI8YqqMNBoe3FfRZMaIdgHk95ou0uDeATS0k_9kOZur2uZvsUp1EpjmVKI0hvAq50qbLRhC0TMoIOM6Bg-v7ciMo1teVeOa76IChwJg1SxJF1PVyb902Gtf7IJLGvG6LfGG3eAw3S9t2WabNZUV7u2KuFJCTnlMPkaNl6XZhniPhjg7FXLk6xtaDf7OX4d0WiMQ0fajiQi_m-5TB84M_3yZ_MVqBuz4JFe5CG5eW_0zL1Fl4QnO8zoEfV0_Yzb42qQkn3nGuW6dhl5lyn4tt5wKmRSI2lqJ56Mz29hY7Rw99BDIY4fkzyMKNMlKPG8YrYqEwMJ10JtUUJNDpExVihw671mPnKGdct474kHT6yQrcbceVjMYcfbuXG_UX6zKiOA_6k8rdTNg0j-XenjoeSn6U7CP0Cr4WzCE95PlnHRKSMDsbXmQp2NOGMo-1nNpEjWrVWeOfAMN7VPaT2vDkKcCWrzxXw1yxh3zg&searchType=return&searchBags=0.0"
         },
         {
           "destCode": "CRK",
           "destCity": "앙헬레스",
           "destCountry": "필리핀",
-          "price": 535100,
-          "depDate": "2027-01-26",
+          "price": 576800,
+          "depDate": "2027-01-24",
           "retDate": "2027-01-29",
-          "airline": "에어로케이",
+          "airline": "에어로케이 · 티웨이항공",
           "isDirect": true,
           "duration": "3시간 45분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HolGD9jyDrBQ1wxagF-YNbu6mz2jilTO-7bMBQ1QWbBhdZMc63u-H7M_mUXONUvL9_IjEWjuVNeBLrap2PMsyqWVcWyFSXX21BJcc2O3VFu3BXOGWGbyKlOpPG1Z6EkjVZlsxeOFCXokDlVjOTjedVCLUy49PZQoxDs63R23cojuXy6OmLvRVGqMG34oezHMmNv7KVBRu_4kMiWFhxU7Van0CVTSqZCTyJZStqyWYG0xS1EW7WHKVzOU21HNBDVOWxvMUiXQR9Sq1R6IAL7voiVTyguaVEHsulzQtEXNvaw5ZySQMebwI0Vikx_zeyTPZGk10_cU16s6VKrJCd3gGSIkRTH4U_t1HTwhrkeUMpGN8oQaaN9zzLngDjer_TTGQav_DALMPjAJDNqLH1UY-BcSC04G_Cg8AyTIKcfz6pAXpGCPxy1xE2k8snY66OgvtvGFVG7qaZ3XbF-NNg3nSJZ1HKp2diaU3pbZhKJUBOeqcjcNOvq7TLqrvszVvyFcC5LNpp-wS1l84HRVaN8lsPuiswCi0l9FwVtqFveBvCG1LzDUIq_tg2W4VGnV_A0B2C31i7xlZMaA1DzMsVFKRyH9KivKa5hp5nKXnELpvQWucdnn0hd-lvXBugPXsJnouoOGfFbrt7_Qyuk-Krk3XsaujKlLBrJkEv34sP0G7Xc6ob_wddLQp3eXIfpNj-XgmDHDgOi6WbB95LXdjr_JG8HUFKQLE6Vr9rWXLHMi9xb8vjO0uWYWKef7Dkmy_6bgb1rEK_oKW1OIo3W2GKbMIwHnI8YfBSvw2K_2McbztEElrlyUXcrQ2_wiOdz5L_3mNPVZQ1HHzM9z-e6S0Khwiv7xzwlxV-fNTNoNetGn0DylNJZXreApmLSNVzv79y8LA3CotoamCbvOUw4X9Ldtpf3xA0xZhoBL-b3HA5jM_wMbpyZ7rU8kr84ub1LRyk33wjcdbCM2Btx9f9rJK3Xgq51cedTF0PiTU4s3BMfGP0ZDiHU3KX3K5gQVy71tJ6g-qMUE1OeY276FsjE03JjQm3ytxQVna6zIg99aqGZzcCDNv4vyjIixmkDJ67DIAVEli1P5pAFJ6NP8LII0-CMBEFfvYU3xVt8m-h4LC2GGHmtcX5wX9Zvo6vZaAN2dRxF3J0axB3-jfAqUXAryuSWX_PtdlUx6UBWbDZsKsJ2h8Ct1MPFlnEALPhaumKTmvCRv0&searchType=return&searchBags=0.0"
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HvCR4UZPgPZUbUZuk03913EhVI3U45cS0U50dLLxbSIXvPTuli76R4Ee8Qnqh5u0lxBn-_Iq2Ecs6j2-hTyl3TMHNpClWw1RVtaHxKus6_Rq4TQcqUbCX4ZYS8DFf_ilIPJ4FbCWUpIkizlxkmsL6XMMvULIEd3kEgphmz4X5wvshjca20mPzt4hHIJKJex4Lc4QWXnWWmAAAGjyNMNPRD_z20yGHToJuLZuXz4U4ak9Wl_hws6a_Pc3em9No2V8uzhoD95yHGo7FlhO_LKpOpQOT_2BoYShnP5w3ho4s1ur06CxmyJYKsXNHqz8rvPv9duN8-Tq20AKWAqXeFj0HCD9Y8l6ElqEbBHHumCTDnKENU1ZyTNDSCwOVt4i_AaUKASstpScAD6Tbxs4AH54Sb6_fkyYpaMWwjIKn260aCGIvnelLBsUpvbaweAr25GZzqeofl690ZIPNiQZ2XBhE0TvYMBKlbhV4uHuiB3rigFZf5TvP74f2YgTVvqQd-nYfJe9CyE_tNh3BZGCSyChQTW8ftX6iBF0HbMx41M7YCdmu84qWxupuoHsAWMUAtD93AlE82WYu3Ffjd_cn-F2WY55JnKdI_lMhs_AyziqPTKVw2R6dUNXYnsno9PY93eEgz_f0Y8ZiHKfh6rKSq9FyqFf7jmiud6WG5diZbhjk9n-xEcrmZgtuymxDv3u2thL7ItEFxr3sC-xi6cAwaPCdE-jcM64F-lEqyuZk60f8A_LHv8eHaPUm0E5w3Dd6g5xgTX4RILQay_rB9fV_MYzqc39QZwahPibNaP7nVOtAs2yJQt5jywEX7rgxx2Re2mfLeBNBbjOMbQFeDJkmDGwpd9UvCbQ1Z9FFC4zmvOM_8UWRnA4LfOpDqgKl6R9_HMM5twipVGmv5lVkNpe37LbU5UxjAiKhN0r4HKjUR1H36Rr9uQegt4LHV08PKADn_dOmbb9dlYdXO7PpKw2fkb4rN8CNhIblbcKxa5miU_YHB3OaRDn_zbc1MZlzEnhYEF1SPQ2h9NeDpKSUTrTGeW7bFLrQyfx9ArFroW9FrN6-LTXGqWw6hQZb-JkRipxKMAvK4clWwHDoA5lutl7hYCdGuV_sYm2hjD_4liwa7K49vC5KvcWz_1WBKq_i1PiG1vwuuRXz_6ca27ksNYayQCuVkXA7d5jFjYVaJ440qA5bGZJA9SninAMbifmN0g1azam_N5ZWQptB9cLYCz6lav2_CE5MjOOhLKF2oqFZFTD4yZQ%3D&searchType=return&searchBags=0.0"
         }
       ],
-      "lastCheckedAt": "2026-11-28T08:29:26.494Z",
+      "lastCheckedAt": "2026-11-28T17:08:44.645Z",
       "lastAlertedPrice": 303900,
       "lastAlertedByDest": {
         "HIJ": 228300,
@@ -4839,7 +4930,7 @@
       "baselineInfo": {
         "source": "calendar",
         "destCode": "TPE",
-        "median": 392200,
+        "median": 392100,
         "sampleDates": 14,
         "totalDates": 17,
         "periodStart": "2027-01-15",
@@ -4847,17 +4938,17 @@
         "min": 304000,
         "minDate": "2027-01-23",
         "minRetDate": "2027-01-26",
-        "builtAt": "2026-11-28T08:29:34.734Z",
+        "builtAt": "2026-11-28T17:08:51.965Z",
         "weekChangePercent": 9
       },
       "calendars": {
         "PVG": {
-          "builtAt": "2026-11-28T08:29:34.734Z",
+          "builtAt": "2026-11-28T17:08:51.965Z",
           "destCode": "PVG",
           "days": [
             {
               "date": "2027-01-15",
-              "price": 340900,
+              "price": 340800,
               "retDate": "2027-01-17"
             },
             {
@@ -4872,7 +4963,7 @@
             },
             {
               "date": "2027-01-18",
-              "price": 346700,
+              "price": 346600,
               "retDate": "2027-01-21"
             },
             {
@@ -4882,17 +4973,17 @@
             },
             {
               "date": "2027-01-20",
-              "price": 316300,
+              "price": 313700,
               "retDate": "2027-01-24"
             },
             {
               "date": "2027-01-21",
-              "price": 316000,
+              "price": 315800,
               "retDate": "2027-01-24"
             },
             {
               "date": "2027-01-22",
-              "price": 340900,
+              "price": 340700,
               "retDate": "2027-01-24"
             },
             {
@@ -4917,22 +5008,22 @@
             },
             {
               "date": "2027-01-27",
-              "price": 331600,
+              "price": 334100,
               "retDate": "2027-01-31"
             },
             {
               "date": "2027-01-28",
-              "price": 361000,
+              "price": 360800,
               "retDate": "2027-01-31"
             },
             {
               "date": "2027-01-29",
-              "price": 333600,
+              "price": 333500,
               "retDate": "2027-01-31"
             },
             {
               "date": "2027-01-30",
-              "price": 326800,
+              "price": 326700,
               "retDate": "2027-02-02"
             },
             {
@@ -4942,19 +5033,19 @@
             }
           ],
           "totalDates": 17,
-          "median": 340900,
-          "min": 316000,
-          "minDate": "2027-01-21",
+          "median": 340700,
+          "min": 313700,
+          "minDate": "2027-01-20",
           "minRetDate": "2027-01-24",
           "key": "CJJ|ANYWHERE|2027-01-15|2027-01-31|2|4|direct"
         },
         "TPE": {
-          "builtAt": "2026-11-28T08:29:34.734Z",
+          "builtAt": "2026-11-28T17:08:51.965Z",
           "destCode": "TPE",
           "days": [
             {
               "date": "2027-01-15",
-              "price": 392300,
+              "price": 392100,
               "retDate": "2027-01-19"
             },
             {
@@ -4964,32 +5055,32 @@
             },
             {
               "date": "2027-01-17",
-              "price": 365200,
+              "price": 365000,
               "retDate": "2027-01-21"
             },
             {
               "date": "2027-01-18",
-              "price": 370000,
+              "price": 362000,
               "retDate": "2027-01-21"
             },
             {
               "date": "2027-01-19",
-              "price": 371100,
+              "price": 370900,
               "retDate": "2027-01-24"
             },
             {
               "date": "2027-01-20",
-              "price": 383300,
+              "price": 382900,
               "retDate": "2027-01-24"
             },
             {
               "date": "2027-01-21",
-              "price": 406700,
+              "price": 406600,
               "retDate": "2027-01-24"
             },
             {
               "date": "2027-01-22",
-              "price": 392000,
+              "price": 392100,
               "retDate": "2027-01-25"
             },
             {
@@ -4999,44 +5090,44 @@
             },
             {
               "date": "2027-01-26",
-              "price": 467500,
+              "price": 467100,
               "retDate": "2027-01-31"
             },
             {
               "date": "2027-01-28",
-              "price": 432400,
+              "price": 432300,
               "retDate": "2027-01-31"
             },
             {
               "date": "2027-01-29",
-              "price": 404500,
+              "price": 404300,
               "retDate": "2027-02-02"
             },
             {
               "date": "2027-01-30",
-              "price": 406500,
+              "price": 406300,
               "retDate": "2027-02-02"
             },
             {
               "date": "2027-01-31",
-              "price": 431000,
+              "price": 433300,
               "retDate": "2027-02-03"
             }
           ],
           "totalDates": 17,
-          "median": 392200,
+          "median": 392100,
           "min": 304000,
           "minDate": "2027-01-23",
           "minRetDate": "2027-01-26",
           "key": "CJJ|ANYWHERE|2027-01-15|2027-01-31|2|4|direct"
         },
         "FUK": {
-          "builtAt": "2026-11-28T08:29:34.734Z",
+          "builtAt": "2026-11-28T17:08:51.965Z",
           "destCode": "FUK",
           "days": [
             {
               "date": "2027-01-15",
-              "price": 400700,
+              "price": 400600,
               "retDate": "2027-01-17"
             },
             {
@@ -5046,7 +5137,7 @@
             },
             {
               "date": "2027-01-17",
-              "price": 394800,
+              "price": 393300,
               "retDate": "2027-01-21"
             },
             {
@@ -5056,22 +5147,22 @@
             },
             {
               "date": "2027-01-19",
-              "price": 362100,
+              "price": 363900,
               "retDate": "2027-01-21"
             },
             {
               "date": "2027-01-20",
-              "price": 393200,
+              "price": 393100,
               "retDate": "2027-01-24"
             },
             {
               "date": "2027-01-21",
-              "price": 398500,
+              "price": 396900,
               "retDate": "2027-01-24"
             },
             {
               "date": "2027-01-22",
-              "price": 400700,
+              "price": 400600,
               "retDate": "2027-01-24"
             },
             {
@@ -5081,12 +5172,12 @@
             },
             {
               "date": "2027-01-24",
-              "price": 407200,
+              "price": 405800,
               "retDate": "2027-01-26"
             },
             {
               "date": "2027-01-25",
-              "price": 423500,
+              "price": 422000,
               "retDate": "2027-01-28"
             },
             {
@@ -5096,22 +5187,22 @@
             },
             {
               "date": "2027-01-27",
-              "price": 403500,
+              "price": 401300,
               "retDate": "2027-01-31"
             },
             {
               "date": "2027-01-28",
-              "price": 412700,
+              "price": 412600,
               "retDate": "2027-01-31"
             },
             {
               "date": "2027-01-29",
-              "price": 417900,
+              "price": 417800,
               "retDate": "2027-01-31"
             },
             {
               "date": "2027-01-30",
-              "price": 411700,
+              "price": 411900,
               "retDate": "2027-02-02"
             },
             {
@@ -5121,29 +5212,29 @@
             }
           ],
           "totalDates": 17,
-          "median": 407200,
-          "min": 362100,
+          "median": 405800,
+          "min": 363900,
           "minDate": "2027-01-19",
           "minRetDate": "2027-01-21",
           "key": "CJJ|ANYWHERE|2027-01-15|2027-01-31|2|4|direct"
         },
         "KIX": {
-          "builtAt": "2026-11-28T08:29:34.734Z",
+          "builtAt": "2026-11-28T17:08:51.965Z",
           "destCode": "KIX",
           "days": [
             {
               "date": "2027-01-15",
-              "price": 427300,
+              "price": 427400,
               "retDate": "2027-01-17"
             },
             {
               "date": "2027-01-16",
-              "price": 461600,
+              "price": 463200,
               "retDate": "2027-01-19"
             },
             {
               "date": "2027-01-17",
-              "price": 455300,
+              "price": 457000,
               "retDate": "2027-01-21"
             },
             {
@@ -5153,74 +5244,74 @@
             },
             {
               "date": "2027-01-19",
-              "price": 407600,
+              "price": 409200,
               "retDate": "2027-01-21"
             },
             {
               "date": "2027-01-20",
-              "price": 341400,
+              "price": 341300,
               "retDate": "2027-01-24"
             },
             {
               "date": "2027-01-21",
-              "price": 352500,
+              "price": 352400,
               "retDate": "2027-01-24"
             },
             {
               "date": "2027-01-22",
-              "price": 353000,
+              "price": 352900,
               "retDate": "2027-01-24"
             },
             {
               "date": "2027-01-24",
-              "price": 427600,
+              "price": 431600,
               "retDate": "2027-01-26"
             },
             {
               "date": "2027-01-25",
-              "price": 381000,
+              "price": 432200,
               "retDate": "2027-01-28"
             },
             {
               "date": "2027-01-26",
-              "price": 410800,
+              "price": 411000,
               "retDate": "2027-01-30"
             },
             {
               "date": "2027-01-27",
-              "price": 422500,
+              "price": 424000,
               "retDate": "2027-01-31"
             },
             {
               "date": "2027-01-28",
-              "price": 367500,
+              "price": 326600,
               "retDate": "2027-01-31"
             },
             {
               "date": "2027-01-29",
-              "price": 403400,
+              "price": 403500,
               "retDate": "2027-01-31"
             },
             {
               "date": "2027-01-30",
-              "price": 430800,
+              "price": 432300,
               "retDate": "2027-02-02"
             },
             {
               "date": "2027-01-31",
-              "price": 411700,
+              "price": 368900,
               "retDate": "2027-02-02"
             }
           ],
           "totalDates": 17,
-          "median": 409200,
-          "min": 341400,
-          "minDate": "2027-01-20",
-          "minRetDate": "2027-01-24",
+          "median": 410100,
+          "min": 326600,
+          "minDate": "2027-01-28",
+          "minRetDate": "2027-01-31",
           "key": "CJJ|ANYWHERE|2027-01-15|2027-01-31|2|4|direct"
         },
         "CXR": {
-          "builtAt": "2026-11-28T08:29:34.734Z",
+          "builtAt": "2026-11-28T17:08:51.965Z",
           "destCode": "CXR",
           "days": [
             {
@@ -5230,7 +5321,7 @@
             },
             {
               "date": "2027-01-16",
-              "price": 604400,
+              "price": 604500,
               "retDate": "2027-01-19"
             },
             {
@@ -5240,22 +5331,22 @@
             },
             {
               "date": "2027-01-18",
-              "price": 457200,
+              "price": 458300,
               "retDate": "2027-01-22"
             },
             {
               "date": "2027-01-19",
-              "price": 538800,
+              "price": 538600,
               "retDate": "2027-01-22"
             },
             {
               "date": "2027-01-20",
-              "price": 572200,
+              "price": 571900,
               "retDate": "2027-01-22"
             },
             {
               "date": "2027-01-21",
-              "price": 630600,
+              "price": 638400,
               "retDate": "2027-01-25"
             },
             {
@@ -5265,22 +5356,22 @@
             },
             {
               "date": "2027-01-23",
-              "price": 631200,
-              "retDate": "2027-01-27"
+              "price": 636000,
+              "retDate": "2027-01-25"
             },
             {
               "date": "2027-01-24",
-              "price": 542500,
+              "price": 578300,
               "retDate": "2027-01-27"
             },
             {
               "date": "2027-01-25",
-              "price": 418200,
+              "price": 412900,
               "retDate": "2027-01-29"
             },
             {
               "date": "2027-01-26",
-              "price": 495400,
+              "price": 498800,
               "retDate": "2027-01-29"
             },
             {
@@ -5302,32 +5393,89 @@
               "date": "2027-01-30",
               "price": 593700,
               "retDate": "2027-02-02"
+            },
+            {
+              "date": "2027-01-31",
+              "price": 577100,
+              "retDate": "2027-02-02"
             }
           ],
           "totalDates": 17,
-          "median": 581200,
-          "min": 418200,
+          "median": 578300,
+          "min": 412900,
           "minDate": "2027-01-25",
           "minRetDate": "2027-01-29",
           "key": "CJJ|ANYWHERE|2027-01-15|2027-01-31|2|4|direct"
         },
-        "CRK": {
-          "builtAt": "2026-11-28T08:29:34.734Z",
-          "destCode": "CRK",
+        "DAD": {
+          "builtAt": "2026-11-28T17:08:51.965Z",
+          "destCode": "DAD",
           "days": [
             {
               "date": "2027-01-15",
-              "price": 745000,
+              "price": 774200,
               "retDate": "2027-01-19"
             },
             {
+              "date": "2027-01-17",
+              "price": 511100,
+              "retDate": "2027-01-22"
+            },
+            {
+              "date": "2027-01-18",
+              "price": 939100,
+              "retDate": "2027-01-22"
+            },
+            {
+              "date": "2027-01-19",
+              "price": 607200,
+              "retDate": "2027-01-22"
+            },
+            {
+              "date": "2027-01-21",
+              "price": 624500,
+              "retDate": "2027-01-25"
+            },
+            {
+              "date": "2027-01-24",
+              "price": 471500,
+              "retDate": "2027-01-29"
+            },
+            {
+              "date": "2027-01-26",
+              "price": 528900,
+              "retDate": "2027-01-29"
+            },
+            {
+              "date": "2027-01-28",
+              "price": 684800,
+              "retDate": "2027-02-02"
+            }
+          ],
+          "totalDates": 17,
+          "median": 615900,
+          "min": 471500,
+          "minDate": "2027-01-24",
+          "minRetDate": "2027-01-29",
+          "key": "CJJ|ANYWHERE|2027-01-15|2027-01-31|2|4|direct"
+        },
+        "CRK": {
+          "builtAt": "2026-11-28T17:08:51.965Z",
+          "destCode": "CRK",
+          "days": [
+            {
               "date": "2027-01-16",
-              "price": 719000,
+              "price": 1008400,
               "retDate": "2027-01-21"
             },
             {
               "date": "2027-01-17",
-              "price": 615800,
+              "price": 615600,
+              "retDate": "2027-01-22"
+            },
+            {
+              "date": "2027-01-19",
+              "price": 970900,
               "retDate": "2027-01-22"
             },
             {
@@ -5336,118 +5484,66 @@
               "retDate": "2027-01-25"
             },
             {
-              "date": "2027-01-24",
-              "price": 576700,
-              "retDate": "2027-01-29"
-            },
-            {
-              "date": "2027-01-26",
-              "price": 535100,
-              "retDate": "2027-01-29"
-            }
-          ],
-          "totalDates": 17,
-          "median": 667400,
-          "min": 535100,
-          "minDate": "2027-01-26",
-          "minRetDate": "2027-01-29",
-          "key": "CJJ|ANYWHERE|2027-01-15|2027-01-31|2|4|direct"
-        },
-        "DAD": {
-          "builtAt": "2026-11-28T08:29:34.734Z",
-          "destCode": "DAD",
-          "days": [
-            {
-              "date": "2027-01-15",
-              "price": 774100,
-              "retDate": "2027-01-19"
-            },
-            {
-              "date": "2027-01-17",
-              "price": 511300,
-              "retDate": "2027-01-22"
-            },
-            {
-              "date": "2027-01-19",
-              "price": 607100,
-              "retDate": "2027-01-22"
-            },
-            {
               "date": "2027-01-21",
-              "price": 625400,
+              "price": 1039900,
               "retDate": "2027-01-25"
             },
             {
-              "date": "2027-01-23",
-              "price": 722600,
-              "retDate": "2027-01-27"
+              "date": "2027-01-22",
+              "price": 1039900,
+              "retDate": "2027-01-25"
             },
             {
               "date": "2027-01-24",
-              "price": 468700,
+              "price": 576800,
               "retDate": "2027-01-29"
-            },
-            {
-              "date": "2027-01-26",
-              "price": 528800,
-              "retDate": "2027-01-29"
-            },
-            {
-              "date": "2027-01-28",
-              "price": 684700,
-              "retDate": "2027-02-02"
-            },
-            {
-              "date": "2027-01-31",
-              "price": 522200,
-              "retDate": "2027-02-05"
             }
           ],
           "totalDates": 17,
-          "median": 607100,
-          "min": 468700,
+          "median": 1008400,
+          "min": 576800,
           "minDate": "2027-01-24",
           "minRetDate": "2027-01-29",
           "key": "CJJ|ANYWHERE|2027-01-15|2027-01-31|2|4|direct"
         },
         "YNJ": {
-          "builtAt": "2026-11-28T08:29:34.734Z",
+          "builtAt": "2026-11-28T17:08:51.965Z",
           "destCode": "YNJ",
           "days": [
             {
               "date": "2027-01-18",
-              "price": 334600,
+              "price": 336400,
               "retDate": "2027-01-21"
             },
             {
               "date": "2027-01-20",
-              "price": 327500,
+              "price": 329400,
               "retDate": "2027-01-24"
             },
             {
               "date": "2027-01-22",
-              "price": 336200,
+              "price": 336000,
               "retDate": "2027-01-24"
             },
             {
               "date": "2027-01-25",
-              "price": 353300,
+              "price": 355300,
               "retDate": "2027-01-28"
             },
             {
               "date": "2027-01-27",
-              "price": 346300,
+              "price": 346000,
               "retDate": "2027-01-31"
             },
             {
               "date": "2027-01-29",
-              "price": 355900,
+              "price": 355500,
               "retDate": "2027-01-31"
             }
           ],
           "totalDates": 17,
-          "median": 341300,
-          "min": 327500,
+          "median": 341200,
+          "min": 329400,
           "minDate": "2027-01-20",
           "minRetDate": "2027-01-24",
           "key": "CJJ|ANYWHERE|2027-01-15|2027-01-31|2|4|direct"
@@ -5550,6 +5646,10 @@
           {
             "at": "2026-11-28T08:29:34.734Z",
             "median": 340900
+          },
+          {
+            "at": "2026-11-28T17:08:51.965Z",
+            "median": 340700
           }
         ],
         "TPE": [
@@ -5648,6 +5748,10 @@
           {
             "at": "2026-11-28T08:29:34.734Z",
             "median": 392200
+          },
+          {
+            "at": "2026-11-28T17:08:51.965Z",
+            "median": 392100
           }
         ],
         "FUK": [
@@ -5746,6 +5850,10 @@
           {
             "at": "2026-11-28T08:29:34.734Z",
             "median": 407200
+          },
+          {
+            "at": "2026-11-28T17:08:51.965Z",
+            "median": 405800
           }
         ],
         "KIX": [
@@ -5844,6 +5952,10 @@
           {
             "at": "2026-11-28T08:29:34.734Z",
             "median": 409200
+          },
+          {
+            "at": "2026-11-28T17:08:51.965Z",
+            "median": 410100
           }
         ],
         "CXR": [
@@ -5942,6 +6054,10 @@
           {
             "at": "2026-11-28T08:29:34.734Z",
             "median": 581200
+          },
+          {
+            "at": "2026-11-28T17:08:51.965Z",
+            "median": 578300
           }
         ],
         "CRK": [
@@ -6024,6 +6140,10 @@
           {
             "at": "2026-11-28T08:29:34.734Z",
             "median": 667400
+          },
+          {
+            "at": "2026-11-28T17:08:51.965Z",
+            "median": 1008400
           }
         ],
         "NRT": [
@@ -6144,6 +6264,10 @@
           {
             "at": "2026-11-28T08:29:34.734Z",
             "median": 607100
+          },
+          {
+            "at": "2026-11-28T17:08:51.965Z",
+            "median": 615900
           }
         ],
         "YNJ": [
@@ -6242,6 +6366,10 @@
           {
             "at": "2026-11-28T08:29:34.734Z",
             "median": 341300
+          },
+          {
+            "at": "2026-11-28T17:08:51.965Z",
+            "median": 341200
           }
         ],
         "HIJ": [
@@ -6436,7 +6564,7 @@
       "sources": [
         {
           "title": "타이베이 최저가 예약 (실시간)",
-          "uri": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HDSeksLDAN0FVliMo7KszRhOJemxNqkc0IyK5J0ccEn1W71ZI1CennnpbdopRJ0PWSwbd4Qp8vddq2ue_pmchhZKjIfpU6SxWt_I3AzpnbV563UwILyGv7teUJ_9HqRAPKX4grTxsgoRYMHlEbGyyBSQJhVsxBnCyEoogObqiqmRgA3kwqab31x8_r54ERXHzselP_D88_I8f_F4m-AN-amyNDU_AH4ymu0YJsyQFshhdLoOLCZz1_Ctje8CEIlu3eobF_xUMDXW_2I_9ORMxLVSwvJbLw2xt0pDUNd6cXOXfRfCGuLI7g7TKYTDxq_10EsG2kMG2Cg7o3RIrtiESdDwiXMnhkjHut_NrurbE4j3QIEnCa16kGqq_fhV-x2M9q093mezkXl3yztX6hQTwpLWAyGCwEqQ4RaULlBntLXTza0nJN_dHC4Y5LMPquKbodEyaGo8dPTuN8pJouRfa_Svsz2wLX6rAbIgX_I-zDMYdtoaESsAeDNn7gek87njN8mBkOO9lubWL2_LDiYmz_PnTH8evlXIomPCyzbaU4CrnrgcYeLre96zu0OHwWoENd9r_z4kjYQVhgy6fiIDlAtrITmJn6ngq_uU7jPIpyosVCr0UhPlS7wd04rXsSjozNIawn1-WxWod-baFeyFg-xqgRsldJuZfyaTS4y2kWJv_uLybZXeZs5TqUlEHZzi6mOKcuvM_IMUlBrZn7QC75lFdajlcLWcYyhF9R8mfywioKs-7Ik8IUzC8auwJWB4soL_uV_M_vo42BsugseZpdsj59EOpjdj0A4wApOoFrDU9NLyT6QWvKmROg32GipOu8iz8sMZn0VHzHp6OOWWyOfD025hGp1u4yvOPnGs5dth2CTAtlRjfbtRMvvUrUNV2hw8KErJl96OV0hrgUy253bLc3ILGGREH9UxkEsFBtqo1mwBgKtfnwGj_AM7oPoGOw8nGpqKErJEeUsLUGEdxQ5ztMYNgJX8gZ-Klmi1rn_1XxEfShw_KKbId90sSQ_SJqBO2TcDxDGJQnVdIjD8aIgRU-Xyz4gNjUvojJDc6PE0Vm4ISTTgPMcCFOgdzRI2Y7UELfbypBi2wcPuFkW0tKhJ2WAVeXVemkFzjBWif6vIrSIAv-EMGIm7f8mrgKOXRoSk_xuGK_Z6lc8boQXVdI_87scRgfM1lPlcn94V0b6YpwfDMmr-WDfk27ccN4ORBS8d6hT1dNnlG1eo7tmd4lw%3D%3D&searchType=return&searchBags=0.0"
+          "uri": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HXrh5BdC4UEQUO3wZJiQXo_CD9DyG_uCHXnQxOuKAsBtXk6Xl2LrofUvVB-0zz9PbOJMJpwsjeFrMGNlAK3YQNn_m7w-hZlf_u5PqyeOsqSSXT4eK2a7Ajw9o9noYVEyhuMvLjRW6Yh8KfX0f6N6zMAQfnhvPBe62MmY0e7z9oDZXHsdTxaRmTRg9VIahf6lQHh2jj1vIGaCd2O-8QoGF86KYn1HDV1noY7S9YPGlrkYqTnYhMA8RQpYiCRQyvqqDrVt7-Mv165FLUyXf2gApUtNtuzNuCDUSW2NWGI7jwLJrE5rHd19d3CVW42L_gdBZs8o05at4h5qjhOjY8EsShzKOiJVIJEKJhvCtZRc5A86HVZVndJmqv890rropL7UyzMqdeQNZhSU0I8ej2oWC3BBw9tTSyOiqp-Pnr6DC3XkT4NPh6bKkzOpBYDq1kl48vQ-jRmrrHdUqHnPpkfl13YYO0wlxpJUqoiIUIr9ESUJ0HA7Gm7Pb9PF1tImU08D0w_kWX168wbj2vnk1JSVniVACvZEkzWd75BizBJlY3qOIAYs_o88JDeBjoKJEuosU2xcgOpzkwZ8JM76Pn589fs1PlgL1cXT_39uEVBq9UHSNUgDGwR3OwwOkGvs_GT1eAy7RYy24BjqywhgFA3Z2uzZ3TZwCEEh0sdH01_GURJYEKDi_OuDLSkADtKdptxkiNOqW8zKs25OXsI2lLWe0NDz8l-JIgv_V9mZdYyE_ufqG468w-5Z9AKDrNROCSy7YSFSF4h_t9k8Dl4wIDVZgHHzizHZ9_MCH0WjK1u3XmcUw2wlFFsRYCd4EThDtTtvl9WY0-dyji-yZCt_XIk25HQn1TzuVwrkG0rR4zH3I4CJs4BgoZdsrJtVpdRCtm2WjBi0QfA5XHkezpKCLrE0XccXbhgJqGvREKYwb3Lmi5pCwmk0Z8LP3fJTKkfSks_KyGcDJBQHOqQAp20oHLvMcQvJRGGvgX7ohmNJ881B0_bCTTrw6vSTUQCl02yw8fn3ESnkzB96t_xr0lXVexDNtH_w8C8dC8loQfclIzyDqAwhNQbxNaj6hwrKa9gS9IZ0BnruOsTpl_tO5pDVQFmHWxsRlfaFWqCSv9AXTVsIm8vFnOb5gBHM0cnlwWA3GUonHrl2RsKUVHMC-dDOlvoJViTjRMBV-hp6nT-CL6GPGiyQOAxVtlawyE68RJcP-0sLImf_rzB2CUKTidibaDmO8rw%3D%3D&searchType=return&searchBags=0.0"
         },
         {
           "title": "Skyscanner 어디든지 검색",
@@ -6448,15 +6576,6 @@
         }
       ],
       "history": [
-        {
-          "timestamp": "2026-11-20T20:46:37.703Z",
-          "price": 278400,
-          "depDate": "2027-01-27",
-          "retDate": "2027-02-01",
-          "airline": "이스타항공",
-          "destCode": "PVG",
-          "destCity": "상하이"
-        },
         {
           "timestamp": "2026-11-21T01:58:46.419Z",
           "price": 277400,
@@ -6657,6 +6776,15 @@
         },
         {
           "timestamp": "2026-11-28T08:29:26.494Z",
+          "price": 304000,
+          "depDate": "2027-01-23",
+          "retDate": "2027-01-26",
+          "airline": "에어로케이 · 춘추항공",
+          "destCode": "TPE",
+          "destCity": "타이베이"
+        },
+        {
+          "timestamp": "2026-11-28T17:08:44.645Z",
           "price": 304000,
           "depDate": "2027-01-23",
           "retDate": "2027-01-26",
