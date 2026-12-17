@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T16:18:42.271Z",
+  "updatedAt": "2026-12-17T20:41:40.812Z",
   "routes": [
     {
       "id": "route-1795053626737",
@@ -18,37 +18,25 @@
       "checkIntervalMinutes": 15,
       "isActive": true,
       "baselinePrice": 256000,
-      "currentPrice": 249500,
-      "bestDepDate": "2027-01-30",
-      "bestRetDate": "2027-02-02",
-      "airline": "타이거에어 타이완 · 에어부산",
-      "duration": "2시간 30분",
-      "discoveredDestCode": "TPE",
-      "discoveredDestCity": "타이베이",
+      "currentPrice": 253700,
+      "bestDepDate": "2027-01-31",
+      "bestRetDate": "2027-02-04",
+      "airline": "제주항공 · 에어부산",
+      "duration": "4시간 40분",
+      "discoveredDestCode": "TAG",
+      "discoveredDestCity": "팡라오",
       "anywhereDeals": [
-        {
-          "destCode": "TPE",
-          "destCity": "타이베이",
-          "destCountry": "대만",
-          "price": 249500,
-          "depDate": "2027-01-30",
-          "retDate": "2027-02-02",
-          "airline": "타이거에어 타이완 · 에어부산",
-          "isDirect": true,
-          "duration": "2시간 30분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HEYMzTqykN0VKLGZFz5fcB_9JMCDxT1igL58SgLgbKpWh1Qn7U_jb-o8ayyqEhDEeu4GOPZZ5c2vGVD-zyhXKz1R3JetUS3S0gtZ0UDtjwtnXleQOnfD5CyKhIyE1z5aw30wxS6htY4YC9p-fgXg-Rd3bGaOKN5403yWHgmhwsRycI3Xzi4W4_R_UCquj27kuFn5gbxgZmjEj004tLo9MvqCD77lu6wDwNVyWyOOwbs1VmNOspxiiTRaofRv1NaT-Q3xp0bj7YOKWxxAF78gW-eCwfLvAvHqvgNxHKMCONbGsb40uKFQH-hN7BgiIHGPUCAQgD3kOHYnrDkcQrpZIy1HcIR_zkvj4HtC0kU_GjyMtsJPJCaccsuhE9d-vTDyFFB3wT1I2-nZ0Ne4wFlY9P-nUHKu0VYo5XFExK2cCn4SNsm3nUs0Qwo2yPEHAEWZhVtyvxHtrfI53Kv8OEIAdQnkA9w4DKbUYFLPcIhAt2mLHfus-nPaGCEwtGq_1yDEu8LQvjlX55lz1AegjuPtvK0VdmExKQmu8dkZIDm0le2gA1jHJHQdNpFAAS7uNb1aczo8H8Xr-hXZxAc5b3I0eJ9YTB7tQfmKreT5XGqxbve5I172NTXzVA2onuv0F91s2DHhCt_CL2cBxH1l2lLeJrir-o7lcf76r41vpaX_I8iTrzaOQlDqJfTnCYwFVbOLFZyV6W-g7MdguxJgXhJJjniLhtVfVKxzhhWvVLiiqeV0-hDsixY2iu93Hl1ueUJJhJUhxOhOxbjVnBFHv5VFWIKIGWYDcXeU1-aaxrDgytWEWF3WJlnsjlddsF1NMsxNmm_eUruO9NIfjVTryNreo8xiy_HIMGadsSk3-geQPm8aCFqJmWI6ThSCLb0_ViUFR__fnknZEk72dGi4cgMZ17BzteHlFAFujLijR-xXQMPO_VjT2JfXp63VjTCBMP641IDgrwpsevl_S8HHvbZDqyxb63BmjpL0uGKF_Rg7_UMzeXF3-boDaTJ_tNjJrApSx7t5wNzfw8QLK0ubfWEF7KAdp9XmZsDGHTo6cmFT-P4jQHVr1a4DCo2MwwmKmfG1P3dQDzvgAOBFagyqwgQIu8OyK75JTsx8GlS6ABqDzSef39C7luOMTDrHQtjjZIoNp2MrYtfr2jkP6MmwGiLwvYnVyrSqY0OrX_YpsYVRurK29PZezRIBCQaTmvagkba5F0U6Iu894vlH16s3o4ucC-xhoxdcAEVweEnjuKpUPzh8%3D&searchType=return&searchBags=0.0"
-        },
         {
           "destCode": "TAG",
           "destCity": "팡라오",
           "destCountry": "필리핀",
-          "price": 254000,
+          "price": 253700,
           "depDate": "2027-01-31",
           "retDate": "2027-02-04",
           "airline": "제주항공 · 에어부산",
           "isDirect": true,
           "duration": "4시간 40분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=H_abddPkJNmGs38ujaA3ekX3wMKb8QeUcZttlhiTKnGDb6z_CPJT3DfJLa0NwP7797MNQAzGxy63GsGFRGOWZ9ZVCxHKNadEms68XBy5_NLPvi283tLAJPlT20krv35nj9QXR1agRrPDFJyBDxTZTZ6CImVmk2Myi2NXjaWtEP7Z0DRI-MLw8UUgGGj7KxjvzZvDa8kMRytzary2TLr-i9yDkLpE95ExLfS0Qcx2LVnqdqWksyn8UKVm8vW0aLqfmRAIIPIgunyPsKcSDci6KJpLGheQpjlWhNxwfF0SsnZpoLFfUM6mUNUJYyj2KjOQkjRxg9i3ZKOM1_IBnSx9Ylli_3jseR9tQcLJZbm-HUZqy7bufPxbUjH-Bl73AE5PBRU1bJD2fcnHRrioKW6_j6ytnSXgNwZw2_tt5-ZOZDpWIAih9u6u9XC55nWGuYVUD6-J98zjtDHfI1_zdCL0kwt0NcpG5UH5vGvL1DsO2uPV57jlQfCGCP4CNAa8VRNfIf-HxiBe5PDv0UewUeIeZXZuENFFh1ZCMWl6MQA6AkHshi5caIYEXbJng_zMquliZngTCoPEAJj3IrcM33LfS4B3GGpuvC8FwjiYrPMAbJ9WCv448i1jGDzFm-4JiZ6iiLMcdlJr7jqCBctsf2hcbDPvF67jKXOpykISvGM-rvYedM4CLbev4dUbPzOwVx8Bhar0JTJMIHXqgQHVNNGRb-GtMff835FTI3sDCvm5Lv2iDz3sGrUIxVoAWg1wgARcmFzn6OFw0vfNiiChIYj2WnPTclcAJkOQlt4M5N36OMXhhfepme_W2F0Enc_gpEMZ1zN8csE3Zlk-mPxjpKbid4jEdGO-TukCvR_--lS2it0uFlh-cK9-PCGwm32Ntoj6wPoJZCD4FopGCRhhFoBigPIraoVwniK8w99pHxoW_ENogZ9SgTRHpfGocMGbNmLVJLmkOZ0-JvQaWRZ089YshNeELXtNQh0MmNZMmkSV2n51Wj_FPkiIME7JxJtDHC_8RcP_20DzuUZ-oEGu5zIyzGvI-ORvMrIp2oK7CnSOS0TfsAh2a1PQ2Fq2fNWklMkJgUwzTniMc0pqjK-0d6mj0gomVBVf-e7yNAaKRpBqgZ3udh1xXuMxurebuVwnrgmiuo-yiacy_EugYCi6GQTkFRf_-qzxpWYQc-oHTMNbO-zvtAGHC4QITIAo3oje2ovGehARe1dIYEVBpNXoKd4Q5XZWIkID_4FeOoUAwLVt_NEQ%3D&searchType=return&searchBags=0.0"
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=H_EUw365JLp5fMQQPZYvF-X9hLpFykMxFMK96NVUfHLSF9atpVu2QfYogFvUG40i1SfrlFNsetorWfAofVxZV12Ugsb_IGz2ijkCWR0mOa8OGpMFWQKx45aNkHFBvCrAC8xREE6B-40GBHgaeegg4u_pQi3nqdqTjgfrgDj-dDGjOWpibyej60a56qcRqJCn8QzbNvHci94fWEp8EzUUUqWWCTwqaTsVhFGN_Sr1ARdmbiuX9o-6aKZrWQv_KCsB0ADKIOYbqbU5ON8xQoQt7OgeBbyVNL8_VInqNfEnunch5Rzslxa8oLGQdavUw4tPb1q80cAV0eF1K4IRUwziXgIdKpdV_BchdDvrySIdB2kM78sqa4QfVbdGO1BhECk0nQk7-aI7bE81KHNa1aRTdQd7-jFA0kKyCELBa5xz5FQur75ELQHn6dRaSqGYfWCiXPROPKxJeMiyDHYdjW2UJUCvOVDPUr1KvFxDcz0MUYHbJzD9BrPeJKhkVXogDoXUkKmXqOEWwEEBRVppthsAbyAJEA734tExaJqZSJ83Wg6T9caJlIlYwIjB4_73o4oDXlV76qrDM3sFILhgl39SLPd07LIbf313sXpbSJ72jfZ7wF6m6yl8n_phIfaMaSxGV6RCx8RAdBFM6KNJVKi7ucM3vAqqJVInYvyDnD_csw8WR70xMzp_1tODFUevePgM_CLLqRZOgRf4i56EYd_8gSbyZCFl9Kz9M3v9fg-cU6h8YXhJPgGhB54NnjVqOP1ibkHlEE2-s6gqSxVfg73I1Lq4CwZ0sHCB0GBZuBM7AN-PWXZyWPpMiOWsHp7MDOcG6jJXKueawS8UHjpkK4rpBIkQrOU0UvwXwRgb1TAA442DVQZMzDbfyK2EjNYslBoEkv2XGnxLY1VM1QVeps10Vam6RMY01dQLicE9Aum-eereMwjOojIXLobTlBZF3pb7QYH6EADbEhZkxwWS_8gkRC9jURf43eZkrieBVF17Ey-nsXcYxk7CJ_T3bDF0bDiNgwvae9qv5k3pSAbBua5pePclo3jkYfjDA5djPHUPDmZEDWGoN28Depf7b9AREcVMsME5X1PJHIbs94VWIpKoQEpgXiABYMaeq4Gn9UEXk3RnKeOzAec2YwmG6NOeZYeMCdpQXl2gc-mTtJbPjm7mju2zxNSD7IO3i1VGf-CZNWdxq6B7vyNJKggWNiZ4zcfBrmGZkdCUQHtHtvqVVgAAYPoie-czgfSyZoeInk-XR-Ec%3D&searchType=return&searchBags=0.0"
         },
         {
           "destCode": "KIX",
@@ -60,31 +48,43 @@
           "airline": "제주항공 · 타이거에어 타이완",
           "isDirect": true,
           "duration": "1시간 15분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HkdRrVqhgce7o_GFq87-hJykeo3sAQ01GIjRSkJzdY0BAMjWRafrFChgD-XNIeZwsjbqkCixKUl4R7wednVyjhnlueNI06AJxynV6Lef6mKHu8IEpUq85_Hu3snqMV_oXU5m4O3IK27A_VXTGXX85lU24whBfsmMQv-WBWT7GuvKTELiU190k-hO2p7_JRSn0hQPRQZ9xF5jc1u-mDVd-M98gXdrzqKyqzrRgklo6OcWhofY6Gnh3tNV5hSn1JpvDrJTzS5CWOmTqjZv2FWB5Y_WgydWkgwRJv8xzHzgI6xR3EFuqC0mNIpnFl28cdUh2Va0W4-I2fI7lchE2zgF33sfKkNwTQfzX7N2O5aDczpCZHa1C2gf8ktR_9cZyHJA9LG0yq637-U1BEn_aGQh9GnuQEH5jUqBeahB7zzaonkCqGK4anH-tbBT_avDTcfp1PLiKHSBihUn4D_fa826_Zb-FLBfSbGDLNikH9PtwB16O0el3gOrd9O_CfoVge0bM9urestnKQzGtuzKdUYzFIeErNfymkPTH62LUzJw2KY32QK1qUoeQItpo-Mm1-NUzEr_SWNTEE06kdx3fSiV_OvTVRjdeeOMVQIILXUqQwJu1lDfOzf6TQh8xqGu7Uhg7XksAyzqGttx6Hgvfw0wUDG1lZjnJBVThcm9sH4uUXIcv0vrTa-X9bzg1WsrCuYmVZgVcLiKtNK_xjbtXSHBgV5XRCOYax06Q-JdRQ9jiXgj_bEg7l_eS2q7KZwVchr0wZJGL7HJ1gbqUJJSjPRekU8yTyJOue58Ee-LSBZAdQZyLaymw7ey15gxwCSX6BtXdbHfy9RGlgNDEAzJnn8Kh-lyrK78RGTRwVZAPQKARaLazYqv1uK2iE5RMTwEh0TG1Jnh5RtP9pq6k-eARqpGsH5-vXgaTNOMheKNkGrT2ES3JsfBZrI_ukQz9AGlXVwzwrdcV1czDj0zlwBll6_hCdLsSWgclLHBAeoEOMaGl-G0oYUZ0c98SgFh8IhmVrk0IF0FXKJLcGYyBjpA92swA0xMRIaUFhPXOeuJmMWF2ZO87TFA4zq9IUHYIMw6OQX_vs7kfRcdOuNTnqgCP_dBcljndl_QFac9Q58Yu9X8bwOMuitDdiqw4WzvC0GfC72xXtdWYYP27thjYmQA-ds7aTOVu9jKV_3FsE9VOaFvcXYqKzf7xTh3n0TokbI0qta6PxfIw5tLJOj3xKzjD3PBj1Hpdk_-zaT46qRib09hsaFXaWvuOCsiNfFcZdy_WlRD1BrHGjFeIuKyX5s0kAFg9aw%3D%3D&searchType=return&searchBags=0.0"
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=Hq4QGYWNmCo3owVaS2RKFRciTnEoeKSJmeNfNqokDwwWmlDhSdOcPTOy_pBl8sY9bXYMhW_hqODzDxjrWjW55avJegCLQavpByROYmVCVS7kLgmKY-S5cgK29RriopxtpbQ6K2nKrnGbcHaJVNtjvEGF3RPOPnUPJcoW32bG9FUUWAWuUubi-lEwS7FSgV3bVJJpRXaqycPeHCAM-sGFU070qTbhJdxUUIpTfyAyuHZfIvjd244KUMGI7QoMhap8We8S2QC1UpyY_ozbIowaVIgjyBRsfimOZW557IzFD62VLHzPGw71AiOL-KH9VnCtToIEf-bUVhsHG0c3CzeHqQ3k3HwXDrvPztYzbWhxfCP8x4-fTUcmKEcVUZEzh6YjUoEo73VrA_a5ji9-DvTjQBbWcRuA0JK0v84ByieeDe68upp9PlWovgr8na_eRLLR7jNna4Q25vTFWCZ7A6NPT6i89OjSewpqfnKQg8hhZLGv9Yn3c7S-PTCEoGOQ5BIJU9qzKr_zYS8fl6mpE8UZtFOEzdnrcOwbQcFoexD3ljQTNNbyOiCgAAO-sRzXiWDhPzWNt3a822j90Ie_BqSTk7icc5H0_R2vBcZm_56ESKUqStfFQR3Ar5rac9XIgEsfWD4uNQAleo7eLBPsH4WsLMY-0fv42SiP7XRF2f6AebFa4EPzmB5OSbRxnRUQWzdnAcCQ5LQng7n7gMyJX6ggDm7VZsfbw6gHkZiIQv5Vi5jM7z3NrltpIsVe-q6zIQs89F7xAgdNsFaGPhI2sHmo4FvwEVPyxppPNoePOoJrZXPjq4EnA8ybU_dv3mqLWlQ9Jom0O39FmQ6KRLRG1Rnt1zUVhvnkKbBfkxECixtQhfw1WMMNONNnpxHiqhhY2y-90AXkXT2qIgDOO-eYPvsxX4Pl0TrTwRwsB6dWtbekQ1POYjuBNjPLs5vBEXriV_0CwuGLx-n5cQ807Qzh1qWMS89USqRBvvUh_GE4pUZMKHSRt4fhQEQRU67LtJJOrij9I5mQkn2QaHu3Ko_p6OThwv4iMKLmYO4dlfp_P0a3HkKn4I6Qyy6PzCXzn75eT3Y4LlogIf4HTJd1w1RO-cHOP0AeosS3vSUzBkmU5EpWrmxRFbXK7ft5xfSYjoxovGpfaij7Y0HV-wie6jNsTsAp7zz7AOHrRD3vMDozASCuBk4M-6Fh58pNTgvCHq7Av1CQ0mFdysKCmBuiVZ_i5YItknrrHUhiACM4PMRJhEPom_vMzhn6NpMHNj1SEJ2ARmWyvL_VUpXSYlTrRarQS7Cv9rhseJ8ID_KqIiNAHlKt1dAA%3D&searchType=return&searchBags=0.0"
+        },
+        {
+          "destCode": "TPE",
+          "destCity": "타이베이",
+          "destCountry": "대만",
+          "price": 256200,
+          "depDate": "2027-01-23",
+          "retDate": "2027-01-27",
+          "airline": "타이거에어 타이완 · 에어부산",
+          "isDirect": true,
+          "duration": "2시간 30분",
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=H7gshwpH0jy5DcTP9PTmRMxTvmRAfMk7RtKrcdI-QD8DaO-TWFhjelgyRt8xp2gzH8T_xrK6HHTUUQr0unDZ1fAr9VD5NCWm4oGh8xqJy3JxTSf9K05cgF3__DU957j5qnK0IYEoJrS4RwHLeuCus9sLvnwRBrfk6Kl7udEvzsVEpwvHte2HOhOtXbToBfVvkyt1p0zf7ZGWObHi2EqldV0iQFzvr9ZJJcCI_DY-dZO-nICANLpNYkCCutCpcdlYh88ZR-6bwmpWSUIe6sl0f-GU_BBY4gRWGVDraxqdtDgacdfvqs-08bE2whISsynSxPz2CCMDoyOpYS2D1hWcqPBEfwupxdqoXHK6NwAC1_qw23YSBpqx2gvHRiuNDgyZE5foyWhTD9LjYPvZWMLy4d8-G1wr7cCwgp38sqcfljK8bXCOhvLPw_6u020OlIeDsVSjE7E-7JcFt6N3F6oM4XWYBns3ow1m-Uw-O2VLVODc_qHuh5GUVS666YLC6Yvhc_gSz3GTx4zRKmPuB9B5EVfFwGNEFj89sUI-myrTY8bbSJIXUbg82y-ejSdnDauHvBXeHRo5nADkYVo_JFRt9iEbC5G_xyc-OcczAR6IltwfdtAAAdyP18OF0r38Z7mfrNPNaBDEmVgD1KupuQ8Zr0AoIaSHPWexiFlBhtBYGzN4WN3haE0_utyjydeNm4sfPbCRkZxl9d5w-hnuJZsRMzs-VSVU5mraRfwlXdHm34YsqoeS69lFlQuLZsLhiVD7k_pvrm8FGTnNJQ-3gOiCgp0rBklSS6n2QlJAdCHwsYDYXdqHEUUV57pfGUP3qFa4B7EQ2xmNUr9_K8nRCCicOFjN5zLJbIlqQqH8dI11sbsp7FKKQ5VSfVOaH9wgZwJHvQcwrd7Zb5exvpYguEgino-XsrJcuQ9cRRILoE7VM8Q6mYLAasamDjjV_NJOwUc7S3XiPrTwe0VEycDAabFJNH90KZyv_CBlCxjSDtE8hYYOIHbcMX1cxvC74an89e64PLMzBCQAF0FVfrD4CpZWFsGJXFns2ieq_py_2Q2frymQ8aALyjouTmruVLqcKxNOcTYQ3CjaIc4Eq5cTlS2YqGoMnqpPFCbWNcc3sa8QXBUjsSCuUIkbEQs6TRt9bGN4ofz1Fcm0agdHhOPgzmGSXxY8oeHje7GYMRG5Dd-LmKIRSjTpz6adv55ZWNwOnWmo9XI60Qz4NAeChokLyBmJV1kWdWYlHiYyTl87NCJ1l9nE%3D&searchType=return&searchBags=0.0"
         },
         {
           "destCode": "KMJ",
           "destCity": "구마모토",
           "destCountry": "일본",
-          "price": 257800,
+          "price": 257600,
           "depDate": "2027-01-30",
           "retDate": "2027-02-03",
           "airline": "이스타항공 · 타이거에어 타이완",
           "isDirect": true,
           "duration": "1시간 30분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HkRjGZtLdw-FZeJ78Md1Ue0ZWShVhPN1rIn5AWCFC9O0sO-TMJT3Qx54MDbkk_r8vi_eoTp84OWXm3ug26I_lMHbGMkSlopuOsc3SsYsBlpj5FGdAS6EQ_wHub0PykLh6ESHnIjvz7f9Re17VW8LTgqWO7UDm2Q9WGxdW5TE1Sljk-92oAUa0bSBR9NBFiWzlWdPEI_qAeU10XYdOz7TaILLvgf0c8pynY8mlFEm7sVR3MMOvZAx5T9xB5Um1PUOe6IGGb3u9a3SaYnC5JIyUsMWoio9CK7LKu1VzQekZpOyHj5bu58YayJ5mfoWQidS2u1ItHIKKI8UfKS75k3fnjCd8DFdmxZ5Tn0Q3fB6Zk7-XgoQrArWD5Q4INET37a4VuIoZguBy1JAelzMrCNWkahwLj3FmcifBckjNR9sbvRobEmpzIiVW7mtjb-3UdG3_wvR6nVlI5_1YOwVFVtY2melwXZJaklMMj4C3uu_StINkm1M8EHiDMmwX51agV1BIVz1l8p4LC_d-VnSdlqFEr92FKcrAhPmjYxYfkGLQKfo0EXEfuaBX-0c84k0IwsTB8zNayK5INa05zYcioRl0o0lknQ7cK-gCulFHL4OJfg3QOvHFg0ClpV1ZM2g63wRmzm2HxFZImk_EjpSxDqS8OEPt6WUTOo0_Glcg6V_FirNtPUmhpj36KIR0ekaFGzynmcSf7V-S1qLt9AVzSbH6mL1yUsbgZs-2eFHr-x5X4Bi6c8Lmj01jETvb5nDuPVa9DQseLkR5awodE7rzrqN4UkMjunBND100MwhXpTsGgkDZGFmUKscAdy_RRj5CWZeqndfkLbDbCTv8ECVJ678lHv5is8OMlqousqS7mKIk-abxTeF3853_lqC8NhxsTKrsYmPXioOXVBBzemWCcr5acnaSYKxn73dsw0GBtv1oAdNt6GWK_MBWgjdKOcMVPprJDQaaykxXqpOg8GLJ_kYdPxwZ17T1xMZ-HXYpIcjAYojHYp_IWK3rRjJYaMyjQALFbFHZBcBuw8beoqW__2OCcN8R71gQjXF5_3fMuzld89rqEYmBHVxzUNPw1HfGAEFLU6tByZYQUbwLhDFR-aSEYud0okLA99s2c5S93FbhZYOwu8-tcCdJuAn2DsNU7ze3e4ltyflxj7Oe4u7u_m2zm_kK6rytCMfqHqReW5JXbnPcuIEui9Aj-PSBApUyeMBBx7DV49T9Jzl802TW1W23LjGxbB74VQUu7CS-k6LWu5dFZoNjSgikb31tYXabHZ9E&searchType=return&searchBags=0.0"
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HJbsbjBzwndj5Z9YfaDW75OIkCjMxQqDyq1k3tvYcqDKqY3JDmR7r-FmWW3fxHDc2iIEq16An8jZtYpKJ05MqfEcbJAJng2NychKp94Gwxh0UMrdNL57Zay81eg4YtTWB7Uq-q6BDbvn2hGJnt26OgdA62dt9K65ZJ__UKtxJZzsbh0EqjvOy-sMZzBDFzX-4A1zLCmux5pNa0YnahpEw2zVAVCsYpaN23qUT6-EWwy2nVy22TpiW1FBNz2k2UFyPZAPutYLX77ULDBy0vWQuYx0SyIknvZTPNJbLj1O-ev8dIEF9xeBOph1RCj_9ZOcU5kbhMsqyaUtQhFeGFj9OYx1KRdvyJ4tK5_zw1rXRmCyAgIOBuarGHEdQhsotD5411r_kN-PeZfGom_Z_3zEAaDwAnwH9lgEUOD19bKs8UgpcF0L5FQt-vtUh21YBJZyMsEw5qkXRJPxHlegqtCroT9m5SroASxnxFTyR6ovB7Bl5EL1K3gf59GG1WpjY-Oh-lSs6pT5fyP377xifIpxzGYGLYWwHMqmkMVVBpRM-rKMWb8LiW-zFirzM1Sogq6V0xQ2Uldcf_5E5omX4KHkNYwMyancDYxC8Q-UZechQKY-mKUuhn6fJRN22C7P21uVBXKjjVViGZFCFvly6c5z0ez0SiniXECAMdPRye1zfqFzMW2guLL1zyPQSJN16rV_Ye6pjCOG_C_ihbMeSTfjCeXhEJcV0fNQeRKH-gUxGxOhf0yMm8wqDLubDoXvd1IiQacokRaT1zkdR9U3ZpwlNdsrkDhezFiiIAUiZ0WCm6O45gBF1O1ALC48FtXTPyOw1fqlZR7rY1wuzG5AGXzNM4HFk0qsgHOU_OPvtOrEhLRhaB2L6bRfIAavEdmzy-pp08wppZ8WnmZoCzkRPsAPF2z1XULqpKRmlynAp8GSwBh1gO1DePSjE2z0dPvNHIyECWIc0rWb2CKi3nsrw1aW7Zzp5px_7KDJkwbnCnVh6ioOUqmjjKemkwdqBiRtGLN04uJWnpJvszfJwbU1EBjePxUxY3Y0RfVlQyIDaWNQ_-su6GjJwvcUZW0pCHl7o_AVbGJz2GIEDNwEuhQ2jGO2avhgcr3iiHL20smhxRH2okpO5b9hHg2eWLFnkwTUmgSNzBMppN4ZkhADaI175LU5fYeNDStR7A59yJRmFp8T-EWsRJGfzLF91nYc_oWRGC4WkXYjnQhFMuqPN5rlZn5dadikenKx-EwkKH8B09ctSKpm6pn06a-rPQrvyu8qwQ2sXtjBAa_H9DzjaSMTLPbelSQ%3D%3D&searchType=return&searchBags=0.0"
         },
         {
           "destCode": "FUK",
           "destCity": "후쿠오카",
           "destCountry": "일본",
-          "price": 262300,
+          "price": 262200,
           "depDate": "2027-01-31",
           "retDate": "2027-02-04",
           "airline": "티웨이항공 · 에어부산",
           "isDirect": true,
           "duration": "1시간",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=H74Rn7s1HfP3DyEXlaeWqPG4W6RE8ahPTDnrCnj-vXf2UOs0qtQhqY0KbuaD_ICMaaln3wiQym-0jecYpl0E8XNkFEbmDuuHludFDxwVCb7eH02dagXEOqYOkMPukOTlmSzr-EZBfG_QEJNB4BIbPlR7RB2-nC5YjkVUJ1hZ-UUY7N28-8Bi24gY7HmvsZclVbwIpTi1ALjK8Qf-MLVtwvVB3Ad0Z3Kki9wpMubvQ-UMH-w0i5qiq2GX6W25VxbpmKb01NdCFIgybtOBKkr2HVCX3bI48_DOMM5vR4ryR-v-vrRDm7hT61OUxK7Jo3lxruZBueZtsxykcI25DE0ogHSPgfAuFHp13mfVpOm0iRJLjze_wScCrs0DZ1-CykzY7ho3NXT0Kxgo-nfXV7CfY4oJ9Kh9l4qsqIMh19REejuuF9GcUupMA0EgEii3tWCdR-nhD2XaQVDK27Xw67Myx1IPHGZMbenXUDoOvEsfffOvjrpBC87lHtekP23-9OvtrpwNUBGH48qwOPDu6taCDRBt9PPCJAxPVBVXESvu5Hxyp-F-5gN-HxfA13X7uRUd2psCxpDW3y96KbqO7sm_sMg_wk6BqpIDx1RQzCrlNRm6k1-pUnCyMKpu_ZUGuiPSrIgkxSxUu_tiPJeKETSI8AiezH7l0Xv4lf4OLB5HkJVUnZ1hG76FmhQ3JpISNs01VcCUGGBGt0YpNTGNBlPEfELpb_BUNk9fZOB8hF5DhEw8b6i5fFcuwI9JZZMZ3fZc81IOiJYz367E-oF1TIUrKSYUytMiVqbS94LJTcBfSxcJTD6T40SL_N5NFpmG_4-qJhE96Y-tX8flWFWPdCvm9YXLommcvIzf06Vz-xC0L0C3MeYh3YBIyneZgIpErK6KZIdCnYD_BPujEH9FQzHbG01cFgPBia2gl6NBUZhe7aeTI2QEIkRfOOJpUnAwocZqE2ulIu6iWfXwNBBz2WRKvlDBckCWn8n2st5HPQ_UXU4XVI0XpnnA3OPaebsUVsscKdqAWw5CpXnEgwnTdD2OH91XCHnoSBj5OTpTsnjEs5UJn5NqAglkjPJnCBZkiIqs_4A8D3yTubfJTJ-dtiQcjz6qsBYxarYaY0z8m2A94YotNSxisR5GpVwYvIfMrHUGz_J6KfSYcxHiPRTroGm8jCcTAubhsdHwr4REMFYAJdT6JIvBj0oTbV4IkleOfklm_KiqjGIpu9n9xT8NkaIq6COFyRzP9itekoSMgC2iZe7o%3D&searchType=return&searchBags=0.0"
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=H6PBaB3bDiZuwUSr0ObUpCYbNPy0jVQ9_5b3EK2ClD_DC6X_54LATRT7mqBSiXT7aMyQU0DJ0VO2flso7L75XXsqdKZMledu9VH2BHyYNOl9TeJGG13T6LHpr29XabAhrguA8N0QFqtMRQ4SphU8qEVaBR9Zs-EjlD0cYI5WMcn7RIZN-OTkBuN-Kc5P36w_96uOn49DJ-8vsx21GPDi9xEP6XDR5rDi6pkPoPZakKLVkZ0YwyNE_8_2H8_RqptLJdOlunYzIKTvRrzScidh4CUN_b50c9FGTekAy1hIULWTtcTAfLLjEnIsZXuUEDrPgrPrQuIzSdIc5461gTpq41v5DSMb5UtLtGrh3eG0W1wY8zM6tNhrciZ3KBYYF9NADsZ-NhqO_AMyBCUZLOqS9QjIpoaEFb_oDiuOYe51eSQFL0q4MH58-QIhfYrfC-fDDWpv8VfBZOQ2vIZBN3xRvAZBCmupKLJ0weKaEYAV8UOw6L_NPq3UmG-vFb2TLkEy-1HKJHvrWUR59oseXRd3U9FeT7UDCE3P3XjYf1y4CGR-ptQwB7Lh0PwagCjGqIicW0FrZJae-vRpIAqo2JcHrzV82voLTtLFiiKVM2-vr9yo9C0hPAjYs1VYkXotS0bSpNQNXiDp0lz9fuR-QAXmTbtGcUGLxKWo9F5ql1T2-xkwDlhIknPAcCvttFktD8AeyDRzRF-oWxGHGgL1EHNWMUFVy3tSrkhIcYBsR2HdVa3Wk1Bac5A-B_heZ_NaTkfU877ec61J5TXbiI_HDA9KQ7vP2-qwK9RK9N-hasEXznELuge7gyB9H_4Zln87d8f7kDSs7uAjXEwJUofZbetNCeCvCjOXHeIBOg9U-KXPX3D0CL8rTz-lIAMix1IGDL191gmjMmzWZOvcFfdJw4n1Phpa-S1adlrHC6NYaAQZXW5JMssXOzL-vFFv-Uybg_PQ3OHCxmlLnm9ElHpkHDMBT2A06F4T_kTKrRfCcWGdUa1dkjD_dsTmbCUmZdY7Phj0yLEVq5XYSRcz5GrK0-BPoVnVHaYD4F98YlU49s5XrTvq09NPWROys5WzKp6BjGATgE_Z5_76UBHi1McW48o18gk8KlkpvoY6UWEgX23kwtbjbORnEmIhURrNextj9LDtE2oXFFl8Yporj23dFJSaiKamm0uEugjUBNsjMKWknu9SuMkRgUb8RYAPzWpRYKRjqH2Ay0WTSocLyIF9VbSsQWej71VlzVTeG3_cKcaRwlqg%3D&searchType=return&searchBags=0.0"
         },
         {
           "destCode": "MYJ",
@@ -96,7 +96,7 @@
           "airline": "에어부산 · 타이거에어 타이완",
           "isDirect": true,
           "duration": "1시간 5분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HX0GdZFmpHVBc_zT3yT3AZjPiguZKOWm261JvNGm3n6BCKzA1PA3dwwjaQ5spEbV9j99mgZp-pjCC2oEMTJmjeo8bjcPWKTH5kcygTpS7L3g2N77h9afwIcB1MfQrYrTl2UrGry_kS1V-f8atryG2S74zB5JPVQOZkcSn9XG-SP9J2tEJ000fO7vk5laus2uOyLzQ4NVa9qRVImmN_DFI6aVT59Z4EVDyhoUhtF40tpJAM9HQnCitj9uveHD0O8jrt8FDP0sBrCODx8iKyBduViqWv-siwI4VX5qdWzuBXpNudO53Q5IEvp0Lmwb8EMc5EJ4PqEnUObfp6w9xoGQHYdRzs71YRFQIaiazQKtFW1w2XZj7RG9lEZuHKOPMTKxqsB84IqoCx1GBQ7jC5L7WBvgS5jICKYiNrQXp_S5i0vFuoUGNfvCSo35sY6mCbGYxEw5vJOP3s19guP4PL2ol5y5wqnRthFzd8v3AanB6dxVIOI5FF8wpvGtm01sFYZ9X0hfbpLPUvgGOAbbTGduEDa45DH9bIKKRXs5XOyKk1DwjxNQ_IrW5_5fjunRwEu63KXqrk5FqTfII0i5ba6Anl6kotVfHzRGKJ72sS9G1Uwc5_IDquivS17GeI3v49n2DmXynPMDZf74YP4EabmfjhveQ7OtGaWfxsx2KEMWBdRT8OzNa1rvgBDjZXICv9jtqVux1XQILOmkWT6oyyqB0OMFp_KEadUvOPMWL_ZxZnRSfprtdBnAtYPtLx32kIdL985qObL09KsMmtCHi7LmxhaSGTA4SRh7a80R0d2bF17ZmntTJ5MDANPowvmV6de3SXv8xCIziEZr30-YWJh9NhX1kljFEU7gaJxZX7fWBjCcj76B-9cRs_g4k-AbD55sTSzDCIR01Id0dpSvuTlkcDLbdQ_DZ54NCgU5G-8wTQBWNyXyOi_HumDOV_UFiFnSDm5OjOe_4tg-siuMQ7JTCCcK7og6vGgD5Lb5Vr6bLmm9x-8Ri3VFrhZd8Nqum0O1uNmla9H-m0ei-NI9u69hvyp86EKD05BMO-NhFBSo1JbeHHZyIa9RpuiEEqbGGFH76wQwJFNOoi6m_2s4Si6OdqL8noH6Y1c5Txl2W8PYYWSWOXViWQUfIfBuVH9_Epo8WURYQTFRsGpYh7CWF0gM8slRZF42qgGWHDZEdKNdTBbqHFmjx08Ok9gQyV76M9WtkwmYpQSvSGqYT9KyUHvn4HTNr1yhXpfX14KruD-f2BRuuaHpuPSx5w5qAPD7VcsK1DPuLoxoVYaZEFLRMPU_tCg%3D%3D&searchType=return&searchBags=0.0"
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HNa4rG3tzV8MDFYV6ENKyveJU8JhFweov7qVnsfSClDhT3-g9ZsiWIOF_ai0FL7_M_D2zPTGkSs0ZnZWxP_tCpLrDmDmP721LoIe9R0V65vEJVfp4IK2GcxL63tw6bKMMBHQOYj8Hff2qRuZQGqXErKHpbmkdc0TQk7VEse4hTfzW8yeV_IyZH8rqj1X7OchR5VAXFpv39n0BjawixKWLrkXcffh1LeYJl4Jn5t8woNshm8thDteXldCSni8KoIak4UxhZf6qNHCdAmds0njdI1KqBWTkf8_yZkoS95s_Cyxz1SY-cTRTMq9a2kKv2kvddKe02dKtRTgvwmTBWe-wbpEH6fqzGfB5A8urIZ4A56avIFYNuZwq-6q0MfxbgybGkUs56inLgqaumt9UdNRnmJEaI2AQM1StuXz5G1oMEe9-N2G25AyyhoDm94KA8likATUC-zfzvUtCKZt1Gcu1xeOta2z2bY4QyyEpoqidsebofleUcBNrcEJQQjmWqxzRdferYTq8h__HMaU7l5MFCm9WfUYCAmu2JkQE-JemtpvNbOIlwRNsLgGA4yoG_9IptNFv2gE-rS8guDS9AEXzTkXO271YbLKNUuRiHlD14Cl8DxC5oQSxe-HK6bJuNVuVjX7ks8wVxpSTUnfvK1CjQmtuKB-n4VGP5elik2qowPhvINAdcdQLrhZOp8vbpvwKzO-4C_soAxcfhwm9kZOfSP8eD43YnJGaNb5ew-O4V4SydC7rKepYgJhA7AbcQYN_N4ypG4ry19X9n_iV9RdjOIF8GI7Yv_PFwAM-SBhSKzqFgHMQywMdivw4bdpVDydeOfiZ3P6uF4GxJWbZ09nRHOUitxeHuj0OLpfjWGoppE2sM7WWPfQALpGUCQbDSn6TmqpLFGALoyU-G4fkLYILFsMMA669gf_GBeq6Qw_B--qErv2FCT9SGXq5B5PAvKYYSwr-pDtiP-9u69Sjfsmj4NqRO24cyvwdeunfB68vcKpuYX2yYkbVgjn7-z-hq6wd-k7SBOLFbxGlQ2F8nlSslwAg-RsoJAfknJVKKoRnttAVO5ypAx9odTbCgzcJa9xqEUcJx3GPzdZgU6CZv_HkGcawMZkLTDzbGFMo0O7prj9TNztqF_gqC95pek92NTMPL9CIRx4hcPsKg1qYhpseJ3AlUmf174pT1vvuaUIC6lSLwteZZfu90tazb00_QyqYiq9GOi60CJmsOeFu2Ci_9v9Y3wPxiXREco5falOHjKIZb1WRwp22f9-Sw8TjCwWCmyYJ1ZgYcNNGtlzrDj4btQ%3D%3D&searchType=return&searchBags=0.0"
         },
         {
           "destCode": "MNL",
@@ -108,34 +108,46 @@
           "airline": "제주항공 · 에어부산",
           "isDirect": true,
           "duration": "4시간 40분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=Ha3hclxzOCViSVfWQjrGDQTF6HeAaICTp-EGmF296vUPZqMif2Bs0xXyosN-fseC0BKcYyA9q7b3Xup5GZSHONCUd2VIS5B0PDZdyvvCKezYCz4iB9CIb68ADNNK0uYACGKsDdweglnrJ9kfQvwD4Suz4lNG_ATLH51cZ7AezZZGQTwf6y1J6CrWOXgWjiCxO3d0nJCy5lKG0oKnVQW7gf5Tm3IYliS-VF3ytpAFkCJI6SflE8w1IK2EdvqUb1w3Vndzq_0cT8qBqgfAd-T-WFyTUkFWDATFSB6LREa7cEyZ5NVLBgx932EedCgMc3Nob1JKQOKUNekwzousrIuAu0OLBkzKnErKTpHq6lhfTKMb8eNCnQQ4bP77gzya70_Ul4tjIqDWRzNLsD0rTQseIRyCrvs2qQ4HqLFW1TgkkJtixII2Q23_kCyzBIqZK5H7RwiYCXQvQrVNg9r4V_TmNw8fNe7Al7mF_aZtZiwpMcwMwQeGS_OQLyYM4Hg64Bn2b2S_1oIJNv-zdLZl3s4zUV8pFcnG1AudsBi4YOnup9oYL03JFN5Dh1DH3SckL2a7BIb5Ax-nA8Dz7wpFknOOyN1tpMCLBpLubplFOt9EutwIXyTv1i-NYPbXyOvXV5MCDMkJw_llitYpN4wx03raN3fTiPXduQpU_qxFVBekM4QoO-7Ksg-1mQqMErCcbL_IwWRuUHpnuyhy2pS0NPpbOHkAwtHGBIl_vsEzagSO_WlQJWHwtX5aZpCYPStal_pe7QthQKLWupgpmumrfiGkhigBc3bZ_nGjFtyJVnETr6nzlpjI11-Akc0P7Hn8GB9-no7Zzan7iTzcVsCtpKDMw6Lo3dgAxIUvxQFlsDKmkTjOxQ_EeOBkCHez7f-bN6cFqJEfT8SfCRttSNXSzvNDcgBYK_-jOaAmZgy9FyH4W9mlFaWzfABDFx8JUo_upTBdF32HyAZlS-y9FAlEiQxKVAY4jUhey0vp3ulpN3LUuL9ybt9PVpkQm7yKcI2vTocOX01M6X_aLn80fLu2ZrNsV0UqipVG04LDSbIy-jGBbeGy5PeZ3fM4aOGWg9WastaZFkmZ-c2NFIkxHdX4F8N8Zfj6ZNTvrMH2qel6JPAIO6Pse77zLBulpBmGkWtWIbbJbD7uaaGT0EF0Ugn1d6FBTiIqdKZcFUWos0ueP4L9ualG97PieNsAKP9ftgRr_E7cckuSGZYDh1cWcyzHb193HMDRZbAsX4TCi8HlCW0_PVKg%3D&searchType=return&searchBags=0.0"
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HmDD5bHhZDZwbwMheBoWYcVOl2FZxnz2kGN-esOGfr7EruQhB2IwdBy8DXrLQktYd_dC63vjg_zkck2OeqZH2WaT5Yk0Tt4XsnFWQrhCFLecHcaMkzMpsLPMd2daT12iSXTMu4lTbb95D10WpXlTOE3R_rgJ66uoeuFwLTlMltk8NazczYmJ_vSV_FRH7yzbYWMfO5A3N6X_L_E-n0xhblInNqTLVwpWPAXiQXS7T7GyiEpri3nC96PlsN6_Br0hDMR_B46PRoyrXDQkAvNfkNd2Er1vGVHxJTjTVCpHL2tMfW5A7kmdYWgcfD-kK8UsKwKB9APnQTFXlzqZyM3lsoKsCgd-uxZoxNWFXjASOgYIQNwSMiehU6QrdgrHPGyoHrpLRvjnefT1sEmImfbRUWvOYVRybEoCUJS6aW040s9ssRc0A_6waagWmxgWJ6non6WQwxRJ7tJRNikDXy8RR-bpkuJpbtPbVkAN5wFTnXL8npvYcaTFADq-91yNtVuN4pdiF6sqt7u1DMud_fFoMg9n1cX6DFB5cq5LSV6Pu10pTfSbFcb7JXl2VDGMn0oRzEHktNALxZC9QIYTJKC00X9qW30iLL7FEuFl8Pbg-_4adFp5jsbpAHxt5JgGXbGMORu2gi1u5kMiXsYoVTHLv_LstX7hIxmHQq2I70DZpsTG8VW7CRUlkpYDJamxWsGf5slJ9MX7mKbDrbebjrZGl85qMBaXbtazVN4b-U-gkYyHwG0n16OP4xWnfsIfh8pEQovU_KoAmrp-3hLaBERl7LUfl7mEWiFnG55mApaL9t7BBF7wzQh8y8oxTBEYutAqGEr9411uiIiUh2IGBVCk8RVjPjtckE0iRVv4iqQ0yxAf18F3UHlB9By-UrJ93Hkmr5osDONenjoxO27arX14XCbQ0tdgRKmZELTbhavxySDjkjZHXnnILe5If_7rIoR8TbDLGGe637fr4KO2pOsLJQhWffJ1giO7DvuF3rWxq1xz8HXHGssINaMZYrKf-nZqxEywYxtp04SgVrsPIQmnTIDAeA587XQrCCBCK8Yr_YcmrUvaXgRk4O9tzarD4QPo4JYDGzQkmxLvb3mwwZjbTV7OIX4XGO44Uh-k_tOPJGf0tYyDY-EsmkRlhq-um-Vo174EDhaJH4uMF4CtM4h8Tlb-j2WH5nI5BcXjAD33kWiGIgULxZxu-urZaPgChVWQcQYoljl_KRr3veO4kqWI_8yZGkiRwLpZlC-2pIMBe4iw%3D&searchType=return&searchBags=0.0"
         },
         {
           "destCode": "CEB",
           "destCity": "세부",
           "destCountry": "필리핀",
-          "price": 279400,
+          "price": 286300,
           "depDate": "2027-01-26",
           "retDate": "2027-01-29",
           "airline": "진에어 · 비엣젯항공",
           "isDirect": true,
           "duration": "4시간 25분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=H1Fh5JNnui5Iw32qOiPvemL6JaUWbYGwWMwBtBIFEhgreTfqZFkIb77cv3t05p4V4QoGHGK-wY7y_m_zw3IXHG5DuFfzd-F3b2M4qDlgkvE4UilKWNFmBWbaTEwYEv92yVVKrXcBZc91Pi88ZW5VJDDgA0Lhz5khQUSqpv3B4FUrTqeCFMNagrtPq5mg09IsaCTYcd1e81a2u9afF0cDlqARqNxyZSJz9nRZ8MimpGkUhQ1LKrAtwhXX3LIcgCWl5ezSBivjWCVZbd6L1iEshrLz7G45MLKJvOP6RnkaLYSSGbZIfZQTJ2h1HPgNCtlou5mDRkmfX439j0Gr2rLcQn-TT0SBkkmqf48DAVFhPCYDp7AcVK3_6vd7USHD_GDfACcEsTeOk00A4sU1sCxAc5ADzEDY1-jxz0u6kOsLvkgWT6biKkKziv5YbLGac-t1qyRSWTZylwCjIb4Igv4RYbWfBFhaM-9IEf0D4qV5kGRjvIzEqF9fyTTVXwktppE-xhwrepY9-ogrjadPdM6rZuL_KAO0uVHytntHw2AGWpUx42hNGtZmBV5vqQ4xw0_N-ax2VXNVhFBmoJg5uxZLIdhjvWnlqrDNISk19Df6s5dmqm-EDaxkAVjWcktMUbEDwno9zF_nTT-5CymKrADxq9AjJklT8OsmEh0UbNsRKgQanBA1ITsI-WQV6uKH0Xcyi9svAPZPPzBCaDgKVGURjJRWMoqVeAInD1bZ--rgSQL6ha0piYEqOna8oyUmf4kzow7x5EwBLzfSIoeInXVtu64HRfjeTzupEG-AzpJTNwA6SMIqXaeuauL9jZsTFKJ4Iri2fC6Gt4Ws8UkEFstqmMSlfRaij3oOke6PP5ks9THvT1XNFL9CxMaUehm0emk-Xxez4wJ30AowRkUEZImKtpBKGnbKVZPd6PBY0LPZTsKUnbEm6uyN8U_wx-RJtV0FVj6TDNr684fsp8Uj6EWpTVG9sWkF0vXrewjTMLgPLhhVZs482NlYLbrxEYaCuYlTncVcntTQuqYMOMcg8LhaL9U5KodHOb1LGJ5VVOfvxlnpXugzPkAtX-_iD4mpn7yvPXPgvWOSD_TfV7oqE0WyN8fBeb1Wpp2BFthCp22FR1h9RDAu826zJq91xXUVF9jl04WgFmIqsKHUSpSdDa_FWcoIocaeAANcvgXNhppdVnaLcmbjLkPCNJtnOmWqFpXXpYxBf8FzTgC1TuR2BEmhOHg%3D%3D&searchType=return&searchBags=0.0"
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HqBrmAG0JENDUBQ588C-tXZgErK8Euhwtzl-UtJ_lPZROArlEhpRt7M8U7WoEDIdTuctN2TORS2B41EX6mKRuCfhlSKR8k7RAriKFg-nUL9an1gflfR468TRMDisYjHxoDWE7TXmTHusfKhoUBS7sHpGi9gL_g4aKY5SCOwxmhsepbTELI-B5kYkw4Z8qyCQWaTtKpLZIcDxmCoTtvlKVJnnKe69kD-5E4KziWFHXf5ZKkpPJYXNIJeVqhiIW5k6w56vQ3uQhqe5IZbQ48_Pw7JzrJmwO8ZyywJ9QmldVds4K_34Au5uweFPqNt4ZgDOoX4uBEbj1Cas0jD7j6RSYjdfjwpji-GUmperhiMIqRCW-odd7oPEVpdWvmAMyCCnw85QNXEspT2x9dni3ETb_tmM3fNxeLWsbN5zHWbB0dFdy9r9WeFrSVF7tLWHUzLLt-fFKFl6s_NMXKQ17WwtmsSc_q2uC1Hl8A9yFQ_okHJIPMwXwHjwbpZSsZYsggxvjLbByt2Utq12MVFKzuMNXNPBTbZYs3GvIpzhvvudwpicOyj9WM_fTCud7bukUHzVPurvTmnc_URDTzLRUF3yX6jKcss1ESRG0Mbd9jw6tV5QV_eZzmOQZ0ppZ4ED1Bo6ODSw-I_KWEu5YKnXFg1YgO4ZA-M6wlNtHpPAr0UJ1kO8qiIT7hMp0_68xvrjFoPM0GYtBUqpSEet_fFUekv9nSrYG5JQvwy2zlVArFsyYa6ol6hb4KTpPcZ1FybbCTZRKyYn7vQmvyOO11sWTiJqyLOx4ykHfi8crdWaXE2T1XsL6zyVz_p4i9WPyxAvlpGjIEkC1yllZhc7wg0nN5vZCGDNX8Q_YidtruAYiuCs4QEKTPjYE2_300GlrarG_DXtgx2rZCddlsCDvuIpPQWr6TM3n0mRAysHwuo0yuNUZtCaCfkwLqNDrYx9NXjelvhuaQuuYrii2lfXSkeU-Mhxmf92q9qcP3aXV9u3OLrP0lDNl0WGdIU46I_zB8czMU8FtKcBUY-ffg34SnEcP6CCavUY_aoUG9g6BhbTAzGTjhCCjonHH8kZyyLh0dAR8xU4e7sbOx0guWzY4JeZhDq77NThgXvcHq2O_KXhL4x8BcXrbCKXfCo9BBrB61WuU3YxSW4FORQa5A2WWa8aMifXwSM4YmcfFcBTzP9U-DuOounxiKhFXJaqN_kojGuw26dulxRQZYufMJIVK3tK7xzeBTO6VIh76GzrjYqPHASfd_TY%3D&searchType=return&searchBags=0.0"
         },
         {
           "destCode": "CNX",
           "destCity": "치앙마이",
           "destCountry": "태국",
-          "price": 280900,
+          "price": 287100,
           "depDate": "2027-01-29",
           "retDate": "2027-02-02",
           "airline": "에어부산",
           "isDirect": true,
           "duration": "5시간 50분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HciXFR9ic5zcr36GUkIfv2SlFRirQ9KqZ8V4pruz33F36KhA5eKXkPBVKfWqfgy_QLftfZ9txCHXdG3ReBsP4uBSiafeNR_UQ8xLA2JGj_hpDCnQ7efjmIEY3X6W8Uu18t-Rc7ms4p0M7bdVjtJmIbkLuEEAE3FkkqNlfKpSrj43tjhv2MNH8qDVvIXda9I2oylco5JXAA6UQiQmrHFk7BHdC_XKFH5GTDl5FaidZylone1ZwZwIx5laLSNCHUec0A9NI6TZ3cMb035Ph3-F86RQYUPKmK6tWDg9eef7chz8U7CCcQKEkGXH7qUH3pnHpgoSXoQ_0Rtsat2t1kgk8X5RWzxfmI-4t3jrKLvCQZcDJZiwzMxiit2SLLoYj6UeiX5Nbnooyojaytit5WbUwAoosXjKwXLmHe0YtohEZBBb_uVbTFJN59RcmrqRXg4so0WtasfT9NoM6adlEwIBr0BcS-6yDPn9GKydsmH1_LPaIzvpfFsmp_aoigR4nSYRBlz4Zt3_j-IKjPGksnIaMw1NBkLj8GDoqovJ2AH4A3wzAWU8MW6Ped-ExXTpvDRII3nA0zRjdwp5V3t1m288_evT9wM3NZFjc0EctRalVW2TikC54DRn0tz2G3VjMGuWk4NYd3p8eTdG0KRGXoaEYY5DLMHLZSeNiWJDG_VjN2h0tgQUwkVP6GD7atlp3OpOg9iMvBsEMz84k47C2XsIfGWEopVDYv-fjrQWT9s_Q-StmsUT6WIr4xBtBzu8GPHLCMJ7g2dwhmOl7tMpiC_OYqL7iOvNIX0ck40yRych-xZjyBJKS-wJl5Be9rBhbTynbZo61aMihbYdpxYcOvk4GCbKnk8wzSFKoegxBBGn-zDtmhKF5mhmrs5rtHBB0Q2iTry86MfOYN0odzkMRmP2W3_m63wEKbmPrWeW3EhoY_zV42sCSDLEUPIXplVTVwGKfRTbOj5hlB_YAp5hCqRwQHm30l2Qacu0fFYbMyt16zbVPrRZ2uy2NEpsjGMCVorVNL2EItsvtVcHQ7Jt6oOgs2E5kJCkCzaWaKHXTydpRzmTM-zlody5cS_B52V8FbprgakUj9RwUTGQM5_ndpWk2q4GnKRlxAU0FPbIwq3TTL6LUxJjhbSZyj5kvknEmUBvd6XA-g0uz3W7cz_8NXOcc7Ty9SoaCyc9QmX2g9j_PhNM23QDoa8mm393rzH4hPznHh8r7P0o2bIbtO8BWJ5NOXoF6OW41mGbSJh0fkDTBJt8%3D&searchType=return&searchBags=0.0"
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HlQ7NJF69NuiFJtbpdjE3-eEKVV0ESFrsAyyXN9_zs9IVyIGTPahOykpPzkwMu00wpWFtNAKj7NrXmVn7Ha7KMMtkxTxObgxV-QfhVgRumq4u4G58G9_TlF2pWZKoA3XqL9mckfdT0awQy_arIAhy0YWKLFjuRkNZxWIjrxSsp-uL45un6PFm-YAQMNuWm1Qvdz5Pb3sbjDFuJ45sCpPOiHyTxmXblVx3dKA_JjIVRHiNlZwY6QBnGqJ8ADUHa83vYMTLzChWSWIX274lnoY7Jr1CMPNgPNSuL8LdHxGXfUnSSUUMdG8rjqD9jeY5NbPS6Df38C96gc9S6QTyCOURWtsPiFGlUI2wpm9fau3VOZiif6e4OnsjeiWfnoGn8sC5-v7CG_gd1ElJEzr5wk8RTWegU_WhGswvsd3Vu_c3UM5rhRBMrsHEe-37a8Q8W_ASml60JdSdqTKnugXp2LbncZtHf1M3VLfoYePSjvjHL2LBof14USe5zZkw3pofZR8D8Pa-8id6wJ6xt_r9DXZ8nM94cANrtwnxnxCIql-bNYEk88dWs8PoJ-9gTXHTTzGtSkFNOnbQJ33HMKIQ_FmCkwsOwFBjaXEHqQGKEjyOrXaJXXSLPRvHahvWFOpyr2bTOc9hhi4wLFHyAjNQK_45tmWXYL2VsDVM6YQCf5n_kzrInb6MAaOZEndjhBhr23Mp67MzATZWXMHYoQKsAVXx2r617BXUuCWdAsx1kRL6zOZbS0gmdFJDxB7JIcxMT_V0b9fE1KFE_2daTg_OuQDBqHAtUBHz_3Mtrd6Zx5_HMAPYJspEZ3frx6s7NgJNzp02MVWAzacDKRwevl5ve-LV63NUq_Dqh6JPzM_aeObUETSA5WEAR0UwAyTXOg24aWsAoz-EepKC48G5YTHJYp_Jqw3N5qiWkyk-3asFyCERnZMT1PGXrgQmxRhJqQnK14LBbjZ8ewcgOsduje6Zy11Yw1uF5cXjsi0iaYQrbOrN7liBCE0ejmhnhyr9YZ7zreI9q8kvPANnmvr71_S2uoSwYoDxQ9kKOI02mGLdhUj2kpPaw4cnvkKht5L72n6HAsbar4f8wxpDTnyZ-cEW0v3XkJteVzTgKgjgzAYGVkZSV_61yr81Ja38mPK9a_WaqMnvAoatVTk88gDGKCdL7hDoOVuTvMFUtCn-fhHQxyG1wrVh3Sv0G78cR0YF0FqIeB0v2bZJyblHoyXdNSTij_-JA1Hu5jgKIE-V64uFjn3ZTk4%3D&searchType=return&searchBags=0.0"
+        },
+        {
+          "destCode": "CXR",
+          "destCity": "나트랑",
+          "destCountry": "베트남",
+          "price": 296000,
+          "depDate": "2027-01-23",
+          "retDate": "2027-01-27",
+          "airline": "에어부산 · 비엣젯항공",
+          "isDirect": true,
+          "duration": "5시간 10분",
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HCU_-vVxDQyf73py_lQltv2R1-84S2nWSVsL6ndLKnGB9a3Un-CJ299y--xkGFlOAaJ1K-OsyKVApJ5jHVdXUe8n-dbODG7kSdf7iJ5reI9KroMioPsRDMKgTB2YqnLeKAYbXXQ0CIs9CC-M6kzb7UUJSDTf6CgFquqJtbRSJAaWmBfSc641pAfbz-02ZGh9twoTasepEMQ4SZND_Iqo2a_IXULSQ0G26efxFQXm7FeY7Ae_7HDuw_cAg2-fUaw5II6M5CKZrXaMG0-OKTwIIgSI-tERiNTtv1EdxsDuPE2ReOyHaniyGrxTAXPKXB1Al-_FQFyLzM5B4mZj-18F2rcdZAYrQCHw7GIg6-9XZ3TLTZPcgdtD-BPvXlWtCcX0g_RlRjiGt75-K6k-3dC_RFOYlzyeOh-FGaWufRPFkt7ZPWjoTvL5yMqhXmgG6oyDhKhiKjSXeKdcwa9EhmbQqDEGNdCMCr64PKkVUlPJAKbsxs-Fsohp-r82lQAQTjqtUEy0Ab4-SVIjgh8mt_2E2XAZdceZYJX6Y85HUZ3p3r4nSDp-varkcMa8WGd7EMhz69UuBVokdrf2fR9WxzzhAMjJJzqV99i7yhG7cY-bw1DcS9QpmAr85MNgxhBcUB09us_PcIFsPpoaLKs7lPlDQYUMVPaTc-mM_wUhYoGDwCQlukbru1s5dzchALBQRLy7-15ghVPfcAgJiW_27SRYLGs30tgDrwAI1a9HBuIuaL4F9h1C0b00_rbh_EPlabwuInSZtjXNbdQY0Tj9m11lX8QXMg-Kgg3OpvkQ7YkV4bI8Nf5RHYJbc1hSATkNyYthb1I0hAMnEIflN5h6g2R5mubISKjWgH_vQRzFwPi6P1PzNT0Zi5Y1J219MsKsJtTxHNaU97U5rJ5lmQVe099_AjdlS5bIuBTSSe6dbzgE2ZZ6WERYX0fYYWujA-0rv7fKh90osw7KRBWOIIm6HpzN5a60hGTsB92B84rQ9jwwKUD5RMzRfIQMj_6hTCWzG0UmNzOW1bjKzfj9lSVxUCmjbKc9exjiqiQ6Mqo342uuo3xxa1DeGLdpP8zYill92dnuIXp-2ItYB9EqG6noCDcTgPRdFtFVyxHVpX84EMjq6AT7QhoNbtokC-4MxT5cNpV6YdJWtAOKCKC72nrVWUmHGg3Ba54bbQ-l_khrEZDJElbaV0GJik9WaCx5fw7cJbHTGll8F1iwZrnEiBoojtzj2p8eWSP8LazOdAv52YMewoiY%3D&searchType=return&searchBags=0.0"
         }
       ],
-      "lastCheckedAt": "2026-12-17T16:17:54.886Z",
+      "lastCheckedAt": "2026-12-17T20:41:38.587Z",
       "lastAlertedPrice": null,
       "lastAlertedByDest": {
         "FUK": 181500,
@@ -143,18 +155,18 @@
         "KIX": 235800
       },
       "baselineInfo": {
-        "source": "calendar",
-        "destCode": "TPE",
+        "source": "estimate",
+        "destCode": "TAG",
         "median": 256000,
-        "sampleDates": 14,
-        "totalDates": 17,
+        "sampleDates": 0,
+        "totalDates": 0,
         "periodStart": "2027-01-15",
         "periodEnd": "2027-01-31",
-        "min": 244100,
-        "minDate": "2027-01-21",
-        "minRetDate": "2027-01-23",
-        "builtAt": "2026-12-17T16:18:07.922Z",
-        "weekChangePercent": -1
+        "min": null,
+        "minDate": null,
+        "minRetDate": null,
+        "builtAt": null,
+        "weekChangePercent": null
       },
       "calendars": {
         "TPE": {
@@ -3804,28 +3816,19 @@
       },
       "sources": [
         {
-          "title": "타이베이 최저가 예약 (실시간)",
-          "uri": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HEYMzTqykN0VKLGZFz5fcB_9JMCDxT1igL58SgLgbKpWh1Qn7U_jb-o8ayyqEhDEeu4GOPZZ5c2vGVD-zyhXKz1R3JetUS3S0gtZ0UDtjwtnXleQOnfD5CyKhIyE1z5aw30wxS6htY4YC9p-fgXg-Rd3bGaOKN5403yWHgmhwsRycI3Xzi4W4_R_UCquj27kuFn5gbxgZmjEj004tLo9MvqCD77lu6wDwNVyWyOOwbs1VmNOspxiiTRaofRv1NaT-Q3xp0bj7YOKWxxAF78gW-eCwfLvAvHqvgNxHKMCONbGsb40uKFQH-hN7BgiIHGPUCAQgD3kOHYnrDkcQrpZIy1HcIR_zkvj4HtC0kU_GjyMtsJPJCaccsuhE9d-vTDyFFB3wT1I2-nZ0Ne4wFlY9P-nUHKu0VYo5XFExK2cCn4SNsm3nUs0Qwo2yPEHAEWZhVtyvxHtrfI53Kv8OEIAdQnkA9w4DKbUYFLPcIhAt2mLHfus-nPaGCEwtGq_1yDEu8LQvjlX55lz1AegjuPtvK0VdmExKQmu8dkZIDm0le2gA1jHJHQdNpFAAS7uNb1aczo8H8Xr-hXZxAc5b3I0eJ9YTB7tQfmKreT5XGqxbve5I172NTXzVA2onuv0F91s2DHhCt_CL2cBxH1l2lLeJrir-o7lcf76r41vpaX_I8iTrzaOQlDqJfTnCYwFVbOLFZyV6W-g7MdguxJgXhJJjniLhtVfVKxzhhWvVLiiqeV0-hDsixY2iu93Hl1ueUJJhJUhxOhOxbjVnBFHv5VFWIKIGWYDcXeU1-aaxrDgytWEWF3WJlnsjlddsF1NMsxNmm_eUruO9NIfjVTryNreo8xiy_HIMGadsSk3-geQPm8aCFqJmWI6ThSCLb0_ViUFR__fnknZEk72dGi4cgMZ17BzteHlFAFujLijR-xXQMPO_VjT2JfXp63VjTCBMP641IDgrwpsevl_S8HHvbZDqyxb63BmjpL0uGKF_Rg7_UMzeXF3-boDaTJ_tNjJrApSx7t5wNzfw8QLK0ubfWEF7KAdp9XmZsDGHTo6cmFT-P4jQHVr1a4DCo2MwwmKmfG1P3dQDzvgAOBFagyqwgQIu8OyK75JTsx8GlS6ABqDzSef39C7luOMTDrHQtjjZIoNp2MrYtfr2jkP6MmwGiLwvYnVyrSqY0OrX_YpsYVRurK29PZezRIBCQaTmvagkba5F0U6Iu894vlH16s3o4ucC-xhoxdcAEVweEnjuKpUPzh8%3D&searchType=return&searchBags=0.0"
+          "title": "팡라오 최저가 예약 (실시간)",
+          "uri": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=H_EUw365JLp5fMQQPZYvF-X9hLpFykMxFMK96NVUfHLSF9atpVu2QfYogFvUG40i1SfrlFNsetorWfAofVxZV12Ugsb_IGz2ijkCWR0mOa8OGpMFWQKx45aNkHFBvCrAC8xREE6B-40GBHgaeegg4u_pQi3nqdqTjgfrgDj-dDGjOWpibyej60a56qcRqJCn8QzbNvHci94fWEp8EzUUUqWWCTwqaTsVhFGN_Sr1ARdmbiuX9o-6aKZrWQv_KCsB0ADKIOYbqbU5ON8xQoQt7OgeBbyVNL8_VInqNfEnunch5Rzslxa8oLGQdavUw4tPb1q80cAV0eF1K4IRUwziXgIdKpdV_BchdDvrySIdB2kM78sqa4QfVbdGO1BhECk0nQk7-aI7bE81KHNa1aRTdQd7-jFA0kKyCELBa5xz5FQur75ELQHn6dRaSqGYfWCiXPROPKxJeMiyDHYdjW2UJUCvOVDPUr1KvFxDcz0MUYHbJzD9BrPeJKhkVXogDoXUkKmXqOEWwEEBRVppthsAbyAJEA734tExaJqZSJ83Wg6T9caJlIlYwIjB4_73o4oDXlV76qrDM3sFILhgl39SLPd07LIbf313sXpbSJ72jfZ7wF6m6yl8n_phIfaMaSxGV6RCx8RAdBFM6KNJVKi7ucM3vAqqJVInYvyDnD_csw8WR70xMzp_1tODFUevePgM_CLLqRZOgRf4i56EYd_8gSbyZCFl9Kz9M3v9fg-cU6h8YXhJPgGhB54NnjVqOP1ibkHlEE2-s6gqSxVfg73I1Lq4CwZ0sHCB0GBZuBM7AN-PWXZyWPpMiOWsHp7MDOcG6jJXKueawS8UHjpkK4rpBIkQrOU0UvwXwRgb1TAA442DVQZMzDbfyK2EjNYslBoEkv2XGnxLY1VM1QVeps10Vam6RMY01dQLicE9Aum-eereMwjOojIXLobTlBZF3pb7QYH6EADbEhZkxwWS_8gkRC9jURf43eZkrieBVF17Ey-nsXcYxk7CJ_T3bDF0bDiNgwvae9qv5k3pSAbBua5pePclo3jkYfjDA5djPHUPDmZEDWGoN28Depf7b9AREcVMsME5X1PJHIbs94VWIpKoQEpgXiABYMaeq4Gn9UEXk3RnKeOzAec2YwmG6NOeZYeMCdpQXl2gc-mTtJbPjm7mju2zxNSD7IO3i1VGf-CZNWdxq6B7vyNJKggWNiZ4zcfBrmGZkdCUQHtHtvqVVgAAYPoie-czgfSyZoeInk-XR-Ec%3D&searchType=return&searchBags=0.0"
         },
         {
           "title": "Skyscanner 어디든지 검색",
           "uri": "https://www.skyscanner.co.kr/transport/flights-from/pus/"
         },
         {
-          "title": "Google 항공편 (PUS → TPE)",
-          "uri": "https://www.google.com/travel/flights?hl=ko&curr=KRW&q=Flights%20from%20PUS%20to%20TPE%20on%202027-01-30%20through%202027-02-02"
+          "title": "Google 항공편 (PUS → TAG)",
+          "uri": "https://www.google.com/travel/flights?hl=ko&curr=KRW&q=Flights%20from%20PUS%20to%20TAG%20on%202027-01-31%20through%202027-02-04"
         }
       ],
       "history": [
-        {
-          "timestamp": "2026-12-06T06:55:43.970Z",
-          "price": 231500,
-          "depDate": "2027-01-23",
-          "retDate": "2027-01-27",
-          "airline": "에어부산 · 제주항공",
-          "destCode": "TAK",
-          "destCity": "다카마쓰"
-        },
         {
           "timestamp": "2026-12-06T16:11:23.397Z",
           "price": 228200,
@@ -4032,6 +4035,15 @@
           "airline": "타이거에어 타이완 · 에어부산",
           "destCode": "TPE",
           "destCity": "타이베이"
+        },
+        {
+          "timestamp": "2026-12-17T20:41:38.587Z",
+          "price": 253700,
+          "depDate": "2027-01-31",
+          "retDate": "2027-02-04",
+          "airline": "제주항공 · 에어부산",
+          "destCode": "TAG",
+          "destCity": "팡라오"
         }
       ],
       "errorMessage": null
@@ -4052,74 +4064,74 @@
       "targetPrice": null,
       "checkIntervalMinutes": 15,
       "isActive": true,
-      "baselinePrice": 400100,
-      "currentPrice": 290400,
-      "bestDepDate": "2027-01-30",
-      "bestRetDate": "2027-02-01",
-      "airline": "티웨이항공",
-      "duration": "1시간 20분",
-      "discoveredDestCode": "KIX",
-      "discoveredDestCity": "오사카",
+      "baselinePrice": 390900,
+      "currentPrice": 301100,
+      "bestDepDate": "2027-01-31",
+      "bestRetDate": "2027-02-02",
+      "airline": "Hong Kong Express Airways · 티웨이항공",
+      "duration": "4시간",
+      "discoveredDestCode": "HKG",
+      "discoveredDestCity": "홍콩",
       "anywhereDeals": [
-        {
-          "destCode": "KIX",
-          "destCity": "오사카",
-          "destCountry": "일본",
-          "price": 290400,
-          "depDate": "2027-01-30",
-          "retDate": "2027-02-01",
-          "airline": "티웨이항공",
-          "isDirect": true,
-          "duration": "1시간 20분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HLHYk1mGFvz7KAv3iOeGBCfnSJh8zsGbhgnd0i-g51sgZb4PAhv7nk1dzhEabtaq0XV5sOKwClqGCK5XsBry6f7dsGJCPgjSXiVUZdKqcukB6jN1ldnqYufx3_ij40jAb7PEF4X5afZow8fDc2thupnKVEgBaOJ1oHb5wAnvb0MN-Z4rpb9PUiVD6Yh34tyNXHx6mHVYJEK9rfIQnVmAtuPOE-IuyUVuxoSoiZ93WEHpQNpIkXESluQ5L-H3z9GxilHBYPmjT5YbgsBaZEDKMg7Ss-kPJUhUMlnuJGpezXUnV6Myx9sAP0Tvo1n3uCVjXkpF08sZ3YpXPjWaXPtaX1WTF4-S-lbNBtbmShHUqP_lxOGjwuTahzy-JWx6cDsH96muNTb1V_b_E1ohyeBmSZSGakQkkoOw79-PlOqD01Or2c0NXlmkrev80v-rTwWGzmtdNFYv2mjhvA23fpjZr0vMMw7qNwqq0Dz-lUxqAt_xTchy_XxaQIa8RHroxidVuIx66B96GfzqLoHjmW8L9WOU7h8wCATiOwr1f1CRxlQ-dDpVqt8s-5B-AVjU3qfYZHB5zho3T4iO1qjaYHH7Kc_0zdobHHGkNCmSHxvpgdfYvJJLyyET7n_fFeh30cMjM6ybGeW3IYWDZ2qqaexSzZuiffb8DJ3vlmxAO8_X0q3USc0nLtYU3IswIT1Htjm3kvNBJRsKhmHahNfLltMs3Ji_O2_w--bFIgN_XRe8kCvTaL5G05k0xWPw7OdqgiNNwsDTiNpZHEXTm2FS71XC4yVZZXS6-OuNuwbWJCpOQMg7Iu_o8aHMKCXhdchiHfWVrQj88WV4KAD1uAGKMOHeCZVx2Y5PUCnMOtQ9Ku-XFkGIqt3K_XdDcnHjV8p9iT3oH-k9uE4eJxhnCyimVqjz2jA9hBZeXh8ikp18DGSZ_jrj0pzQ1NcrH_qORRt-G5D_l08IIH2HgWta__8GNDreR_OTYU8OTOEUTc_6p2oWn_nivPuZ9CM5ZwE-zvdFnVnUazIZzIbO_9cTjheBVIFnNFEVL9t9GIo2HI53qrIlJnEpua1z6t9lt0u_f9Gun9MlB826DTp9cMYVSfVg7p8wxZ54R5tVews5PVdjVvzXlSlo-v8m9Y8X0k90pWtDMVJzUS4FObnZ3Xq1vEb9nTXe2P7D7dVy7yAZyf85P_uE3xOzn_6mmyROZENFGpHKZd-bEK8xrdrbFBaRae_JIRlx1XdLxc_g6B9u3xxNPtb4bys9Awgu_pMk6_C6P9KIddUd1YDs2GN2A4spK_d2ADxjD6g%3D%3D&searchType=return&searchBags=0.0"
-        },
-        {
-          "destCode": "FUK",
-          "destCity": "후쿠오카",
-          "destCountry": "일본",
-          "price": 292200,
-          "depDate": "2027-01-30",
-          "retDate": "2027-02-01",
-          "airline": "티웨이항공",
-          "isDirect": true,
-          "duration": "1시간 10분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HoZlJJU-7lxaBAv63IL96q4eMBDCapM0g7mdxim2ZS-q_vVwQhTL17__IrlGy4HeYoXpX9Bad6xdqxtSpFRI6wojtq5SqMv1r_5cg0cH59_yWjLN5kYYbmsPo88gAhZx1tPTJbmZbutenx6t8FXN635K7lR2XlVhRYhXitsVnpG45gd5wP9SnhLov01N7jpgO0vXto08Q3dVit5Vr20EIFqkm7hAjeKa1F6-BBX1lx6qf2gQRhI-7xzEYWoZEIWPhmwnOc7cTPaFAJEGraznh9kdUzglsKe5xuLmwS19aSSUZoxj--4tgJsgeAD_cK20hASG5SnfX-NDzR94U6UdOvd4OxxRLXfHtADMsRRYnEP50wn2c6XpLkn-6BgHzV-ahMjFnRdaoLj44Rbtj_dI4ecPDRPGnBKprmuifNubzBZ-FkPDnp1N2rSiTpJlQl5LU1H_i94Eh_ishMvEdrEpHedgjpnWn-CsBixBZc-I8lUOL52f0717f4CvkkN4aGqGEmNN6Mpa2q78ccftoa4durNeeOqvvf9BK3ANJk-_KWAGmKfbAmrCpV4lFGcA5x1GVNk2Ak_vOhNpGqk4efGfrkGlqjIoFWtM-HjBdz_4VQ9iWYAEkIEWCHyyB5M2mDP8u9FWyse8kDd2bRpKKKeOu1nZu6SyCSWHJL6demj4iTTDvxF4koIOF95cctsxf8z5nBy9f5mI8MpgaebKrOiUAidhduu-wBr6HUL8KQsnqumG7_5edagyBLAxgh1hQL6LP_DxmreHaTCbAu5ahiYwC3gK2gVtKVb9FEAosHxx6XhCbIc7VsJL7gO64T1Ozk3k6V4IA7EIrNDoapNhoapeEhIOX1emhwWtgWTfUYU8uE40RVit7Ll6k1TS43a3tzsU_idR_wNyklDOGPrsdEROYMILggDVvYIDedR-CwUhH74i-ejX0lJ1A7vKNC1GPkebZcAWKT-biY17_hnRsJOk0eIFMlmP5uct908zjHw-JL5Qe-p9FjFE0q79iBiEb3O_Bbjgh4N7xBQCKw-PKjarmuxvSN9_HcYmGmA4rxpomLuoDFBTknUYbcItsH_LMPH0wewjIqpZcQW7weUgYM0S7sF2EkpvaSAZqWwK_cc57Xtz-oUAgGP5iEStkQpdcKH-rhKeYM-qv3I2Yqvlnfyd6PCpAF8UndUonqaGeklAeSKuqzVACx3WT6WopHbHgpc2jQZZHfWqxicQNLnxH2lFbaWe5pxhwd1TIZ97Z5JfR90KOIOIF9hkdKjHr2S2wkmh7MNo7HuM2jPydXOOV61b1dvtvfx2pyTdGVHf0zFRPfUo%3D&searchType=return&searchBags=0.0"
-        },
-        {
-          "destCode": "TPE",
-          "destCity": "타이베이",
-          "destCountry": "대만",
-          "price": 292600,
-          "depDate": "2027-01-22",
-          "retDate": "2027-01-27",
-          "airline": "티웨이항공 · 칭다오항공",
-          "isDirect": true,
-          "duration": "2시간 50분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HYrhQkOTeMO6vRZj71Yo8_Et1VE8NHlMB02t2jBhzalzDJCIAcv5_-5ERY45FPVympa3Zm18yAWlFOLuqWMo31bkXUk-SanHzubjzsYv2MEpUkUGQFyPafHeSoIzZWp0MfgRxyaw9rCoqEZYe-Yy7nIeES-5WPnpIrx1_nCp5jWpfPVODsOPSpdqbl31s2FCf0BetpcpTLBremXSZTctuKnYwzD7AYiYoSoFrYN06eSm87_8aQj3kKtsN6LzZQt7UUzu5pDSBWFFtETd4n1YPbtZXHS8LtcGMLMQff_QDKVlUbQVsTvI8aVos-KwFsnboBpEZb7dcw0orhCNM3qcCdfh8DYDSjvjeZy0hUy9_wrN5VP345G__LTBOpW-sSJUxgnu8qCNncU3bPaYCaKXEIsbFfDmnx-tbs8ooW6WUW8SUQlRXpfkwETGm0nzJ9myYBAb_1YwBtAGukuJxNNgpMMbSm6XkQHYU7ZRQSk1wkwzDgdcb0VE8hJ52WlaF9TWreBLHEOWMTgbC-GYPP4RFz8EmdLtwa47SNuEXJY6JxahOV46Paf0kNEjSn3oxicqnGEEmNr5KKlI2DIXeksghHASwtqEm1PN5vGJbDNqfbo7PpKFg3Nkr83RRNLg7TaIquUHfb1Y2efFtNE0KG480HLG_JHxqLEOqh5IDzd-khRRuAEpRGU8TLjAmcxFxTecsuIKzARauHf_T7euSqQP7Ef3T-p6dZU39333f5Egg1C9xJ0BqcQPiNqpPE4wnfnZJKHznGOqr3XpICtH3AHN_Mpj41Q0dBA_ZHjWjvh4B8Z8-tvMu2glG2M7whIs7U__-z-LEtvErEbcbFJKohzZZYMGteoRyK25AOXKt8iBR6Gp1AWQcpsu5vuVCtlqB2ztZs1s35-3t7452a4IK00JMEVekSyGrXyxgVnhqplGsHX8RrRlW1ctF5R8KRdppouocG1XS6O-tfNHXh24jU0YdV7dHEubW6KX4VIwZYpkG0AL8GaIYbK_KRRUSG5siIsO2EpXm3ze5qGBAJQx7Q3Kv8DawPeXLKloZnuow92admqJx322Wid-rStnbsLBs-iaK3ODHABgM-N6WpSThMPHa7rIiefgNwmisUdVFgLDtrGMJ_S_FFs6QM2U-bbKj5ZzPszkpAugtJ_HdcG5BT56_3M66Su5E8zZ18AEeCKW5hBOzvmYctB5LHXVRSsOJ3LoamDkfrIzgwA_B02xiwBRGnS1Kqrou0-b0JsoGTpbLg7I%3D&searchType=return&searchBags=0.0"
-        },
         {
           "destCode": "HKG",
           "destCity": "홍콩",
           "destCountry": "홍콩",
-          "price": 304500,
+          "price": 301100,
           "depDate": "2027-01-31",
           "retDate": "2027-02-02",
           "airline": "Hong Kong Express Airways · 티웨이항공",
           "isDirect": true,
           "duration": "4시간",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=Hd8TGxZKqn9SWkcuB3i-RCknKqqS5iVc5PlSy9yvLxV18_kfL6edVjersMl4bNi5EVBr2WMG5cBbDK3z2WAJbZfn8ahqdOWSuZmdhODZvkrb4Ch1--NbGVoQ1h6KnM1fVVd3Jbq1usWe_sna0_JweRBNMxhPLGgXTTDwTr6Ulg6V4oabWdLRYFiSUO2RbmVl4zCZlVoKUSTekOEjcWwbqEt3EskTmoAJcRY0T3Afrc9lvvQ_bB36zD4-hab43VGbJr39vRWzgq1u3VGGXzZjooFZcmXqebjlIVfwirS3Ki89592yIRpgbnKDvVPBVCdKkF3qZmD6P7rmBHk55mI-CjXQZoviSb2k0eTzQ8Qf1uHRK3LeUtmrRsMFw7gts-AHFxvotFsq21GHkdEhHlrSiKD1aUFZ201ujezg6rjW0DIQyDYAc3ZSLhW4xuuFQmGceONWBbbFSbNknC1pBdqBe-NBvtZfhorw2vU00Pv6oALvGTujXPr-O3mRe8hnf2l2ZUTHOA-ZPXtX_65llZW1OXzhse5L1MO__DgS9ClhUsrPcv4KwNL4VEWfeN-K9Y1nZUz9HDnxJYTEOL_NqWj-56Bxdy6iXRmIlD9f-EWD_oLpxt8gNQLNwWAYgp-6TLFsg96ZrOMLTizL0WxbcatfHkI9uqmL3kZWxu3gii437l4PTGHp36hntIQklpgTAzrl7dqfv73yAoNG7FlCYS40wbUGiQbfLWiwU-p8Kkr68rIEqBuNanZHsw6TXrtYAHgLEDXsHXZ2KO8pVWfK33bCgmWWPCWLGbuZGBiYwZ2QH17ydJz6QoULSdeSvqeZcyjXyPaIZ_O0csquK8Rtf75uGvNSg2swHOxTcIC0UF0nQ1NFNETbjG5oEtaO1FNqWfL2rZA9n2QIAJH99APztHwJ4vKiM0gWxjSmnuNjDbRCXfw9vW-8J0gBbJ4Mh193BRjE7KPT8ynNy7x6sb9sgbxo6Fv7k0iCNIWlIGwqSlXzr2F6Bi5EruCYzYUbj7tv8Xigtw45Inq0pOQw76KGHtSrCfW1BBqKPAJqxOtNcaHdIGpN3YSWc7Efzcrlf8arhpMUcidnIphY_nRHWiggklZ3v97RtmurUgx8MHaYT9oput6fi1lBEyR9Hwkco54s8Ej-QUAdzv8q7jyROg6smQFLKHEQPO6AGqXfxHrHAes14gL36DayWlxEzQvFwmnWPhBlHgIv4pkQ2sirJjmdIZUAYwjcwBNKCSp1GckuJKx6ksLrj-sapDvd_fPzkdlaqkV2y&searchType=return&searchBags=0.0"
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=Hzv5_AcvB13YqDUOUap4sYbfsl_RAB8qoBa2VULfK4E5qE8pu7bvbyJd1HVpAH6r7tVc9qC7WuejNLIdcS4Secte86U8lREvBoMXd_yhvg8Qa0U15U4tBcONVPlLP28WQc4myJwdQuNzxHZxLtkd8z_ICNDTW_5iCnM2f_CvwOxkc3wms_vWBxyrTEIWcOuhpmEa6yJHqAssXamq9agdSYh7ka6yjmHiOvSVmKDqxCv_C7tmXQVhk2x9HaqTT0Cuz4lvi8aJ9M9um-GZNlUCV4Ua57sJJ40VzBqMYIBtMTy-w01OiA66GEoJrOHApupdIF-xp5zj4TA0FOZhecIuQjw-mfaUtQIRQDYU_aHvVZNRmGt0sjz3WECfyu2A1tL-idk0NlhoHQxlu6vjUogAlS5Ghg-X5oxE0xUb9ALfv9mTFi0voEK3BSb0i3_YzRzThpp-z5RpLUlK5fyRnhz4ZHLNvL2-6pSScmEpy-tobPV-nmVX2YJFfSyCOlWj6PiJ54V49I0lu7o9SIrhqlVn20cKzE5kDIGzap8VL56qi-tcneg5YLpIKh4mgAwjh9z9b0Joa9TuQpmeUpqjiT8Su7RphNzrlqH_5yz9owoneAADhRCxSYVw3KT1egKozOIDChSM_MJR5SeZsKdRg5CnH_Am48U9SMLVG8nf6oWRowT9a3ELFaRw7ImFysqTWMqj2lkIjdrzUhZbhyKJEJAPrDTGggzljxBlMkBms3LTacuSWVt0OuN8jyiecY5asugzG-mEvNETeZU8M-7iKC8Vj8OTc2YP_ft0xLnoE_9HSfC6YyoIpUK3UrUnpriO-ahTO5m8CFiQmlGnBT6OmonkoPceeZaIRfRB0_F83Vrl4qWGltv8zkoXBdq-wiGKj_W92HStWnRRuUzylS6BrJESizDDqgZocERrYEciFnNAENHPfhTpbjo8EcSdnra5OyQAzx7qPmT4oJ2PP4wNQDhsul-AxEW4NTR2B5BxlkLD4F3uStujBZyzVfaPfLtS8QgbG79k2eHNLcnhOKUbXOnBcsr66oTHv3BDPd6SsMLBFd0uqGF6MGnKU2m4VXuoJvcaShNckQphf5qz7abHP5Ebe97XqgQrHV2nSCU_0UHporRzZ0JRzMipmKXZJCRIwmgNu3fPClMEiUJJ2aeUxWOn88P4r3JMGEcxXJAqwdNoXPUe4zkbNdSoh0OLsNMT0FY4gdTYk527ZtrY7S-NJXZYRZ4OZoCIXD6-ANBPertf3ERugjYFKMcYo6rW6VhAS5TNJ&searchType=return&searchBags=0.0"
+        },
+        {
+          "destCode": "TPE",
+          "destCity": "타이베이",
+          "destCountry": "대만",
+          "price": 305900,
+          "depDate": "2027-01-22",
+          "retDate": "2027-01-27",
+          "airline": "티웨이항공 · 칭다오항공",
+          "isDirect": true,
+          "duration": "2시간 50분",
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HCYzv-5LgKz5oGkWSnSI6vnMlpro29-D6IMMknXcDYwiAEe_1G_oJZyRlMQeYOED9H4YdZ6eWvUZyOzrUPSXnFwILMO8BtcjepPaBDcnPZU7cDR2hl3_w2yCzSRFgIy4mpmKQ320WJjvlEgNBlfmrtE6081dEYD7aB5MxowSJvKx1nOsW7_4Zr_67VH-dXIvEe0jf9JuE1qwUQ2oGA4fDm8WTbU-8uePmBTSiRZRkYNTfqOrPxgMqzXPVJGliUfcZ_AEGvHOkmTHj8a4hLHVWco6W9mJm6NNR_GWcCrvAM4d63Cx-243x0BzAtnhGtDBx9YUgZ7HS5rgZYMSiu21AbOeFZRbdGmbiNfpEc1EiSbt8lxIddccECaxuBlCWOrysY_FWgb4r88fPdu1A5RHkLM8q0-KlHNgntgzDMRWunGSjl4P4KAHhfky1e2VqakMYszXaw45ZVqXc1dttIFmIlspDjv2hH_cwnqg2t35-mFq9BI5yyt92V0CBf-5mb7IUEVkH_NYSTmCJBdkqvn8fDq7QlJnaUj_uWUBFB6G4ES2foGzunlAMZSJRKS-P4ajsrm__Eb9GAKqHPCHopxJVT4in7_0y5mrd9fhu5omm0qY-h4tpMirsHYqY1LleT-bY8LGYYUJvVUROKX5NlBkvdXnNwGMQvxBrs6atfeLgy07HvrXKm5tKauFd3N5dI9JNk8MMnatmf_BlneHOvq_TrafAl7j61dVrPdvdkJ2XHc8G97fSQ7ATFwP6IT8UTz3BqQYazKvF1xG7PcmM3DN2Oi4GEzjrQWxG7Y0DrW5Yh9ycYo9VLmQy5G922hnznjcqq8LzDH1akeWsM9BDrFXkoLFzTQcM7bgwV051wIE8V8RmcZsMSZA4pRAAWoARAQOGY-Onm3Ex0BOiLzIfDQV73fzRynO61DebUhkdDBEUO6k7Qndj0129xJPeyZ7amjQe7FosSCh9IjDv8ePaoFZjT47N40jNDxxhdz4jDfI-2L8mpdeDopnBpJo1QR3MXMOtOfqwGXXELMtvnZlpdPJfT3aKQIkie7Pm9QdIg1tnfatD5RNfl5-VK77fKHPthlYjbUzU4-E9NuvBCzj0SLhfgJ_p8c0ISQyGtpHZ55i4Z03abu0_Gy1E0pw6h_AOnqqgL4M9ZP11JJfUAtIZTzZXgrhut8-nh3MsIHNEFqxLvKAZ4zRRgYzpBooQANvwu6x0pbmVPjJ3HQNgsA34OqGXrYIa8TmzEzth4SrLVp9n9rI%3D&searchType=return&searchBags=0.0"
+        },
+        {
+          "destCode": "FUK",
+          "destCity": "후쿠오카",
+          "destCountry": "일본",
+          "price": 312700,
+          "depDate": "2027-01-27",
+          "retDate": "2027-01-29",
+          "airline": "티웨이항공 · Hong Kong Express Airways",
+          "isDirect": true,
+          "duration": "1시간 10분",
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=Hg0XBvUII8nWjLUjeJ4JPaLZ884gZg1BlFdhoJJoRaLFfdqVB4M1HleRaC_NqqsvXsm9lD3NbLZbAHY_GouxJo7JlJpkV2DGTEKzHZmDe7FdbGoXsg_W-KK43o9h-2YD5hdjC7jsZnTcbCJXgV0cTw2KncEt1JDf6rgPf3P89GVvdafR_b2wA7YbZSX9bflM_Knh_9CKZkmvJ4cnqsb_zqIFv_sNdKhn969oGqujEc-xc9lorjNehlCBNLtsZuzA9Dbcue1Y8YmIHecwOqhOYfUJd416MBvhmPDn_pv3m5azRIAEnnNhd-gf1doJiHlzRLJ5dxWlw-k-b-FNV7PtvqEYoCxzS_X4iKselnRIWwYLMuZskkdtMxI6j5OZZNBoYT_-3uMKqM512NtYFhJuFLyrE-okbp9J4JtnJGenVoFZLmmHiGazJdOPpkpTYMW1490GaSgIe-vfZYqNf6KgvX8TtpG7LYiEtbW35rTQsgKzCAxLjLPX0BEekF_dzNmO1S1kncrF_4rDU2qAKWR0xUwB8UC27NnxuNrxglktAPKGdeggkFDVOXKcYfL7dFmcsGy3qahhrNNtldhkEUrfWdclYvPA7vmvCOBeqfvImCn1VA_1ZdfGJ1Px1Kx1lAyUr8jKjUZWVgYd20et1_sXdpU9PcjWMPhgcmeuGAGgvMTFltiYUNUk0IB5T7Rg3j1frT5097bVEgyBLBp9zfKqKUrZHRvEyXhQOcKFzlMRcRHdhQ6SIdLeIlA87JmaxBWrIKOOoCARuLYZm-GYSfn9Kf-shVIYqGIg3pDil-rtwrSSQD6bdqdVVP8bvTqimOpq_FvBNl-G1twO32t_6hoa_ZbJN6uSfpZXFAvBwdQ3xz14Kdwl5-uQnyy1se5yi5W5kSFG2QFzPWH2YUEfvzdLvP41lq3I5eEfnh6lDUgDgtrxpPcmstjpz1YOkUA5x1XeGUgc5m3VZY_MGjrfJFfvGpAwdonshf2n8yQKEV2woaKzt7W1g7QM7mYdOx8E69uAarZO_uVPAblgrkOLDr-k-rOSBe2jGxI5tgglNfxQnM1Ht2vy29dIwf9AXTecHOPvHK5iOx667s6WK3FfjD-HzcdyBcCMDoHJUCV0hFoS0M5taa64dTn-OqZI2uZ9W8Aoi_WSXa4thoi0gmhCUJ_akueMHpwc5Y9fGkvsW2YjZzy5Udkoh3pim3FzpzVPP0be55sz3kuaDoLa2PgL9OqKK4oa3gGrxpEASEOdjWaG9OvY%3D&searchType=return&searchBags=0.0"
+        },
+        {
+          "destCode": "KIX",
+          "destCity": "오사카",
+          "destCountry": "일본",
+          "price": 320800,
+          "depDate": "2027-01-30",
+          "retDate": "2027-02-02",
+          "airline": "티웨이항공",
+          "isDirect": true,
+          "duration": "1시간 20분",
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HQaiToSmHIjsP61c-SGWnTfBy0feH3qsZRCTXXRVLikFFXM8XYij3M2AjzkbDrQDcNIgNcNoZMZ5vYCVNkgfeNs8e-70cvA0hGHvDYOq39-RUV8r1LrQB6eWLO8dWKDYkLzWgGy6jCh00CAx3WJxe0Zgc9CylstdmMTf5JhXqxZpztXLNa2V7h3buqKAx2BWUE8wjeoPX2SKfxR3r8QdZfG21IYnsePknU4x8ioNLP1KJuZGAIq49X1P7llErOVUgUqBAE8Sho45QVtgVewToESA_ZbM6ViyQO4pk1SXBwpRP-E9lHeCBZ5RSsKIjhTnxqf1pPR9Fd7PtMp8QuexS75d3jDEsA3CWEArd_IM0nWhe-r5z_TdETuks_ROm-1FE_6YvnyK-fwABT6ewkHN1IIxbkTnYs_wCfFcyvJKz_idlot7UZ2IcFylCkOxxV6yV9MCyor4BJIE1lYm9vvRImRC8yiNyuytZCkybM95fVm09CaRiYKNPGcV5gdPW_8gLpuzBMGShMLHM50HpKuUoFqaO6KIjEWQhZk5JEzzU9w7Ey5IUWBLIQfDGB8fY7l28QXb9Bgrimb4EZfo5_glEugEP7AJWrg3La-hjlVuIjuMrkrAfHupkyMbqqHh4XbZIJcondqMwDkM6-cZ7MX-4TUiyAD6QuVKiQZX775cCc8ELVyhYaALuGujFDBYBffsu9_3tIaZIGR1_rYDmkorAO2dnDGsjBUQmS0OzYpyxREtkeBpZwBsdrgHR8Joo0xVADAC6FKN6S4MLZerSoxUYuLDzwkgYKNC2I0WHxEkBykbfawYmuhcqGUcLHOPGd4Mj0y6WOv8ZXjAqUH0cm60vO4eLTWTgywXAqN_rQjmQtXFNznSPbgJ_IDnvNq1WscO5fYILZ4BIarD_bOLY78L9fFY33KID6qzBAurU1uaZwJZ1tfpqY1jGLOIrmhdywWwTdlttW-LDO50MpguheSs5wFWz5CqsP7AqntwvinY1MQpvd3kR4vr2oBW315w6yKPkjnWqjh_8VEV6-l7FrTWlF_cnzW5Fi_2GhXeLIMULQKdEMVz5mYnmw0RL5ZBC4XIqcyzmZ0Wn-wCtinnxch2PGLTwNcX4_x1iAVwEKSI2Nz8XwyIhRV9fNHXuMvDymqijByFr_nFWFclV9VGJBlRQgBdOhAR2a3zsD9paxQ6mMPyC7v9LMJ8M2sI8NvotK1jS6rz0CI0GuKRfxMfUXtkd_Xqqsecd5JqSMEb6bgxjXSdbqV1V_NNYghnJboGTnyOT&searchType=return&searchBags=0.0"
         },
         {
           "destCode": "TAO",
           "destCity": "칭다오",
           "destCountry": "중국",
-          "price": 324600,
+          "price": 323200,
           "depDate": "2027-01-31",
           "retDate": "2027-02-02",
           "airline": "칭다오항공 · 티웨이항공",
           "isDirect": true,
           "duration": "2시간",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HpzGrcorCsuf0PJU2ng-TaZYmuih0jAjtITnWd4DAZwjWn8E0ZJj63zIBmCnpzpx2ByhUcDkyYUhQCCHAfXukpHfVmprWwx4sso9wfnvaJ3tcpKeWaVc-jd_H5D2QQ4vM89McoKXkzZyK4410xInKXP1v_-027ffxvlpaciITjhNDjgYst3BGKOho5FqYN78pqcfplnfQf6rzgZIHHNPoNtOveV0QomCG91dybvofCxr2vhfgJzya-y0I9bArqskRdmJA0N4ggWrpMEto4wC6D9tltnu9pSFRdqgsXv8vwVTwiNN41QAgtlWCIoaQ9K7Q7xpy8u5Z8xMGyFHlIUpKxFA86p6hay3QoFHpb0YJm0ZGwWY1CWIbHZ7N44-XvMK4xxCsE5_StBFgxvbfdM5tMBI36S3pnSi_7i2L_P2KuLNcU7JGnouLixpDU6O41UY9IUetUEVtNpnYP_KYQ_99kK216Uhot4QIjlUOCkM36sa7FfnYtsYsghu2HLcuv6T8xtHwzdlyHgf1uaFKS0q-svn7js3jzKuzMyFSJ46zQnitV69hJivJ0bNcDVuguJbb-1m6QbrO1v00JcHf8NDhpSSE9OQYxE2i-LzM3SNOzapv4_6KkwecKaL5Rb3kMRKAuMvmOMvHphnZz2b65O8dS63yfD6osqGhUAkrQooDG_oT5mOyzjZ80WesKtXR7q2JOhJ9OmLIfwXXgV0dOoaPUmHwjdgGBscBeXS2YySV9UvXeslGLnC1fDUxlTDhsKjFTpMuibaJy74kGtAN7eqlPJcsnxw74JN4sYK-PjIu6zZbYq34NrvxPtk5sjE_pFTHzkssgek3cWsbibTKGty4ZOap1E5ObB1RF1k00OAXZOkidDi5hxLLK1uqebvE4A438Lw2-JOcTCxp6KsLkgHRECJ-RbA-O1pbc0HCbTZU3AcopiZYa5itHcXoLhAAPr2WdWaa4J3ZLfP2X-K_Fv_s-smEIhAM5w0IdMrSdGmYFROv69ilOPqunGu9xT7KIkAItneKO528oQdA8NLvGjpy4vwoKvi8BX8NYjtfFJBtw194YCF3reXA7XeL-lq-7s8RGX3wlg3UQYPAUQMqcbpvtNp6Exk4Izn_CW7Zn0hcVCr9X2MQ-YwaylRcvkG55SLglX0YjG_979Z40716E8kX962jKMudZHwYx_cDqccFvLYkXpecGZtwmFK-ZUkT2p9A-9Qm5jvL5anulZ1AtHjD7gEIL8hNfgh3nKk5I3FJysTbHJ8ZPCySK6nHr-CUDw24&searchType=return&searchBags=0.0"
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=H6yKRa8p299FRK-YA0vCkhkb7dj1mrJNbha1U-S0MxyQEn-0C0A9HyZCz2dmIdSQOaBEe0yEYDduwGQPr7PEijBpdPpgtLepT5UrO1vX_dz1C2cndcMeeYhk6y21dFLQ92PcNM6aqmDuMBefHXJbymVsdmDZDZ0Meb7i-jvSWBm-4_NOG2xln1Rsf7t9MlUlCWOSY13Sok4r_KIM5wIISKylooi0lgsZtrEgOnwK5o8Ky-_F5u_zdpWk8esXE4PbD_JHkgmoPvv4YhGDVryYwc1KaMI8S6Q_arh0vwPrwvSxqqmkp4saCVVIqWoFnEMplkCZRsQMWw_1INuHXu2jbeJCBNZM07OjeMU32Gn8yK1K7b2NnTytdUlFSZRMW9E33nyd8gZFwGOVEfbdfOwdrS9qLwDMwXDUpWr2PsIlt6d3yR5zb4LapAd9uSyfT1KwxEOXoEFBauVcMlB0fmd11tXkJUNrQsJgQUlSA8PAGDLdaR-rM-nMQxfAQE8H1kzADtq5RalWD6Ay4bvPKYm8ovKMCIwyrRsYKu8-P7wwBA18sI3kt2pIgPi0ypaF57TchnOPh3eU-bv-MnRDmmKmRlxeLWdjxPHhIqxjyUTDRRbF0t3UfpaxcIuGljuAjU5m-xAeaV6metR1fzWTHB67vZ5DjJDgFvlRPDL_NLRvaX7Q7GjeU4Xiex8ShO1h_lNaU1ycYdbeh25GcE_LDrzVcoIO4IdCy_uajBIzBCg5wme5xbF5ssoIHL4TNg1zWE8qnnPspfn6eXUW7T3tMbcRsDdbKNKRk79moYdQyUg_Voy_tJb0mJ8bN2OqTbrNusBk5IJg5G0KGGjQdqD6uun-xKoOFi8tTgWWaMlrlz9U0bTbp4lWyvOnDqtevta_KeVWyRcWg_LNlzKUQsPPwMj_-fs7ppNtwN70fzMUhnWK95_PO2llamnaVJiYCs5SuMXR4IgfSA-FEjQIsFA76kMcecfGKUqPVqyJHXhdJkgILfkeRkySJ6_AbtiRgT-iQi2pXDATzcoeihT5pKbwM6pgG5Erm5m6kN2T4nwGSfvEU3x8ndvOV19uyX4zfp8rQEH48p1LY9JaUrzgB06hcjirEueUV_lteOziI3djLyZBJWaz6L_jPBvt3pWBXl-u_KKp4Pqe6Q4kE3kFGZ-H1F_eoJ0S0g0CuWnxMPekWkZFwCdDoOMFg2eYP7VHNCAM8uxJwZadvD7U6WJlVAnPi_WMtScT6bp3mt5nsF5gSfj7aRh8%3D&searchType=return&searchBags=0.0"
         },
         {
           "destCode": "PVG",
@@ -4131,7 +4143,7 @@
           "airline": "중국동방항공",
           "isDirect": true,
           "duration": "2시간 10분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HCKtJLDA-5RI1ufAdLuo7juvta_WOHU3EdHxUKog_bkpq4P87Zs901IO0ieTJqbX6rsac0f7Qe6pVOkIE9KDVYW2IJHp_HbZkb5heRVpg5E79h2417A90bDz8iqHcWpaD1XanEGYYrRUPmGRj8lms4Pr3Wkw1uwO7QYJ2PrCLOS_Z42iJNJ74dtBTyW_rLUk4z1V2fgCL536QnvTh5-ho3-8GZ0EO3FPvQwDemo-RWFqpKCV5f7LSVLXzo-bDdUSQYcux3C6Zy30bGgpl3SQWadBWToZMNrGt_H6y8jJNR_jVCa-Eb0LsCDISJSImG8ncAgnWAhs4oixhw-7UcpGtDBzsECJomW3FuBf5SrkOmLsOGe3OEozaGwmm61zJdqpop3-gAYu2QRdQ9awQURoB_mKp7wmcFzsmPd1xV8jPoe-KKBD1YoN4kowjsOCbCYK96TRY4wYm9i4XhN7i9Z9_29Xa_OnC8vZRwwVf0D7UJKufBJaEgi0VycthG2IP1V6l51W6vvyrYB_k83sI3W4Qw0CMMmaPXe9qRb_cGTphRqk84p0y7jMQgY-gGS7PQkXBHRCJr-dELXJZ64p5pRM9Yy0DRncNRKhxXh0BPbfJwBAkCmZDW1_0M9IZAzit0cftedg7zGz6wgVwZDzDYmip8OR6CKcsnMULSNLdEoRKRtDkOwyx_YJdp9QnWXMnv4HCcJSeBhzLavJfgBZM56OEK5uygiYs7YjEY3OnkaRcdwygHmHcc8coaysudbqz96QZJJZ_HROguJu8zVwbYrnDt9KGcVdD0Y2eHpWVo2uwL5FSAum0vLGBtcwvkg5B6rHKd3zFz7X4UcGi1TjCuIZXV9qNT_p2OQSfkBxq0EPr_6UKGSTn_O_yr8vLenbQtgXMKQUsbfxvTNmsNqMpIyN9USSgm9N9j4WWWEvA8QP7Rau229-yRhBul7boT3gSmqAW7TOk1jE5Me1-dE8J9hHAQDzw4feqP_wNsCIExAfsBsfFF15bfbeMkYaB0FoojOdmg5q_tGZen7rds5todqFOO06L-dRjW_UjR-XyovFIGLDSuAzknSxDkFP23QCbkgJsrOKLbDrlv3wQYdy3x71PtjK0WpSTAFT__b1gc8WFQXrr5aZAIy3CZ8TqWZ0sR5ehNj7rGRXB6Fwoy6G6x3WunpPGxn5KY9FA9i7vUaisUQmbnE8yrpZGXuqZdNO6zrDadsR80ZWZ_asNI--1df4z6-tF2GlR_sOTT5pGC7k0Cm8%3D&searchType=return&searchBags=0.0"
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=H_-qCiW_GGFBPiIp1VB5Q2hP3ZP9a-1uyPoLVZkt1sgLcPUyT4Ba_rCNXAQS-pB__MAlpe90do8s6a0nm7Ik54Y_aMR-DAUwGsnrC-ny8xqxi5e34NgUzrC8B0XvHDDXB94dJZUkwUWf8uzflUlUQGbV5vqk_iqcN_e9jCSGQiJa1RTw1v-Cm9_yB1FziSyTltAWex5nwD0A7ea4Nvmi0qadjXB_TkFd_teKn2XOYsJJMxJLwUPn1ZOsh4EHNUm1Myz-HHSe6zAGzkJ4TKLwMufVqMwN_dK-Oj2Pbv7BMZHO2gzyLmzlINs27GzClUZ8eBDyJyFjVaZbTMezkuTiYqXkXHh5O_lDd6UTDBer2pG7OY96YqllwrPIA5M988Sy7Jga1aQw9GDNHzyhoFc5p5_Lda0X_8d3dV2toycxXwWasL7J04NMnocX1cv8SnTg2X98KF7AblKxEbZ2bMCq1klpdI-BLEfpP-k7SZjeFped4OkKI2kY9J4-3uS7o-oaboghMcXrnogmbCwAevu7GpiGRqPkAs1b7DvI1nOLLdaG-tW6LKYHYPjLhUlF_HWHqj3KoguM7R6EzAytflmP8sggKTsuoNQbDeXKpTK9FGdWgkC1WyIX5_tMc2ZgXt-WBgZA4Diec-XKubOZhH-ngcCeKITxnSw0XSEz08bMUeyzfPdCpNiBXG9ANhVvtFs48iUkl5Zpcid95FIqDePECVGrLEapkOr597eihAZeJD4jTCMICMRy3KCme8Cney70KPV896mT_UsLoju-HoywYff9Wb3NPpQ_Okbu2GfVwtBixIkX1356d54inSuN2A1chbgWOIjLG-pSnEXX2D3geNBwVDWbGZYovzqqh7afVqOBTb8FYGuiJgqOyo3N3UGj_0Agsm2oiTrBsXHsVLVVe5FROcM03Du7hBm_4VDXagzOsAUdqIT2ZaXAk8uqqM6Y4SYeCHcdFVfW37IS3Q6Ax5R-TiJ_-X_eqRvslEtg0gXbfzeRSA_KjB-yo0FzgKtU_6r7_P1HFFoJ3GzYwhmgkA_h_4mGHxUQKmUVP1R8ePNXxiLdUD_SDDc6HDKdQ5LaYq6KYL3KRS6zWqHxyWcbszs7Thxi9B7OuJFuK6TaF3Nc2aghk1BvGhKP6alWSTl2ZrEiEttP27zlBLvfAx2bPAVKSJRlPqI1nM2ejn8IiRiFnpKcQuEUV1comBCq4xHOlW8vPJNXRyfEDfINzgnCHdyNJkco-8KwzDHFIegNCSgQ%3D&searchType=return&searchBags=0.0"
         },
         {
           "destCode": "CXR",
@@ -4143,7 +4155,7 @@
           "airline": "티웨이항공",
           "isDirect": true,
           "duration": "5시간 10분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HfZ8fHgBzYlDnFs0UYCuQo2cZRwMgfpcXDEgjiC0qU1mCVkKolGEQ9w3WcwVefLfb_7g9DmIQXlO1Bf4y3v0gpvlwP1NzJXx8-ZFxhUWSvUe2jtHFkoIY-S83GKvvfbblnH6Lf3wPLfApBNvzL1nCgZOYrEQRHqh3Lw5k1usn4KFGuV2dwEokeZZfQxcZZCiIHfPruGySAui-d0QwF4L2pUd1qsVCFL2B9vgcR20ki5YgiX15fC3OHWiE20x4411QimidR4b_aZ4oW6PFLZtujZnPWlWUrnNoiGwKfUDcGufxPgcUdPlz0N7XRVnZIUNPWTWOdjUUACzKBixmmkPr3PFVS2h641ie81o1AG3qIUala6UVq0V6KaSEbpYSLv4hdsWxC6tmhkub0i3ECzAP8XnYaeqgHbu3LBTXisTc0ZBWU6uy8q4IqXue9OXdosMsUqfoE45So459TJaz67ftRbtGEkDpgEa5uwTZcpuioSQZYsfE0cQgxKE1w8dvOcxKVqz_6z9Fg1b0_oHZQeC1NgxJPkZu6MRTDg9gt7JGEHCNXbttH-nMZ4b1BFzCOFaJWe3-jPyw4O0EE_VV_8cBCuGtlxxBgLdmKuR_wA82HjBAVbZm1WR19nwBUJcH1GA-iNNBsjVCyw6EEH1IpQceHm6itbyhyZU6d9kwMeK8TFrd2Hi-DDLFbdDUn7-b6xHa-GEO7G32gj2FLY9KLQ9CsCSnhLqo-tZaux92kC90VcCwBuQcIHyjtj3xcj_V5leMWYKCdaaCJWIXcD7XMffFKcisUstAf6nZkRzrQJhtGuaksOSrwjK557FcRn1teBlaYX4Qy80PFreTN5iAfXfM-pPIFjt3CAhBSFiNgyuq8ukctFe8576qiYvWTOi-VFPzOmLZV7TiHbMmBQuE4mWmYTplJZE_x5ak3D9Y3E8_ev8By3aJE35fPNiICLl-9fDlIQhYPTfVZwFj7qRb2W6NTyLDSJBkbYkMrO2wZ_lu-3rvg_FhShVWBb21RJ0qIpcEAWhEvbiy9Ylj36xOgDDqvXNzV0D_SDBxILah5Fe3WSMLaUQtnRpIZoLBVjJnByQIltdZSDvDlHYYL4kz7EiV5XDFulyPA1YRxZec_gFQYZTZURLtMXX2UXx7gN0mSZDfovKFcsUZEapfmc5CT9CMCpY7dzCDb8d0rFc_E3PrKvCHI3QHVKG3FAO4YhztmcVkxN1r-k9JJC4k_SeK5Mwm3HTXF2Dfz3Mng_v0YJ3AGdM%3D&searchType=return&searchBags=0.0"
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HWC9rUxSMm4V64yTMfEmmKtGgGBpoyEkkm7SL-zb14c5MZN5KMh42EA90AA768IeoNKBJjSf1r6rH0DCByIRGo74F2THWJyFODD8jj6en3_l-fZfoE2ju9YODv1ljxlKv75N8r25FXpwtU3U6WYXO8OqCOdFKKa-vSw2Ym3ZsQKAkwul6qzUQQ-weSUYZouZiBqm_QjcO2N91OPSNfvBnFtDnDSj2-Q1STqGDynBX17ass5YxGkc55eFPePxoo01az2AXu7rqEMyGMZyEpYz3aA3U9TJB01kG33JxtJy3CQtjJJyKiccKVhvTChxnUODBuH2ROpsLTxzRXERJoS5Is25zomuLDO5uiPs-MhkWtllkJFOkw6zj8WiVQlQrz35E4dp5m46_rmQq3pt2R05y5xOi9-ZVMRxjDZN7sjMCb9Y6UJlYTrQeReK9OKBoLbxOrU5e7pIxK2O33lwDFJNvvkXvsW8Rmgr8BGU0_cA9l_Fsb9nyU6lsGyhyRC6CA7vJnbKna9sNRxp4nkw-anLzdARylti0LXISCi15fx4nQbRCOtfVyRy5_SbrY0Dbsoknh1d7lCBdazj9eI-CaZp8dIOCnEuCFyABOZNjH46B3kiz8z_346HDc0AvJTNJ9BXbVbkGEkddikj3jeE2OSLy0-qwEWIFtjNusePgB9-rKHvUtvjUzTn9D5jYpadwd8WtdMUhL9Ie8GvMYSgIeLbgNeiJxkyh_gMh7GgjG-lULN8qWnVV2UgVLvIJC0In34qtVvs8myfcVG0pbSfQA5XtpkyuIa0DARES8X9q582E4qFrdmY0nT8xiWIUNT-uAMTRYmbKmbrSD7C1z4-LBpb4ZRbSM05SIiS-q9hveg7u3Xz5cTCoy0pkUbE8aBHcN854SSkKQYJrqCICNwBaZw-OYEx6sTYtXBjk5Yvagrf00wsJphumrF0BCJaDL1PVJVaWgWYHIymqh7pibXfevIEIe8pw3Liruh-sjHqOgVLSj0FJ97KD-YBVucFCkh7hoaX46Zh7xAK7xq8PjQ8HhtbrtRobiuwbfBLQl5a6_QtG0LdEPDpc5dJibxE02dQSZnyAmUFaIrJRjXK1DkkWIb4XBKA6wMlweKVi_PVfEThJLOzJDoOql0NYazuH6_DNzrRx1kNEnRLVlFd04BZBe0-RTb1jDR6oYC_bDmLTgZQlySVnSsmfIAP88KkZz45xsH1yJeR1QX1RKj0_TKs_L34agbOzh7WrnjKLwWkHJLdGPJQ%3D&searchType=return&searchBags=0.0"
         },
         {
           "destCode": "DAD",
@@ -4155,23 +4167,23 @@
           "airline": "티웨이항공",
           "isDirect": true,
           "duration": "5시간 5분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=Hyu_5jKHLBOzgKZIrKwKty-NE4upRDO5JEqfDqJMpeyWjvCGRfrWNibv0zBO5stkWGOr-ZH-N4lVzovffaa1Wg8yOWp5k-zMRdtTR3zYl7XFbSAyanNP6zlwwCoC0XciklgJ5pRCidL7tW-SOxHtCzF3bbGqxHvleX5Olzxp_KLBv12_u9GSHyzaF92drEUKBbb5uuWyrob4-2nZzYvAG8TGkedcL9biD75wbbgdPntE6va-vxP86wtEgV0s7K93RMtZFlAvVrwzqHrGcOJE3sGi1G705b9OJXbNuVSuFlBWUf9DtJlMPaQ8sYWLZTrI3EsN6f1-8tiQceGAqH5v129zhf5CNcehWAfPE6oSw84tE_XF_Bop1NgV9ukLJ0UvGaTc1tkhc0fmobS4-4hLU09ilDNnq-DVK5peFbjUhSInyfVS77vOTRNdeft1pUs2vFBu4LxcjTl0P8F0N0FzqRzP9qX3KoSvmk0ld-OhAxBjQdr4ZZlGcgByidFIcC0zMzJ6yH1jV0Pznjr486vNTE4ZL0s8uB6EF90uw9HvXFl1f58n8dpUOwGzOtXTKGUlSw1XjfpvjRiC0nubZMUnxNvxsc-xnjGhsw8i_Za45p4NlL0vBJiEeTsut7S1SpGPCP-gO7TrpgfjQTwlpCmRmtyWKhxTGtyAMPjVnnE5aiqDj2sDAM0hKcFbMTRh4-pSZf1mpEZ0QI3Vkft3smXiZ9_04L9bSeK8nn0i6ISVNGQ_ycJpN10itQ-odm0agxTGzc7193yckigmbgztK-bBT00OdkzmZeTgTZDlm2d1tO1FKBjFDoZGO5fJ_ij9hmIqStHyV_OcQeqrnVBRBAHMsTVrLJfPEi7OdpvKptrlmsX8KvP8I-jGRA60XAKTn_VFaUvyzrLk-uhgGetAyiMaRg7_vzf-Ph8LYaDysBxen0qqEy30QSSMLHd7iOsJ9L0eSyhKxGh-kVO11pB-bwgbcod9PqQadi1p67aLpgZojHOkuCX1jMvavEoQpkxkfQT2HwJZo6vuGeU-tFLP3rRqnFgv52Ar4pSfFC4lwNRWs_4vCa9kTlItlPFVlAD82T3CtXEWyrvYgxgHgO0sNG15d2SCzAQLtgZSO3uWDR_BB2JpduoiFQC-u7BmZ9Lra_CyV88hCYfkO4eDvGQPopAa9fGQV_HogQbE7LAOD14YrOJZNVUCkKZncZP2MyihXRvoCkPnvjkRudPNmKNjPB91NNXqikIOLY4x606uA4EOW_0I%3D&searchType=return&searchBags=0.0"
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HefnJKpSSL1yL8ZfHVslpmPa2qkssU47i4ZoV4j0a3_D-1VcgROfOxpTY5qvfxGuoQ7yP9_gMg0c_g61W-vT5FLMJP6Yz_O18-SMUlxupTJ4q_H9erwvdSTxgXF4hwgdw7CLFCoJkuz2--JczlfXnYwb7af_uMudaaXpHBTfjpqQHbONrwbhmM5hgYPqLQ82GrLI7zaBEVt0cwjry145b6uRGm2Br7NBX1wKq5hOMx13k1_SVxj-rC-9I_B0NEAKFNyH8DfeQMfdGfCmw1csvB7mG3hI-Mk5_cDVHoLpV6QO012IT_cAWqXapMztQOL7JOq6L6wFVUNkJJtbIxWMUxq5IB2jG0OADg1Stwota-liKd78GooGMYUgGAMPuqszMQP_LFW-wRRK5NFM0YsKdN70QRS2ADVA-Y-YfIQqKA_wG3N73Biz5V7yH-FLPgx0lPjJ0jPQ7u_AqJZiZLvt-rIwRdIjnWIkv4y-F6heLMMnzv2w8Nazv7cfM6wl3t0476BS0tBjsvSR9Xnr9UkpdvK40sn9gbupqLBPPLCNg1mHtp6ffCZJKp4Po7TiqGSP8H3ikZxDe4pKWSaM-d6vBBmTR6z6-wzmoxAswSNcnIx9kgXsbPcgW2RUlfMSWgpmACNjoPZS-pb5lsMGvsOR5LJODPNUo9jfDO1eabvFgpHNJrYqvSbyw-IN_wcDHUYWC_wCW2pl6imH3M9WmczY_q_e2h5UEbvnQsiBF-Jtkyqg5CDJGlMiCkdZPD38olzXHpbZCJElAvy5JtsuADWClkWJc0ImeTA7EzM4umLBqRuaLUxLwxkhUs8uaK7nOnRbKqQ4_Szu-RjppTGv3p4O34dERnok6P6fUZ22qSHIWBQyMaWw3JT_8aAIgsfqrV-EVghYfqRsuHBdOubnC56HHW3tdVPUGpdmsT8ynPIrtRjCG5vnnqCD1UDPxW26j_wiFIQYBTW88dsjGUtMuWA9cnMSrs-amxtjUZMobTCHw7q-xOPDUs-ikhyo7IlJb1NSGshSoNXVOc9B-3tRdkSoOwKCFAqSzo__6qRQw6UxareajFj_GfqNlbBGrXVJR1Cwf6yQxHne3nshA6wVwrS7Td1gAWA_pK6vLVlG8Xxxy7ZmwONu9_XnVLA2fV1Y1WFxvFLQ_G15ut6jOInyp9L6vMd3Wjw9r7s1k_tO13dQGyAnE2sQGuJohq9WF9qvnKCo9Mb5-0nTdlzhreYIewI10KUpgvytzqycDOb4AdydqTKQ%3D&searchType=return&searchBags=0.0"
         },
         {
           "destCode": "BKK",
           "destCity": "방콕",
           "destCountry": "태국",
           "price": 425100,
-          "depDate": "2027-01-24",
-          "retDate": "2027-01-28",
+          "depDate": "2027-01-30",
+          "retDate": "2027-02-04",
           "airline": "티웨이항공",
           "isDirect": true,
           "duration": "6시간 5분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HIQOuSjJSIGJVtQEa7Y8i3GerN5J7A5tk4j8ogoOvgGyIcfac5npzdua4gCzSq0LYxYSfdgyASGTATGwFsLDnrYo3oaD3t_253N-9-Vc-HLTVDnPeVJhscJRX40jPJvyTQZxbIRWlbN9Ihq9dkgxF_yZiKdpKPeJCQLWHeag5_ZNJciT9BLrh0lcQfhkCepngoZ7QPVgkRgq1Y1Q-3H0Q0ADt2HM9CxrO64adZzQm7eZcgWfak8CCoNWRyVjn5TR1aVc42BKQLE3tQFm9tWHe7SAW9z0B9JIhlTMaBEcFctg8g3_ZcvO6wckLDRamOThNrt4z2SmQ33rPHjFUk8FNMzWcOC09pHQ1_-b24aRqZNC5MO15GMCj1_8YC6jSn4twjh5MbeC-ZW6oHpjgsPkDLGIOlQMYH-v4d0CDPwkAzER3SAja4qK2-kTf8SQ5nR3xFP5Do8A_-o7s-b0MFzo9OUn41BhPs6F9fIPxZYvv3KjmtYa8R7rkheMFTsfdUNs-pGSDnQljVGvXKKU56kdFUdQqbkGmb_EhhNk1aVrhLW6dlFsX0o9JTI6r1sSo4AUSlK0uIhBPqqAmFRJgiV1_UPvetWGD74czvPq9XunwEj2F_uG0ob4IyBTRhYMv7NmOjlHmUGvxk8LeTnDDEWwuLzN8CDaEVL9aKmJUy5pYsUKgSqif1umj0hHB3kBWWebZiYQ3nI5ESyWow_6bCw_38opJ9D1z26JxxMxOLkABlBs45WUxaNzwlCuH7bMYf-rSsUknkzziB4DGAhLWh2eVmK1y_BPivicwkH8SSF8asdNKEbaMoy0D9eQN36tRSb7qMu8IYkedGu9rRYzy3SUagi95xuE_I8tgiLRJcpmYh1pcwjP4qWyJCZqXj-r2l-yy-CTEWFWIymaXhtOAlX_N2xhtnOEqjv7gdATtEIwuU4xJToVwgDJjAgk2n6-ya9eV9-GkxbsmadQ_XLWCD1Kk3EVaEzSU09H3eYCSOClq3ZaGr8VMvBh5mlAZtxYWb49Z7_9urNH5ETwAteu-XP9x7UMg67K8VkuyT_7mUe2EnqUcBeejL0DtA0oDQKTR2PxeCvlD8S1twsZXdLr4wMLtGwwLeZBCisTL8m7T6kWiEDmyV9v7w2wMip6NJoGQc7Bl_lq0oehFe7f6ohLrra4EvTHJptUW1X7YoxS5Q_4URH8k5kLK9lvMoHZI1oDQ5qV9nXWXRn2ahCNkX6hcoBnKBNHX8zby1RPDWePdQBmMc3kRaYJcyaMOYONZ2HEmvDPK&searchType=return&searchBags=0.0"
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=H9dAnNO-ml4o3Lt3T6ob_Zz24H5p85lQe6W8sl5KyKdFMUYyfFSKe6OL2Y7ZJkD5uk8fo9vVpy4Hxxhjwcx5Sf9f-YTfESoPMIoee90EUAtViLmceJwUBsQmAsMVd-bViCbQ1Gq1CUj-ngC9g6HGBhOEUrIr5RU-dJFj4hHdJD68ii3lVV-sCMXJijadmckIQv02ieFRh1DDiMsiWpRX0rqjJcfWrsWRsh2SzRlzqVj-P3Qj0v6pt4eCefbK2MAsRizyoGgxbqgru5N8qHBtMZVHCQZ0HcQYxgK2L48Y5IlOHG6K92EUUV5q8rxHztlTYlYIxLXHiiu_47mE-hIUbUOVvTBkHp8dssblRgXzuhQaXBVJS1HyxHBIIAu7x0Jt9AcoGXJA3E6OBRPKBIXI6i1RJNM7K8syh3cQsEQkWgFWuas_vYE1Y4tmZnAJVFprXJNb5Vpe987C56qxgHH0GwGOknIr-ILK4S0n7l40JsPozn3zcNMV1vpLAv6TAstmCZy7Qs-G9nL5C0dsuXvHkUrGMTVAFsclEOP6jUUEyGgBWahipAIcU6Q9emfZVe2UnChNj-hJU0aWAUU0JHXLdRlh0DHzqMXi3i7epSieSdm-swG9kvktEXgr6JZM85fvBIYWLu-jVNCM3WUaRUSonPWnAXMOyYzm4KtG6l02dPALa3t62Mk6uSepsrYzSXxu9VDMyFYTEQa-xSpfFHM0qpMDKMiVcVst0MjyPI1t3QlqS9Mp63ffswsMuE4PsGcki5wujhw-c1agMP6YQ9THzRi8p-kZ4-AfFHofHGHVgEiJXvbPDuNRR8uygd9E6kpTMWKs3xwzDi6iBZ5AsVRHCP6gQvJ1b8zZVJx8VJkHY_evYeAI7V5nj6WBw9uj3Bi4fIV79-9QchLtPhnXgV-ac3gW10Lr9RoA-j88kSx7p1AUQCCYKBp0Sf2iPqq4JBZSSy_dkbRBuvtxnICAYC3PHspSmhkkvvoF8gIKvfn2REX2nZe_Wd6e3bk9BDivnjBjZR7kNTH15YZoCvlih_fzIevSGDQMz_wX-DcrUsGz4wSm42fk9aAQ1dUR-7PF5A-pktCx2lJSdg748Ix4iposA32sBOpastyGCzNRgj9lcAC_a5HICFcqA6OF6DS1afVBb-U-ZH10LiR2DufiglVnKq8FY7q3WC3-CL8T7RGpwGN7xNNUosRsBJJTK5hnT7HLhvUk0CSJ0rkdtaMyH6nPFKy_LxkyOIYSviy62mwqVI2g%3D&searchType=return&searchBags=0.0"
         }
       ],
-      "lastCheckedAt": "2026-12-17T16:18:09.832Z",
-      "lastAlertedPrice": 268700,
+      "lastCheckedAt": "2026-12-17T20:41:39.551Z",
+      "lastAlertedPrice": 251100,
       "lastAlertedByDest": {
         "HKG": 251100,
         "KIX": 268700,
@@ -4180,17 +4192,17 @@
       },
       "baselineInfo": {
         "source": "calendar",
-        "destCode": "KIX",
-        "median": 400100,
-        "sampleDates": 16,
+        "destCode": "HKG",
+        "median": 390900,
+        "sampleDates": 8,
         "totalDates": 17,
         "periodStart": "2027-01-15",
         "periodEnd": "2027-01-31",
-        "min": 290400,
-        "minDate": "2027-01-30",
-        "minRetDate": "2027-02-01",
+        "min": 304500,
+        "minDate": "2027-01-31",
+        "minRetDate": "2027-02-02",
         "builtAt": "2026-12-17T16:18:28.604Z",
-        "weekChangePercent": 13
+        "weekChangePercent": 14
       },
       "calendars": {
         "TPE": {
@@ -6789,28 +6801,19 @@
       },
       "sources": [
         {
-          "title": "오사카 최저가 예약 (실시간)",
-          "uri": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HLHYk1mGFvz7KAv3iOeGBCfnSJh8zsGbhgnd0i-g51sgZb4PAhv7nk1dzhEabtaq0XV5sOKwClqGCK5XsBry6f7dsGJCPgjSXiVUZdKqcukB6jN1ldnqYufx3_ij40jAb7PEF4X5afZow8fDc2thupnKVEgBaOJ1oHb5wAnvb0MN-Z4rpb9PUiVD6Yh34tyNXHx6mHVYJEK9rfIQnVmAtuPOE-IuyUVuxoSoiZ93WEHpQNpIkXESluQ5L-H3z9GxilHBYPmjT5YbgsBaZEDKMg7Ss-kPJUhUMlnuJGpezXUnV6Myx9sAP0Tvo1n3uCVjXkpF08sZ3YpXPjWaXPtaX1WTF4-S-lbNBtbmShHUqP_lxOGjwuTahzy-JWx6cDsH96muNTb1V_b_E1ohyeBmSZSGakQkkoOw79-PlOqD01Or2c0NXlmkrev80v-rTwWGzmtdNFYv2mjhvA23fpjZr0vMMw7qNwqq0Dz-lUxqAt_xTchy_XxaQIa8RHroxidVuIx66B96GfzqLoHjmW8L9WOU7h8wCATiOwr1f1CRxlQ-dDpVqt8s-5B-AVjU3qfYZHB5zho3T4iO1qjaYHH7Kc_0zdobHHGkNCmSHxvpgdfYvJJLyyET7n_fFeh30cMjM6ybGeW3IYWDZ2qqaexSzZuiffb8DJ3vlmxAO8_X0q3USc0nLtYU3IswIT1Htjm3kvNBJRsKhmHahNfLltMs3Ji_O2_w--bFIgN_XRe8kCvTaL5G05k0xWPw7OdqgiNNwsDTiNpZHEXTm2FS71XC4yVZZXS6-OuNuwbWJCpOQMg7Iu_o8aHMKCXhdchiHfWVrQj88WV4KAD1uAGKMOHeCZVx2Y5PUCnMOtQ9Ku-XFkGIqt3K_XdDcnHjV8p9iT3oH-k9uE4eJxhnCyimVqjz2jA9hBZeXh8ikp18DGSZ_jrj0pzQ1NcrH_qORRt-G5D_l08IIH2HgWta__8GNDreR_OTYU8OTOEUTc_6p2oWn_nivPuZ9CM5ZwE-zvdFnVnUazIZzIbO_9cTjheBVIFnNFEVL9t9GIo2HI53qrIlJnEpua1z6t9lt0u_f9Gun9MlB826DTp9cMYVSfVg7p8wxZ54R5tVews5PVdjVvzXlSlo-v8m9Y8X0k90pWtDMVJzUS4FObnZ3Xq1vEb9nTXe2P7D7dVy7yAZyf85P_uE3xOzn_6mmyROZENFGpHKZd-bEK8xrdrbFBaRae_JIRlx1XdLxc_g6B9u3xxNPtb4bys9Awgu_pMk6_C6P9KIddUd1YDs2GN2A4spK_d2ADxjD6g%3D%3D&searchType=return&searchBags=0.0"
+          "title": "홍콩 최저가 예약 (실시간)",
+          "uri": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=Hzv5_AcvB13YqDUOUap4sYbfsl_RAB8qoBa2VULfK4E5qE8pu7bvbyJd1HVpAH6r7tVc9qC7WuejNLIdcS4Secte86U8lREvBoMXd_yhvg8Qa0U15U4tBcONVPlLP28WQc4myJwdQuNzxHZxLtkd8z_ICNDTW_5iCnM2f_CvwOxkc3wms_vWBxyrTEIWcOuhpmEa6yJHqAssXamq9agdSYh7ka6yjmHiOvSVmKDqxCv_C7tmXQVhk2x9HaqTT0Cuz4lvi8aJ9M9um-GZNlUCV4Ua57sJJ40VzBqMYIBtMTy-w01OiA66GEoJrOHApupdIF-xp5zj4TA0FOZhecIuQjw-mfaUtQIRQDYU_aHvVZNRmGt0sjz3WECfyu2A1tL-idk0NlhoHQxlu6vjUogAlS5Ghg-X5oxE0xUb9ALfv9mTFi0voEK3BSb0i3_YzRzThpp-z5RpLUlK5fyRnhz4ZHLNvL2-6pSScmEpy-tobPV-nmVX2YJFfSyCOlWj6PiJ54V49I0lu7o9SIrhqlVn20cKzE5kDIGzap8VL56qi-tcneg5YLpIKh4mgAwjh9z9b0Joa9TuQpmeUpqjiT8Su7RphNzrlqH_5yz9owoneAADhRCxSYVw3KT1egKozOIDChSM_MJR5SeZsKdRg5CnH_Am48U9SMLVG8nf6oWRowT9a3ELFaRw7ImFysqTWMqj2lkIjdrzUhZbhyKJEJAPrDTGggzljxBlMkBms3LTacuSWVt0OuN8jyiecY5asugzG-mEvNETeZU8M-7iKC8Vj8OTc2YP_ft0xLnoE_9HSfC6YyoIpUK3UrUnpriO-ahTO5m8CFiQmlGnBT6OmonkoPceeZaIRfRB0_F83Vrl4qWGltv8zkoXBdq-wiGKj_W92HStWnRRuUzylS6BrJESizDDqgZocERrYEciFnNAENHPfhTpbjo8EcSdnra5OyQAzx7qPmT4oJ2PP4wNQDhsul-AxEW4NTR2B5BxlkLD4F3uStujBZyzVfaPfLtS8QgbG79k2eHNLcnhOKUbXOnBcsr66oTHv3BDPd6SsMLBFd0uqGF6MGnKU2m4VXuoJvcaShNckQphf5qz7abHP5Ebe97XqgQrHV2nSCU_0UHporRzZ0JRzMipmKXZJCRIwmgNu3fPClMEiUJJ2aeUxWOn88P4r3JMGEcxXJAqwdNoXPUe4zkbNdSoh0OLsNMT0FY4gdTYk527ZtrY7S-NJXZYRZ4OZoCIXD6-ANBPertf3ERugjYFKMcYo6rW6VhAS5TNJ&searchType=return&searchBags=0.0"
         },
         {
           "title": "Skyscanner 어디든지 검색",
           "uri": "https://www.skyscanner.co.kr/transport/flights-from/tae/"
         },
         {
-          "title": "Google 항공편 (TAE → KIX)",
-          "uri": "https://www.google.com/travel/flights?hl=ko&curr=KRW&q=Flights%20from%20TAE%20to%20KIX%20on%202027-01-30%20through%202027-02-01"
+          "title": "Google 항공편 (TAE → HKG)",
+          "uri": "https://www.google.com/travel/flights?hl=ko&curr=KRW&q=Flights%20from%20TAE%20to%20HKG%20on%202027-01-31%20through%202027-02-02"
         }
       ],
       "history": [
-        {
-          "timestamp": "2026-12-06T06:55:53.587Z",
-          "price": 267800,
-          "depDate": "2027-01-27",
-          "retDate": "2027-01-31",
-          "airline": "Hong Kong Express Airways · 칭다오항공",
-          "destCode": "HKG",
-          "destCity": "홍콩"
-        },
         {
           "timestamp": "2026-12-06T16:11:33.377Z",
           "price": 267200,
@@ -7017,6 +7020,15 @@
           "airline": "티웨이항공",
           "destCode": "KIX",
           "destCity": "오사카"
+        },
+        {
+          "timestamp": "2026-12-17T20:41:39.551Z",
+          "price": 301100,
+          "depDate": "2027-01-31",
+          "retDate": "2027-02-02",
+          "airline": "Hong Kong Express Airways · 티웨이항공",
+          "destCode": "HKG",
+          "destCity": "홍콩"
         }
       ],
       "errorMessage": null
@@ -7038,7 +7050,7 @@
       "checkIntervalMinutes": 15,
       "isActive": true,
       "baselinePrice": 381100,
-      "currentPrice": 291300,
+      "currentPrice": 289000,
       "bestDepDate": "2027-01-16",
       "bestRetDate": "2027-01-20",
       "airline": "에어로케이 · 중국동방항공",
@@ -7050,73 +7062,61 @@
           "destCode": "TPE",
           "destCity": "타이베이",
           "destCountry": "대만",
-          "price": 291300,
+          "price": 289000,
           "depDate": "2027-01-16",
           "retDate": "2027-01-20",
           "airline": "에어로케이 · 중국동방항공",
           "isDirect": true,
           "duration": "2시간 45분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HM-ZiW7of-ebO5o5OtycnjvdXI_DQ-Gh6BAgmaZIjL0gVFtahcw2oP-A4gJioltm6O7nGjoZajG-q9qh2d7KeUnsVonF2je1vms7puQaa9BldvPwvW5AQRMHUJ8oaB5LjnbVVW7t_0MoyqRE5KKkgq4GbsKGBJemf5URWvWypkbALcox3NnSOtUs-TlRhiyquK8Gl4YJQ6Y_IU7TFyC6Xb6amzzN0aFlr0bLSJMavevxCjtQ7F-4OQvTMtZsA1JGH6RhCREyagD8egylFIXLkvfHm5qo9nek8zVVCx-Mf9m0e1Iv2Gbr5lfh0y563OQ_lup9ifafI1ySHhWMyESF10ZEOs3uJxNgUL-qYiA4T8L8AjGmtrc47GxI95Y7Nk8WO_mxKeLoUltcasXdOcKv4TMT5TL6sFgwGbWq3kumqJfcLzKVcbB6DsaxiLQD38PJUjfguvriebMQ6pavViA0qD2nPjQ826QTWs-T_fMj92yB-H-TjY6ts6nTD0LYgdlFk4bQSa5MsTkinXGFGp71yItY9ZnDaaeb7TKQcm-JP4tjuJWO4vcYjq74Vn1FWXnfGWcsVsB2DhjBmajYzYfGP1kuFXKgAXarwn1X36vR5ql1GLNJlkmilCorH4TONWvrRbcbtyruKEY79lqoeVsfH6cp4hWnIqBC2ZeTgt5RY274ZkMjdLobP5SL1klooZQTJXRK-S7mhzACUmjqyKz63t3A6aQ4_mfIjjDWaYFG1q7yAojNO6t7oD8YXKdyTY6vNZQC4nB8N4gq6wfKoxsbwUgrGme1yLZ42C4ENVydahKf5A6C7yWYDktqziECT9-C5jGCh1De6dtrR-PtBMTBD8lTPBz3jKFHwLEVgCpg5FXtuJNm133y69Ftarg321cvk5P_WJ_e4ksB72mw6E_sM9p4znxBQkZjwmaZvd0nORuNcNGZ592U1W5SHyD5cvqBoDwWLBrDHNI20EnEX0QO2MhBWrKz_lqYV8v7WR94FurFAxtKxBIEme8JLhqkg_mqLEt0yB5fEQFtUfazRUdac5aC0AcLnx-CN-_8zuKLV7A54Ue-GmfRXN7xEJOk2pS_FGJ-KRoYmAPtuPbQ5eUHuKenvGUXdY7rzv_rNGApoSDKE-WRO-e4SH-ofeILTliUqh3URyW5osJ914kepdp1vzAxmbQC9nsQp_ar3fZW_MxwepoW9bx2QdmGGrRwY0kaZpnntMZbi9ypLIQRVCLRx1b993aqsG8RCnme1_g0YW7w%3D&searchType=return&searchBags=0.0"
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HlkG2lV5efssJMv6JQNSYX1I3zbthoSmR3Ylvcm7Nx8pFIdqgkn3AHDN2llRCI9p3TODIbyeKvn8qphggjLsS_D7OO9zkxcg7yCwttKAv5PmHWwDxkxMagsogFUkoSIylqrSYvMG4FlPFyfeP4SyaG7EFls0Yu0RTH3RwXiq0iBqP5VUQqVmNToTG1b-6YsswtXJGHEFUnTH5KWC3z7iNVQAA-CPDOos18Pbs9G9z1M0UrRoRKZpjcbzn0OskiaMBQwTirZC2va98uV-_8fHu6Qdc62v6WyyB4p5WF8Mz1ZQqqrEl9kjr4d6dCHPXwtdZLhFAZgafcvAFi1ysTuNPD4DTVEyU2QNMOCZ06DWgNEzOGjm3avz70aa3e8g1SfkuBHL-wfzcznPFIYizd4H39D1QpAMEn7wrgoG973B0_LILA1rDTXB3NkNwjkKy6u6W1_0rxllvbjvhrVFw1lfnCBaacEqW0LRmPGUoEdb9ax_3VfyBH0Hcah9eMW1wpHpORxuOnUnoQhSmZP4gm51jf-zZKBaxDEgMXZ8qX7mUbh3neId8JTSmRB_VjCmyGsASl6Nmr_xyu3GwrZRWXLzvrK5clriLCn91Kuk_uYpxxGrL3V0hrAcLeGFklsAGTwgrherQBHGkuVeEHDiw5zizL5m0MkU3VlNO9cmzi0-XjUgtMVvb9l-XyFTkuCxtQtcrfkEKjle82Q-sS5j3Lh5ZTdIuFMJNbwj34mQ9GVd7rGG8lECmG9gVCdk9zkbNA0gVsaEo0Np5l2cEnQcYi-lLrC5w3KhpBBCVOOFcMRVFaAqEzorVBpqyATb8vJT-EE3uLaAy3XS0Q4HvsRpPEdHG2EduFoQqSXNwyeG7jeNl8_wfIm7moX9IoTdKJnfELW1mVsOOYBMI8kjlf7HEHdZXJEjvgdoUgCVtuCvi0LbNtpfggvBdr6y4RZTb4RCcYXi8Zx1KKmwR5thHF4N-686lktLfyg6KZ53pXCgrjnp2U-ynwZ0w0WHcYYgyWfdixGijhamXYwcRjeJhT5MdVmtNUfXVWd-TMyZpD62xjpLg5nc70rHviJKDU-BlRXFsRYGJb73QLWh_83IbU8KlJ0ISUL3aJlN-aEfu38CpYxLWzLN4cefZj3_CDx4YU5y541R6EJok4mGHfxwrmcM-MUdDPcAjZpiuVkBXPKATF-UAU1nlZMcj_ejM1FEBDpevibJpOOjbiEB85T-X9PFXpID6tw%3D%3D&searchType=return&searchBags=0.0"
         },
         {
           "destCode": "PVG",
           "destCity": "상하이",
           "destCountry": "중국",
-          "price": 313600,
+          "price": 313300,
           "depDate": "2027-01-30",
           "retDate": "2027-02-03",
           "airline": "이스타항공 · 에어로케이",
           "isDirect": true,
           "duration": "2시간 40분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HW7iMphKCaI5ZUP7_xI7QFE_S8fcR-Cj1TMymGBgeGGhUkrL73t9EnkTu1DHXbzoFQ8a5jLEKNzfKWMzqzMwSb_NPEbcerklDHSXN9AgeNvL_5t45sRYdPZh6AP2ZGxKhBFc_SCGSsYpMuvFByaPzR47EONp3PMcGVjTNG0Mr3tS0S-VlOSI0ygHoNcUIsB-aelOlcz_KjNrELZtV14o5bqJxaDtbjnNEt-vEJplOzycL2c_DCBNOCVQWl6bs42tiiM8iWl-4sVveJbXUgMET4GKVLgnKYInn0HHKAXwQK6VbeP9J1vEWiJXboCgqNvpqkZ9HJa8dPCkIig58WiOzDTiZMRslFhJ000gsSNdHimIWEwQkTSMMf2Esy-GfEhyrrBhytfqVynIGA-orjDG_zxHxMf-eYz08JK-LIPy06yyIGDHFhbE8yXqlAoYieGKE7V5yjC-x0QNOXDTdON1qGSraBr7FYV-jsh4UAdh5ulTD9dOUljY_tpXIa-TvExvUAbEAxZ-WwoJjJceyRziUhi4EtjEk8bCTgDgm3uZ5OR0R4EEMAC9TWNdKScVf-6CPFWKHUyRD71Zn6Jm_5v6NQDmHkT6sxWeFtce6LBqdXYr-BvYiPvrYXe4BytHc3GghKkNJVCV8kdZFKUCHnqSVvk_Z-MC4zr4SmclY7KMejF8FfvKqvl90pn2UQ-75JX_jUuB-oBOBeiCQgYG__pryQgdKPuKx4o5V5I62Y1udIx9rOimQQgfSEnckyyFn8FpKeji_S0V754U_etjc9jPsF6vbIr6M6iI1yXixACIP6cgpZMeiFOz7z2mVoauKI_bMkmOFh4wPCR3TkQLO_vaNskCNhTa6GLJlhWSHFk-e8wctj0mx2VG34kSuKK7FGgRmD9zhEF0xuVz5LmnXYhBxPujQneIkkXNVSW-yquC3A46hWXi4p0xcnFAleYUKcLuLIBSDu7GwziSoPSWGLrrId7lnrj9IqZdw2hkEI6MKWiA-6GVZyrNmyd353LVexpLQ33JbaDuqapidBK3Ij3NhGoZw4Yt5wdw6scgGYBA_mmj5c_hVTt3kxI5QndZhQG4e2pgoGPjPDu2O2f75w9e97PUiboQU4_X9kaSuj7_qTLowSpa-UHOuEq6vA1aV6WoJ8OdzAXNTF67ZnFopVnJZpoR3pGMvfiit7QA_Ei7G49-A89qzIZ881nc9cywzzVFW4N12A5whsFVDWwurig0AQZd90vMaHPWWE5wyv6ir-oVCx7dVn63-HgqRQtrgLxNM&searchType=return&searchBags=0.0"
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HnhgF1fGAnqgltr8dF74UaIaGMF1BBHutliABvEyAMvfRJbt9vX21kji17Wty1RMl1VKPwavOrnYZduqfzIzEkyRv6HPPYiyGhsHY7ymSwwCw_pNeV3SmGSaXnddfmdi5LoCm6kzBR0X50gdtwlu500Nwngi-sEVLpWOerLOOhwBmpSlCQoYSD5LG5u9LUjh2SxjapoWhl5WtJuTNDueaZG7C-IB3Uz2sBdn4GLINPrhD58ITw_J-W92UvS3aJCT8gw_7Oxy3LqZe7s7ZJ8O_daW9smJMPvPCeZjy9Yn3ANuN4-xmm6mT5Ivx-Lv7eCM6RHsuQ2XHbbhxzb_xo_wPAKQYmTsCgkXIj5EH04r7Y56TfTMKHMktYLfgENpnGZxE9iubBvwyxsHqfUpkyKy4V1-p3fxZ83Tw50Wc-fHqxb0Nk7T7Kit7QF1xCCe_zQTTYI4HzGc8Y6IL_6f74-4fIEWdlflvX3QTf4edw0ddJpCsznzGU-nF0-qE4yltJwHTd2t9-qvmX_2D-AlNXEavDSWZmPfbv05DHH3hIJR5Q1pQZvV1AVuDLct0xuHDnJhJp9XRgi95xzB_E9Q0i5XAwvS9JNYelUWgF_WeSJn7itwMz67Ns2qSD9lstaXyO-_FDC9pOtn3-eZ6e71K_oAe-x-IckawSiSDyUIjq6mzFIyi3r7tpNl6cAAx8o05Lv2dhXoI3QSZLAX_8ctUG_zImqpjf9Xjt93FzkeoyaQhLsGXJ3H4ABaBdrTKst9MVjavAP6qf7BzmOQp4ucA5kAW82G2dk7XYdzyPbq3r0TcxDLi3Wtno8YIse3ymLuU4FaMoURlYzfvfmmgzTcxrEr6_lKkZAfPLM7a_6Hs_n-3csWqH8EG9Rj__AC_GOTtY1ZoiiKTIRzB9ClvuALEyy8zuXgVEtI--0ozym-FHlk1GHVAGIB1qGfc4VGFhcEupQ382FuRH20sxo5Eo5ImAdwo496Rh8PMu2C76tAUmL_BuBoDYpib-VqI-FYjyfiDcJ2mH4IkuYOPRY1-wO980tcN_JIJb4_laKxR4CWKYO4UTiLciNxjzJhshBRiVkl5ncM9z4n_HGlg3e9s_WvlSV3pQxh2eQJUHpPLvP4i4H8kQZRI65J4L3ZUAjK_2hF1uomy4jNakAvbWjdezmV33sQt5vDygbpbboMd5-WKcR23A6DhP5kurOVlByhGKZOfCAVguTLfZbqMiEuy08u4XJq-Lrilz9k9Ke_L9bckNbwv9MDgUmbDYSVdD6WcUNV05AHi&searchType=return&searchBags=0.0"
         },
         {
           "destCode": "YNJ",
           "destCity": "옌지",
           "destCountry": "중국",
-          "price": 342000,
+          "price": 340900,
           "depDate": "2027-01-18",
           "retDate": "2027-01-20",
           "airline": "티웨이항공 · 중국동방항공",
           "isDirect": true,
           "duration": "2시간 30분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HuVcg457wNGC9FH5ZrTCb_dGzKFbwKhRZVimdY_2VP00j2H0SBKd3C_uKu8XXTD8QQSowq1qOR3cusdcTq__NZlciaIpkqnLy3sWu7FTV9k--6l5MOjsIKZlfxL0tWfBa0nxLuLuYvzDvCL4q8oI4VNNxp-saf5o10D3dgZOANXDJ8smIihi49aCEalTnwBCBgJy9ynP0GKtLy12PHnGpbltdwU30hbU03cth3-xl-LLhSgFMA96BZ-ZcBcScgsIaBMjMQJVqu9AtwvKEwlMDchc26k_4aRhEbEa06oUVfhK9jADbMrU0B-6teHivjgcKESorzJVBzoO0Wd1uBLEbMKuvLfXuy9wAqrDm2bKmVCzaJfxW7IiNriDbShtIhJVtFayf__EBEJtHBygOyxOQvWon4VOJ0__pmil5iX8a_iR1tskXEB2bb0P01EwNLH7ypSr-reUh3FfSvr4zZec03XvwQGKl51wEa3iPqqmsjqJUJ2z11lgHlf2a8FsYyhA8tZGWOfEUAXPAAYI9Ca53MSR9dCtttBH_p_OY0WCsSpsn3ggCrNaFA-4aHfGutm3XFfCeE68lTu4B4SzsJXVzXy0p0zoMaGURV7XiczC2YhseOFZ6CATQbOiDGnlBHW1lwLlFggdyu8PV3klkXUFbXXBjq3ZPM_7mMtk-QSfS5WJnOhngvRHpN-aJTSMA7qLYHi8gZ82pcF8XBi1tqlhg8veNXbH1VHwiRcrW4qRiELNugOpBcIys4wB3tPIw4Qn1KJPd-eJqX-l6MJ1_hO3gRWKfNmpqrcpUt2ETCC5hjYxdH03ruJDv-FDfLoBtFXN8_IxBSF1mHBIlqriHuHeNfKvZXUaFgJQGNo39LYuJgBdXaBssGem4DtqR2sf4YCK2jTolW8VUMIxlhDXC9rmjOPEkvrpiyPXe3qkdcDc1lYrzFgCYZmnq1iyo-WdnuDvS5foV0DvBa_NSVSneYeUcpNKoTcx5vHpm0_qLcV57PfWvG0cEG7bgUpjhSrys4ZBkUljZHrTfVhIKPNrvcLEDBg62iLnHP2uddB8U07h7QxfxDgOol198g8lVZDfMeSHTpQJHSgf5uxOONFRya2W7pj9MMRPVvnLcJZCoOaWmiZYbDFAEkRbtM4hvC9kSFyGfDGPJ-l4MYJ0FBLCDC6b0f43e_6JSPc1dtymmXAUnofGKa1YZ2APiEizwPZvpwJu8A47GbYFpqucJuXSA_9DtpBr5HfsnYwQBHEd6IyEqREmAj-PeywjAcuMZx5_XKsKJ&searchType=return&searchBags=0.0"
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HW0tBPu3FvuQn1yMTJ1JyhOvBOvdLimGr9r7yHvjO3o6W4UbR7YFs5OMe_Lv3eYbYn8WJN7nON-brJfO2O4ft7G2rrTRkTqoHOKZuoVpdx2XnxY_jZ2EdQBXaU6EV_n3FtY_iVOd74xLivM_U3GzKXICXTDkhrutLX0ksycZUtSVsIyW2L3l3svpIVoZqfyXvXalU_TdUqwzPtYCCz65BCYV54GfT_GmqK6jfsx7t1fms7GX1mwlNtUqKKx1ragXJmxmHOCAoyEk72TTdOBSYPwiGW62mEiFYENjOblsja7D8E0sN6vt5pyr9ef1VhyBKDsj24pH_lkvU7WvDdvtfePn2i5VQ82YvRg0pCyWSJrDhdUPS7tD8CzlVqqA55cDGMIYebT4Ffj95uMgrv08r1AKUEQNz3QUQ3OpnCAaiLLI5rBUL_BncZe0PJt58f9onVCBdrY48aDSehuZhDNm9KIQyXojaplWZtFz6w4d6KbdLzFbyCkHNgk7PfutiwQLcetHK9vNVknUpoXlSX-0_meBiXb460auJLGrRocEQIlVzSeCWEcNMqNZ8cCCKxl6j6mYhHLLWhy6U1A1vdeluQFf-EX6ydSlfSdCdEoNn5jftPqHAYfk5Hd4uyCgKPIYjS_RV5vSVzfpAg_RRBOUzFAU3EWdWH-16XPhvjEIC5wt-Veq2V1mTJipFRhOAayLsaPvQ3x3EGOufYunpeUprZAgdN6y4nanvrMStR85xmWUZKIpFIFwk_eYIlKZl_xtevcuhR4SPFzB-yOHBHXddPl8Mo_22vwzboBHz_OhrcpTFtQjp8SSncFGG72X2KSuPcT_PwCrvngjL36VViEOP5s4rwdW9zooBDwYu5HebpvFsNX1uPARdwpPWz_KBn8yY8wdsFOXfdt4cfH2OztMS8mAUcdtUwBFx2EOuDOv7DSO6al9RvKDlG68oRMEgG3ZxKC5sPRTXsVBmmh1Sfc-zy2dbrdJ-Gry5brlIR3qnqUr1V-ZZOuPt5aVurewPws2qm-FrhlNtz5rt-iqCsbvDJfpzH-1aQ23-UzzVcI-i_MLkikASu7WSI_v7LnQEDxf7CHRwdlRrLQHSunyEJefrqB3bLGSY3m6pRSg6_n6lfG8u1a4_DOml1dXON5fD8iEwY-JXxqDsFxdotO14dxnW5yY-Vj05skAUZOlnCgs5O_gXYEwQkAoXd1t7L0mQIqWk_Jwt2QxgSzZbg7v5oCUwXek8USoLC7E-tAzyP3bOwmvzTfXyD5C58nW0ldymlwvk&searchType=return&searchBags=0.0"
         },
         {
           "destCode": "KIX",
           "destCity": "오사카",
           "destCountry": "일본",
-          "price": 345100,
+          "price": 344800,
           "depDate": "2027-01-20",
           "retDate": "2027-01-23",
           "airline": "에어로케이 · 이스타항공",
           "isDirect": true,
           "duration": "1시간 40분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HCaHaqcuHhnNT8yTpCA586zXobxMbwj6QMh6_-XBAYja994J41bhFWZorEoBhWI4Cl8LOcscND57sRFVJGspQmLwZ39SJSisvcum4qazjF3uyGWGEq5sTQpk5_x9LckzaDWHNhjsZ8g0c-mEyBpk5W5Ive68AeWKq6rIbc5K4fXzdtbBnLxfEY8sEl8Ozcab16OkgI10XbidFBuC0aDPotjk1aoC3k0v69c88KwoVjgqzFP29rHObc8RuGWo2XyvYTQmwGT9kKeKNbiGnRM6pPsxYje1Kgr9JzrdWMptWvcCMU5ypYJQ2c0nMz0ljOq_eFU84suZrU5yVFUJjNPoFZeoToUBJ8m6-P28GWmn9JqVYMdtjp2QxQBB7bvTneFtEHWRyTjaEEED98jILUfrHLaXZobjY_SpE7FjULOF54jtePw5iI_KawbbOnOQLENQFZrWJ5FDUCH_su11tws2RlETMywJPSRit27c1dZmyGRzOlEulowfqqVGhoyd5NINu_CyqPPiVNZgWb-sHN-bWU9LsIYwG21adGKlzBwSKMPTPFMXkNLWU_G5daCuF51TEPugniDbGkgSqjBCP8kcqRuC5VdmTDXJwlrql1v2ASLCgrnce8e9HlY51WppGFLbNWNST1fgzfMxtV7jCkPyGHRztZEMRoEBcYZAQFy0S-DwPrSi2poCoJna8o_SaCUVhtcGI5DBJ_bmPqHDN0nLUuhc0JlVcGmQ9QGCVvwBguwX49X7eRd4MpJckIWkjRl3yDO9hi9dcbdtmweJT3jEAJH_mtvq2eBKGcBQQrgnnoOFoYqI_zhAYA3AuEhOmYbg7dsc3VwhrLzKI3IsnSDOw6GTvGrw8X3RenOyUvOuVTPJtSzozsu-hfUpv3IjhG7bmc2LiXV7DTqjQ9uR7V8Ne09oSgEa4N9BRDMjoiaDmIBuZCwg0vmSjqzuPOd-j6Y-32wBcE2KXhe7Mw_u-yIM5o1q_UN9RYfXSFalJOe30YuHgdgqYKzIiNZNMntgTCb2TAfbeC2SwPTLrOTJjkDNVmaY2aDX1oc56NtNEOcMOf-T9K87SJaWQk-5m-9mbZNOHFKCXLDCC6RzoFUeBcWam8x3Js_iKtF7XABmEEoxI0f5w3urNeKqucYp8Ex_geHeS5DCu5WQ-uITqYjGNjPVsukd7h-q0VHx3hqUiIVgQ1j5f0LBiQ3LA9nI_R5UrjSSso49Z7cMTy1wx_SRVjIupBUhQHOeqQCfpubws4k00SZHsJ1NuSFe2p6pVPP-N6_Gy&searchType=return&searchBags=0.0"
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HskF-nQKWXLrjaUj125wy7WOB7ceIQhc9E7GgEj67-KsMmLT66Atc8EISn70ujxdTqx6FluHiy74rHWuTMcO6byZTjAIVmSW3oY8VygLWOynhRRjIU49CvbvvhRaZ-pIuDrdWld7_GOITlevsJKjHeQ1lZ3Osf4NKDfr9PudmtVt4imxbwjrL0z5iBz31R5RN9woeJB5GKr7A_kbgXCI9LmJwoq6sL5Qve8a7LA-_zvrDoQiKRwfBdG8vtrC7SZxTikqezsvcyowC-AgfPOJoMdTNo8brC8snlGdLsbCVserNfWQMjpLyRypehWTspJKpNXcBdVhyj0HFOe_Ebqk-cAhNcZc8Sehi-C616lJ6DYUBqO2AHPIc5375jcpGabeoQ9Iw2fkgHvmdZCiBVZ9vHDiKJz8QXJJcZOuj0HX1kmVGA5CdaKq0j8KBDLvDZZKgp6BdV-ktHNB-lOq5LIEXrnGnsFz-3IQvhwszHqiGyACKczwA9_TwBY8xgoDtziPKlLxVgeXZFrwyB31lHfB-JQewd5xr_OXy9r8MwMffOOFTO0YzRb3dljtXAXTzaruWqVy-3X-JxK_DJkKgoUdlSZbzhQqDMRfv95RDTygTmw1o37FfiXKuPV3qC6J85DMGyJPgZ_DCxqyOQTP1VYsApwq6IjFAwypPsmfMz2M-aG_3IQjIUSrA-w8bXvLlWndAdzIiitLyJUlL69Qfdh5Z6n4R8ZV5qjl-iOQpJCJWA3L3mAttKW231fOcjvVCux04nQVS5fjsUe4AJqZfreKfnLt2cjWktPHEkPZrc61TA6IMpnJAW1r2p7x9mDMMBcZMsqzrCalexcofQbOBQkZhQioTBZO4MNWRdCmYzX7KWlAK9FjuAjlqWNRu4pThOWsvuFJotbcio7zprlaW7rFyR-ys8XQ0rJC_hhe9y0UvxMjtboWhiY9gEdUTIeEvcmcbCt69TCcYHE03jltWyJ-OyG9Cj_wMDLcaWxmNedtkZD3meZ7a8LAri8SnXWeJzlwI2xLWQnQFum3qiiGA9fFPoX5xT3yVidUuaRHvazPvPmCPC4-Ig9i6WZ1kRJdJKozHxuRQ9D78gyKIaa0roUy3el5YBLx78vperxSmzZ0xeQ6tylB6AQl4Loo8PQU23T-2bKWjSPZIMi78vArRw_eEh3NX3svGpi7ASEN8SXtztzxFgK0uRL4wj5SzP6qGqmqBF9UDGvtbV9uG7NcL9BoQRp6B5DRIqKvQN7KphMMur5XQWpoWXq_7Yt00gi77C4OX&searchType=return&searchBags=0.0"
         },
         {
           "destCode": "HIJ",
           "destCity": "히로시마",
           "destCountry": "일본",
-          "price": 353000,
+          "price": 351800,
           "depDate": "2027-01-18",
           "retDate": "2027-01-20",
           "airline": "에어로케이 · 중국동방항공",
           "isDirect": true,
           "duration": "1시간 20분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HKKbHB-dU6iuniq-An4dDdjHFUtRO5VPakdQFb3lc4lCfqeNe7TOAHI5OBYIspAgbQ8uPqto3l5XtT6NwePYL-LjGDLAS7XMWE8YDowLIyGNH97WRgSiZMOd3SIRJgFGspsTBTuCbEO2am6jXHcvKxWc_LuLtmb-leJfR9RuRw0-LjHbZEVAQ2emSZ4GTcKEeiJSMOufRSPgVMekI3L81nRrZ7PPq_YpAJE5e3zUSztcqq_-TVXgHI-P36kyfMUIc1t7B_avmrRJKRIQ3SZJaUpfHME47chIx8KpWeaTu0BMZFUDUixfFRVPK0uWYkIAjne6Q8phMmKUQp9JL0uY2gxyr73N6xwpiSqqjAjc3oAt12VUf6tsgt_4qn3Vx88pEXNCpDhGodI5FtFt4rBLPpYtUdZ_23nXlUfI-ETmrMWKU3BqqqF6WWX1zGsnPVFR05VwGzMx5_5cSaH8UY6OT-rO_z5juvs3IzyszwKu3g62OZBUmLxoG6mQ4bTS6NY0LvJXlNT3Gvp7PxVBAHs4URAMBWxDoPDrVdGII23lxoLjMj3oP5h9G6VqO3P9LRGd_MTVD0rgiMefeq6fd6Q016fLUUHpiRir-ePkfMs0HXsjN53Vqq3TiwV1Jc_GnbzJ2FeqrYw0Ibci_4kpgYLGeuWbxTr-FWaorKcrlTwXCiWVBAmCpCD2sNzsCJasHIiGDQjzwgVfGZmzqrzyGbEY_ire--jmgfAgrxDtBMR966RyHQtOjZgsG2ZlBoBTXT8vbEbvXdB-1RtdVPdmMNbzS9oqY6pYOypCq34kcnHAcy7jDh-x-D9RxX3oy88YwsfA8N49tqkF9_K4hgRN0j1yvJIJ9hWe8hyrdHMOzxu_gaE8ZYVCn8VTcsfuHejk1q3snm250yH95R0BywJI4fZITUuWZYFhdeU5Dj8SwMNCAw9wwyB-g-5Uuc8mNyzAN6gOyu7af_YPiJnfsNvYkMK3pvgd-7jSgZhl5FctUKxJ0F_VYmlKje3AXpqB-lLlbg0Fy10OkgbuMBU330rzWAKJ4AejHIwcVHJkTjAClsVkocsYukuZK6JrhjnEufCZ1R-9fIGGvm0pcZTMDjxDuCColqAxULUbzzq4FcYSRO19wau4wTOxfyJud7hJxEe3nq20o1jGLzcPRgTog83q4Uw__3nYYi-epXSIyS_-TNycIFQEMtVy3nAngMtzIdrsSEk0-Y2GPXgoX0_Yw-rr4CLI81p0YisaVB9_w8PcujtWM1zF9F2WenYgj7fxSnaOQyBHL&searchType=return&searchBags=0.0"
-        },
-        {
-          "destCode": "CRK",
-          "destCity": "앙헬레스",
-          "destCountry": "필리핀",
-          "price": 470300,
-          "depDate": "2027-01-30",
-          "retDate": "2027-02-04",
-          "airline": "에어로케이",
-          "isDirect": true,
-          "duration": "3시간 55분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HWa_PPqdjGgyD2QVrqkSuwbFCwf72qE4pOnYegu1kYD2t3G6EGf3cKY1L8Pc0N406HSRcOd_FWv_QYaKICaHVkVbiTt3rD9WNDQdFx8ctDNdoR_gd2RA_pdAtQaKMlPYzkCGILv4guKSH90FEApcoq4qHoHyXq0vntE03WKyxxt0ZLPI_mmpJvHVKb86yEX1F26XEnqvD-oZQ2EF4H2-pqHxkd5Y5ZQ4Tr_M-Br0FVQuPUwNGr1uA7a-FEHNBbenZmEJEK0YI3cghk7WzOVnK18rMQT2jS7O4lIIzpyEMR7kDvAVdoP8wU8mokoNnW9UFtSkZHYM_B42lroX7oscVZGc5P_zhMDKzTce-_MCcIQrARK4syFJcA-ZTNU_ytuZ4sSp4zRtmvvZi0ShMTPMJ3VGYkkxX97z8_RPVjIpJrm0uNzw6hLbn0CFUt9vWNW4MBOFEDa1pAHCNnji6hm5XyaUv_m6MQWAyRyWGW7H1MOZ8spry-J1adTo1xaXVAx9nXTormlWjCUJApAz_IlwTckT-_Uxdheu5OfKqXUqPzelPBR6El6_3KxIRyL-LwjCvWsns6BydLQhf5GG8fj81zOuII7u8BL62Eq8Y1oPHMeafIRGFgqN6CeeYQlkFIOz1tRL040eQPGzEjyieiaJYu2zDsptM1-5l0hYTW650nLvI98ltkyFOq3RquvDfYCT2k0rWVj9e_fmSEax2Veeu2XAep5a05q5hihnXvxWKrmkJfaIf__I7vb3cibPxQ00UMQw7JR36HilyoKB1AlpR1-w0REcP5BiDq7ZIlwQBAoU0elc2ByhOa-SXWY0V8VWv-3oLJxvQEcqQU8BcZMfr8ufnkctu84dp4ifNduPtSJakDshf0fWtTZ94EUpeJNfrB-Aqcpm_1P4onQaskvTwK14j2Fy3BTKwMYWlopWrxVm9TdQhIuXXD_6e9HeUbpuI_Q0-OFMhSM7sxNaYrvn3nrk3cqhPUI5OeYS5YS5Hq2hsdU_jmnqi33JLRIdTBuRoCSYCKQCdtjDEx4e6ng6TUD5-LYbrCRyn103gyLQ0-RC7Whun6A85ikMNSPhHPngd5Z87uFj_CuoMACQ8kJLrzE1lFikcUEy4feY-A6kcgj09N-Mfan1QfoDi5fvpUnzPrQwgwtua7hNa2isvZ1zRTx6l1Ya_3SUwM9wXhOyNNUZKCPEPH6d3PJuC--l45JQHGejwdMUQ4LonSRhz6hjAPTYjGAZA-H8Lr2IvlJOQFOo5bVDqQnR84ZTs_ockxN9l-SuFuoNIJiXyLv4-A4tQqw%3D%3D&searchType=return&searchBags=0.0"
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HiLubAqvxdSxJSPNyUxaQ4VHHoKiDpOfBBxuAjRQIgfvnNQktyJYA6naupXvYQlgcDz9FRerL7Q8eyNPtb4qf4E3mMuIirUStVV5zSzxTY0vh7Hy4povVhaVwKqUPerQdl1YurwylpeUUgll42V-2UnCJelfvrqhOBjalC-6mp5O_X9wcjAbj5B7qpeTpj7FYbBKtjz5JuqWTvtQMhNEkT08Yk_s_uhN8Hz9E-gEAmygDnXHwywZc0dw73GzE26VuYU2dI_6DQSTBGPphJJhAbmNgVkVRb_cKyYPVyog1D3p3l6asH4cjnX_yT4RvYIMr39t_0m8UfBkgolTqy7APQk74PN3cWUfT1YDqym7TdD7LnAd94XPcTDqM74oyQGNy3afAqcKkU2Y33S4e6T0xvItBMbsSmnwb6SU_GpTzzApFbvVc5Fej7jTYdA_VKLXLZeXNI_d8znaax1tQOqf7hwNUGbgHcDKWHGgIgArGRr1ZiYnO6TyFtL0tJtsT1_Yg1McCm1qrYEk1qZfIVpn5TL6hOJuRJtqjzR96vG_Kzrm3O2Y_S6HkIgMi6GmyruaqCD6SN2Pa92weIVIX7l1l86aaNwgrjsZWoR2Dr8xxqNSDwrxZDXjTK21gxROeB0rbOJz5pPLHtRKSENXdurgV_hSaooVGq0QUMcrBWpO6vj8oSuY3K76jhn_2RLKxQliJXAc6Rm_ebgBXGDTcbHLX-k_W28JOp_1Ua46oDSswJaohOhdy9uvgrBaiwIbH1o7Dr4XZVZ1TVkUvBtGWqsGzzV14qe309r620Q0HUd-gIOXXJjwMVSH5rI6qvcf84LwXYtFty_NZ_LuQJ7Gjs1w_SVPoTyE4QwF3n2lDS4Lk-JBYkHRdb2eHQWp31PoWxmvHRoi47WkY0S0INnTOwnf5I6erl6GvL0JVZ9RcsCyLnVfoTOv-EOoFBYIysGtx_oMTzx6nOZgxBAxLcFio2Nn4ViuCKaXZr6pKo-FD54tH3arMLkWsP-YRzbcl83qotyPn71k1R1KHCledcDCFsf48XENcQS-j42W_ICMr0cKvhNCPl_cR7bYAm6DHoezMbnrClXDueqJrstZHTFWaAD61pyHFshWqgMqYGD27LRYO9RCIDveLN_g8vBHtRFJLiKvUC1kjXUwvTRSDpk6d0f5P084Yd0Iz9oc074n8Vn8BIwq0jvi1Fz9ZEgRkvTd3q2Syuxt_tfJndUtpRUZh2w9VB-ny036FVKdG0_uVm7KYlpk%3D&searchType=return&searchBags=0.0"
         },
         {
           "destCode": "CXR",
@@ -7128,22 +7128,34 @@
           "airline": "티웨이항공",
           "isDirect": true,
           "duration": "5시간 20분",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=H9xoN-wIZ3IQp6MJ-yIof7L8mVeBYLrj_1ZH1B-4ZITy2nXV0y1pQwj8sWeWCbDyx2TnADXt2ccR0O3FGO1iPgzpHZr1nxhkBVZCQh3yyyuaOE-9oQhMVbTjaL8WRaP2Y-Vt9zvsgEXNNzH4bVNgoEnC0LD7bin03ngtIpJg7d8cVlQrpuTP7TBzRadexSfB24SkEg6oynOPQLfQjgOu0WoLbvt_vRAHy13idULgiSrPDTszSu3DCn0206e4LVvwZZWlmBFn-cA6dfVU9s9vyq7Oi82iHbUwe4IWJoYd1qpMT0xATCPCGwzywczgiSIS4LRsJbc4WMQovDAKgQ7yCOxOFvuhdnclIMz8efdltrSbyY9qzO2qHl-nJoeuivUsiuFhrN_0tcIHPEK5TpmFFkvlbePkIA2G63xco0te9QN18xpBX-XarxaEMbvZ3TjW2pS7KHCXLc4h3BKsyGMPQbJNe-E9m1VxNzJLpJX-CIh4BPMmgYwL8LsVZeb5-vR1B7vIryqlk5s-Of-n-SAQIGpi_18AkPPPw_edtZo8HZv0GpNVVnmMeEK-ahfnbT7YOrYOb_YlhtsSHdaScO3d5Oi_tFm-cRXRgL9XUIMh-0gqaKFHvtWgFc958c0-2ndyoWeAj04O-5vVDW_KIXYeFISlV4MWbaMsEtfpHnKEAX9ruLENS1REtEteZyUv9PP2ILlD0ewnN9wjM1LXYVfnrszhrzFk32vOj3j68oyu3NbLYzrU-OW72wo6bP8V-cKyoFMUqxMlOz7_VqGKAsU6g8TSI8g6DvzwZJ7yExQOmJT1iVC0Lu60K5pjyCRWlpS4-mNeU5yOHPs--AffLNRd9lMUnnDJqiq6uuoyjh2Rm33lvVh8OSh2ZGAPZy5kGyuDfeVamm3-5zGPsFX2q80iLJQvvxNzFzpf_GTf8oxAn9Y0o5JXeMIYvBo1ngq1hZQM2lwIB4IpKLZoZ_cBSTxj4sxl0yECaQMw8FIm8ZB4w__3vrwlvaplHwsf_3PZrfx0nYzmCOBhTo0ZuIAAmCPlNFy3FQdxA2pyGbZFCAEu1Ss3bADxz1HpfiS6wdgjDqdSukV4sJ-ClI_MIMmR-xpwCkbB6lLn3SXEpHz9jGV3uxao_3PoRri0cPPb4U-vOUoVRtKQOQZnz1RF_HDoEXGKtu1-XwkzkKB2k1jTCP0x7AQZE8meEvW7-DF6jKTBDtKivdSD5BxRtG4i5yKYM-o-nef91Fh2fti--O7N9a8In53uvO5KukgC26twNB2sW0Hpk&searchType=return&searchBags=0.0"
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HChb1n7nLeR9RR6liGr3VtzSI1mfW3xsH_aV0a2Juh213N0CEyuvDpV6TtXjy8dfuiiLHkKXRlpyZOYJro8ZneIM34BjzxstN6mxKm9J-EPvpD1_TM1-jn-Dhr02Q5GOJL1ZuK6SmMiIo1utdjE1nYZcPTSTqP0od_PM_7vCCD-ibvhZGElGcyLqYz45FIUnnNjaOVg9qlPz_Ig6lzQ79Ljyt8sYEUK6Dc_rM2l90jT9wlRCiVy0ZZS1ie6nbzPuCs9LnXplXMcDRJQbJsghg5qbopwGmnG75pqIT1iEEoUaWoG0jPAEtv36Uu74782dyV1x3dehj2jxNlk2SHnIaypPy2U6HGUuhWK3juddj_mlGuoRb4_iAC8Ta65_xeghI13SvkgIFuILt1ce3L8Ibluyuxae788TZf7_dP9FdAdf4XhNFWxbyOyEd7MGrpbBJT6jsAx9tu4XSFuPnAiRqCmFO_BrFintleu-GFQ2lGIHIPpA2rt2UIfRPnkki79pqWI_6Jc_mkc5a1QeXtOoXlSGqO6ql2rTCKdUko02TpEZZ_DsX665V2MsnB-paMRwEYTXgxHixk9e32jUCaTi11sYcG_Vj2b8b7BhOmXcAx2Dv9KU3wZkWmy5MybjNeF7qrDpk47g9bReE10r0mfkuzj8jzC9ESKPvvdsVCwH3vxTWMlsSe1qcITB7upGaH03qqs1qxMPcPjBnX8u6oCgyYc21UNorEjjs9GdhQ806bRfKvKNRnyNqZwv_Ih8f7XNSgFTxcxnmDt5AgrHcV_sb9f7qRYUPNDw7ZqzOlUNfP6whv0wxMqnF7dRu5Nnv5s9a4qH2bIU6ec5PcVF8Kh4cwVix8CZYhanwKx592-LqDmrZ27XxCO4_qtHuz9ZKS_-fDJrXoiPDYvkpmaX8gVBN0LnlBZubWIxJc35rryEtq0Kjre0M8KSC88V_jBVD75BJQTVbv8m_9mwigt6RlLyRyIug7BuPlaCJSx9xntm8HgxomDa0KSTcIPswBtnkDpd-wA6iELGYRVLVLJaNbeFkwr9A-uD0-bLdxkXp7pxrWme1Imguy_P4Y9wAM426FOwPCCcJ8QJzqFVUefHpD0Er6P2ijOhPyeoAnl_7vCjxdDKFbYgBTNgRFM7ko2OcYo9DGSmN-iZyWH3lL79pw1tcnjkmAjUZdhh55GGvkLAEJk1AskYnfYr0pTZHuyuks0S8M6GWFTm1jmZRD09YH5s3uMlsgFr3MYmMpV6Ajw-CgJVJN1fmPqLxEU76zGHsCQBF&searchType=return&searchBags=0.0"
         },
         {
           "destCode": "DAD",
           "destCity": "다낭",
           "destCountry": "베트남",
-          "price": 498900,
-          "depDate": "2027-01-24",
-          "retDate": "2027-01-29",
-          "airline": "티웨이항공",
+          "price": 511900,
+          "depDate": "2027-01-28",
+          "retDate": "2027-01-31",
+          "airline": "티웨이항공 · 에어로케이",
           "isDirect": true,
           "duration": "5시간",
-          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HF_tJNDu4DDBksepF4GQqCU9kLsuFxgMSoQTUD9pnsySdr14KaO_TNplenzVaA38BccPmShOepzHvQ-PLV9CmP8q8ooq9s5VjvN-S9qtUM7TrK-pHPTyInF1UEnDsVQfAFsjcXaj80SQs1UzV6ZhfZDg9aj1_eqnCD4g97X1tqA-hmdH1V0gXXkarrr8f5Y8z_oL6a22IsyL6QP1v5X9F7hNT48laJN2K-ZHqZWzxekNJ77KRWWJoqfb73HAUUXQb_g6pMvMsZnCInEr-4jO1NPOPImZHsEBn_KJ_nAPdXGl9oddKpMKPq0bg_5JNIcZzne6rJ90o9uS32mZrqeSk-lFYcSpYiBi7NVMGo9PrYl4QhrndQUi511AH9TQ8jsnLzMfoC1yNOxlfKt60Zg9WNjmNGb-7agYHus176vQqIHFneDd48rNFxfO1Lx7whtp_bD6Z5wO84vyoVIynjAheeORCa3FfM1ZM4SBBpyzmN77dYuQZTj9QZKX4V1x2xTv2UmzUew0Rla-WuNoM_i5Aeq9AZJPNVQIwB0XFxIlXRRGQHCig5sIIy675q6GY57u6-xafc0bZBCc98kFXMo7V6SNvoo7Zhq7OM4dAzeZFdrOnyNhPRlIbh4Hh20lVPArX2qcqD1-W_oSjrKNVlkqVvBOOmvq2ashfrE9gP4LM9LDqbiKCbWoM6QPwAUUl4LA7D_jvQQOgdUTKrKo8oiHa2jn51al-Hn76wkoVnKO9yJfAWCHQvj4-40Xzhuuf-nptHVC2YwIkuwOxuYRBqG3OcoLSKZs2mR_SXmyCxUC13zWVXLBou-yxCMQ93U8nJa3LnbCGMyUHva7nIGcm5plPa-ExffCgdL7YiqXUaZYjqT3Xco21h0E8-vpGLhMO0xg9j1i3bEU_JiXgOlrvb8QAbgUgdJlLT-m9pW_CXvXs9JSWjLle5hXFpYjpu2dugX3yTHJlLTzdh4frU5v06X0TsWdWSVtwFw9uykvonGd9bZCPiLFb0UU4lMZlCIgEz6_SyvVX8_MSIW1VTlVk7txYkae7meSb1Sb0HATHXEDw03ATe8tpbSNc_XUXSz72v0lfn6u_uBr4ehm6xWNA0wHu9qiwMWAIdAISVDOFip0eYCsceNxxgE4cruo0gREskPJFoIO3sWpuWDkGFQRkiZSjreYaXT0LhZGF8ntEjhOOd2lNP7jSXBYF6dcneIZxHt_bY3Uyb4qr59kmz_Maz0aA2cjKwzcLVUxHOGGtKklju3i89W2u-PoCj51cb7HfdG4S&searchType=return&searchBags=0.0"
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HThJvKXr7tVnBfCj9lCJKIrpuw6KcQ2s_UK9cmhdWKjDyeha6hPwI9zvq8TuLWqZmohZDw6zklQhq5Nrd0w6TW5LV_PkCeHHEY5j3fl0i0aepUytZv3p7UUWU_20p4c3RuqlN-SZNMB8sHtYGGNmGJwaJzVkvQCw6TId9DfwrsRR45GAdEuapLrCgiqJBTL1w2gaqvaHuAXT8oVQz2mF-RX253jMVRcrLbjAB1Q_19vIn8SqEAs5sdQooA3ctLHHwtS86JtnbuaCgrY_BYyMyNN6fRuaz3B2voMg6F3VOXzSsCyKb3XcyQaXMuU4iWRQp2SFuxepxUoGOSJbS1ailfdRc8zblRvhX7jykSKS-AW3f6MjtAqvl-5FIEEAoIj97BunrmCJdZr7bU0q5hV2k_5u8ACVnKq1XCO-DXzuYdMnr5xdJzE2JWTjSTK8z9ndA9ZE61pDbkal_FV3bJx3IdLCM5I2BIIAKHziVepi8QptS8DsPGlCurZpe_kry_SPPF7813g3l0YcBIevpYtPFmrwRXUDaLrT5wcP-19AfEmp9awpkltXd0IY9Fj-s8Fc8P27tSVTGl6iUGFMbYrOhAPFeRxUnZHUdOW2tHoxft4Xli0OlXf9J90tUlg3nTRWftEdDtna1Jo7K-Y7J0krXutd49-HzWxMZPgQZDe5VuTrux_XLYaG2sG0Fd_bjAvZE0rECaeUjdyFVRt6oGr_Mwn1TRYh49a7YRKZkPCeoAr_v4T81wJHLNWYiFry4vnz_cuzYWnSjo2zdyE2Tt54eiCVLDx_34-omR14O1nKbWOXhoRhy_70DfWFIW3bvis8yGVqgB-TB-FfrnMETA8ikr2NcKNkGeb2OltgkcXLNxYHIiLOXx9mKWNTlPgYc6QgslbOhuwKFzPLLWFEgehum8CJiq6wSxyPICcPbvMnf4xa8u44O-H1CKR1A_MLJfgBA_WpGDnPOYSB1uOTzSp8ejdJDnD-dXC5InF8FAxuRBivCzWq8o3XtAZEGMFn17Xaopg5KJH5Ifu4C6bvJRBzHWz1sC_KydUcq-RQC5zLKiDCxrAp7VBZ7HV--tZAqzj6j4QWXzLpbVUW6kZwTNVm7K0MvUCZJFZ1LMtercpgScYWayJu-eStfYFECCsgPqLe3TEFCjtzAiCY-HO3LFKRLYClUPYkdD94AAiI6ZJnL0Ddx-YrfvKBhXMuzOT9GpadFaXCOPpmog-ONegbOgbCDmsOvNshPTrSXxYy0p6zeZUA%3D&searchType=return&searchBags=0.0"
+        },
+        {
+          "destCode": "CRK",
+          "destCity": "앙헬레스",
+          "destCountry": "필리핀",
+          "price": 580300,
+          "depDate": "2027-01-23",
+          "retDate": "2027-01-28",
+          "airline": "에어로케이 · 티웨이항공",
+          "isDirect": true,
+          "duration": "3시간 55분",
+          "bookingUrl": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HOYwOh5W4mobNvBVOLiYNZhy5Rmfp-y5SIlQtDYaO02szZzGktWsl0XRlbQs9kHzcOMObNNWtaTsN_F_HRFeYI_T2JDP8vi1vNQgwkctvAVD82KlsmY37nYNJnd-7S6TilB767wTrnmDhLsSVl970phogA7ntfH99odnjY-882BAC1D7C219u3d8WBkiiIv5mUaHSxJZiFz4xPM-gAGNwSRgkNFB2tLeuM1AZ_hILlVfBg7s8WH9kJ7T8DMBCIaZi-1VbXAULoeQd7Y1MOwEPgvD0xWkC1Si1GugKlKHroaFllVo8SShvO8bpg4lzfnJJ8xxY60FGvf-IOjK-xs0vjRkAIilYCpJg860Bre1-CPC74JkpQKIuhBWlDwnlBNblJOJaeuSv9Pk4BdiEoKJZUHwFJxMjPawaIXNf0omPOZGuyV98mV70Ov7hq_C4cVrOtIIvhgZeI2xVT-OVR0tLU1U9L0qexpC7ic2idAyPJXHIeG_L5DE2ELgfel_ej3FKinsT-XzL0tTi2g3AKUOvU_nRKD8pFE-7urZs1IgXNAYM7X6p0QD3zwaMlBG6xgxXyVGp-r6kLsxsWKll3jyKq-klAhf1uYbstl9QdsZY1tDWPIqmzUUpK3na3gtjYUhrw9KTGqBPCRHaR52c-qa_HtEWXjyCqVMtojoaAQuC2muwVJEApWV_kxVVZw52696BrBo6Sf95C3cIKZTDQS-6B6NR4kmNur5yZYj4JcmsQIJ3Lu4O8KAAHDUB2SuCfZ6t2hvbbs4rhKaEtj_mhf2rbzRmUK89oVrYW4hozsoQi8qZ6BhW2Az9pcnuT8cmZuaHRz6MgEo_FtOd2Wp05z3lVOyVUXUnwVm6PfZleR2dACrqce10UXA9ngm60b0qXtKHOmg-cCK8wt9MCaOa8MsLg0VjMfHUiwPIg9KzlxUhczi-RSc423QKqUmU6mCOlONkp2ajzRuhNrWKps_TN-QK3zMFupBdmshj1rmxfwntFzkey1-sY__DTXhgER9syeBbVZtun_IrJwtlRiCbpmAnhTOQL4noGnogJ-3T0xlMiYUlYrjXVIaZ0x3XrSk7pAEPlqYVvOfRvF-WFLstypiRzW3OKkiVuT8d-cZKtZrK_oc0oNa68Z1Swp0u8aTxHZhR_ZrqgezcOa0G026sJsPh_amuokzomIoUjvcAYy0U4AnyoTjnLQ4i1piZP0CcF_6fV4rDcLeJgaOaLJ6ZNpMASb1YJp68kUiLf3S7ZdG16E3uRKGAK6mBRs1gGPbm7CFv&searchType=return&searchBags=0.0"
         }
       ],
-      "lastCheckedAt": "2026-12-17T16:18:30.066Z",
+      "lastCheckedAt": "2026-12-17T20:41:40.812Z",
       "lastAlertedPrice": 286900,
       "lastAlertedByDest": {
         "HIJ": 228300,
@@ -9474,7 +9486,7 @@
       "sources": [
         {
           "title": "타이베이 최저가 예약 (실시간)",
-          "uri": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HM-ZiW7of-ebO5o5OtycnjvdXI_DQ-Gh6BAgmaZIjL0gVFtahcw2oP-A4gJioltm6O7nGjoZajG-q9qh2d7KeUnsVonF2je1vms7puQaa9BldvPwvW5AQRMHUJ8oaB5LjnbVVW7t_0MoyqRE5KKkgq4GbsKGBJemf5URWvWypkbALcox3NnSOtUs-TlRhiyquK8Gl4YJQ6Y_IU7TFyC6Xb6amzzN0aFlr0bLSJMavevxCjtQ7F-4OQvTMtZsA1JGH6RhCREyagD8egylFIXLkvfHm5qo9nek8zVVCx-Mf9m0e1Iv2Gbr5lfh0y563OQ_lup9ifafI1ySHhWMyESF10ZEOs3uJxNgUL-qYiA4T8L8AjGmtrc47GxI95Y7Nk8WO_mxKeLoUltcasXdOcKv4TMT5TL6sFgwGbWq3kumqJfcLzKVcbB6DsaxiLQD38PJUjfguvriebMQ6pavViA0qD2nPjQ826QTWs-T_fMj92yB-H-TjY6ts6nTD0LYgdlFk4bQSa5MsTkinXGFGp71yItY9ZnDaaeb7TKQcm-JP4tjuJWO4vcYjq74Vn1FWXnfGWcsVsB2DhjBmajYzYfGP1kuFXKgAXarwn1X36vR5ql1GLNJlkmilCorH4TONWvrRbcbtyruKEY79lqoeVsfH6cp4hWnIqBC2ZeTgt5RY274ZkMjdLobP5SL1klooZQTJXRK-S7mhzACUmjqyKz63t3A6aQ4_mfIjjDWaYFG1q7yAojNO6t7oD8YXKdyTY6vNZQC4nB8N4gq6wfKoxsbwUgrGme1yLZ42C4ENVydahKf5A6C7yWYDktqziECT9-C5jGCh1De6dtrR-PtBMTBD8lTPBz3jKFHwLEVgCpg5FXtuJNm133y69Ftarg321cvk5P_WJ_e4ksB72mw6E_sM9p4znxBQkZjwmaZvd0nORuNcNGZ592U1W5SHyD5cvqBoDwWLBrDHNI20EnEX0QO2MhBWrKz_lqYV8v7WR94FurFAxtKxBIEme8JLhqkg_mqLEt0yB5fEQFtUfazRUdac5aC0AcLnx-CN-_8zuKLV7A54Ue-GmfRXN7xEJOk2pS_FGJ-KRoYmAPtuPbQ5eUHuKenvGUXdY7rzv_rNGApoSDKE-WRO-e4SH-ofeILTliUqh3URyW5osJ914kepdp1vzAxmbQC9nsQp_ar3fZW_MxwepoW9bx2QdmGGrRwY0kaZpnntMZbi9ypLIQRVCLRx1b993aqsG8RCnme1_g0YW7w%3D&searchType=return&searchBags=0.0"
+          "uri": "https://www.kiwi.com/ko/booking/?direct=true&locale=ko&currency=krw&passengers=1-0-0&token=HlkG2lV5efssJMv6JQNSYX1I3zbthoSmR3Ylvcm7Nx8pFIdqgkn3AHDN2llRCI9p3TODIbyeKvn8qphggjLsS_D7OO9zkxcg7yCwttKAv5PmHWwDxkxMagsogFUkoSIylqrSYvMG4FlPFyfeP4SyaG7EFls0Yu0RTH3RwXiq0iBqP5VUQqVmNToTG1b-6YsswtXJGHEFUnTH5KWC3z7iNVQAA-CPDOos18Pbs9G9z1M0UrRoRKZpjcbzn0OskiaMBQwTirZC2va98uV-_8fHu6Qdc62v6WyyB4p5WF8Mz1ZQqqrEl9kjr4d6dCHPXwtdZLhFAZgafcvAFi1ysTuNPD4DTVEyU2QNMOCZ06DWgNEzOGjm3avz70aa3e8g1SfkuBHL-wfzcznPFIYizd4H39D1QpAMEn7wrgoG973B0_LILA1rDTXB3NkNwjkKy6u6W1_0rxllvbjvhrVFw1lfnCBaacEqW0LRmPGUoEdb9ax_3VfyBH0Hcah9eMW1wpHpORxuOnUnoQhSmZP4gm51jf-zZKBaxDEgMXZ8qX7mUbh3neId8JTSmRB_VjCmyGsASl6Nmr_xyu3GwrZRWXLzvrK5clriLCn91Kuk_uYpxxGrL3V0hrAcLeGFklsAGTwgrherQBHGkuVeEHDiw5zizL5m0MkU3VlNO9cmzi0-XjUgtMVvb9l-XyFTkuCxtQtcrfkEKjle82Q-sS5j3Lh5ZTdIuFMJNbwj34mQ9GVd7rGG8lECmG9gVCdk9zkbNA0gVsaEo0Np5l2cEnQcYi-lLrC5w3KhpBBCVOOFcMRVFaAqEzorVBpqyATb8vJT-EE3uLaAy3XS0Q4HvsRpPEdHG2EduFoQqSXNwyeG7jeNl8_wfIm7moX9IoTdKJnfELW1mVsOOYBMI8kjlf7HEHdZXJEjvgdoUgCVtuCvi0LbNtpfggvBdr6y4RZTb4RCcYXi8Zx1KKmwR5thHF4N-686lktLfyg6KZ53pXCgrjnp2U-ynwZ0w0WHcYYgyWfdixGijhamXYwcRjeJhT5MdVmtNUfXVWd-TMyZpD62xjpLg5nc70rHviJKDU-BlRXFsRYGJb73QLWh_83IbU8KlJ0ISUL3aJlN-aEfu38CpYxLWzLN4cefZj3_CDx4YU5y541R6EJok4mGHfxwrmcM-MUdDPcAjZpiuVkBXPKATF-UAU1nlZMcj_ejM1FEBDpevibJpOOjbiEB85T-X9PFXpID6tw%3D%3D&searchType=return&searchBags=0.0"
         },
         {
           "title": "Skyscanner 어디든지 검색",
@@ -9486,15 +9498,6 @@
         }
       ],
       "history": [
-        {
-          "timestamp": "2026-12-06T06:56:02.456Z",
-          "price": 286100,
-          "depDate": "2027-01-16",
-          "retDate": "2027-01-19",
-          "airline": "에어로케이 · 춘추항공",
-          "destCode": "TPE",
-          "destCity": "타이베이"
-        },
         {
           "timestamp": "2026-12-06T16:11:45.052Z",
           "price": 297400,
@@ -9696,6 +9699,15 @@
         {
           "timestamp": "2026-12-17T16:18:30.066Z",
           "price": 291300,
+          "depDate": "2027-01-16",
+          "retDate": "2027-01-20",
+          "airline": "에어로케이 · 중국동방항공",
+          "destCode": "TPE",
+          "destCity": "타이베이"
+        },
+        {
+          "timestamp": "2026-12-17T20:41:40.812Z",
+          "price": 289000,
           "depDate": "2027-01-16",
           "retDate": "2027-01-20",
           "airline": "에어로케이 · 중국동방항공",
